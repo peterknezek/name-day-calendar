@@ -54,7 +54,7 @@ If you are missing name days from your country please consider [CONTRIBUTING](ht
 
 - **LU**: Lëtzebuerg (not yet)
 
-- **LV**: Latvija (not yet)
+- **LV**: Latvija (1032 names)
 
 - **MT**: Malta (not yet)
 
