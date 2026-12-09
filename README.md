@@ -40,7 +40,7 @@ If you are missing name days from your country please consider [CONTRIBUTING](ht
 
 - **FR**: France (not yet)
 
-- **GR**: Ελλάδα (not yet)
+- **GR**: Ελλάδα (388 names)
 
 - **HR**: Hrvatska (not yet)
 
