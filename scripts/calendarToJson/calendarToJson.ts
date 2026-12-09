@@ -153,10 +153,9 @@ class CalendarToJson {
               `;
               })
               .join('\n')}
-          `;
+          }`;
           })
           .join('\n')}
-        }
       }`,
       'utf8',
     );
