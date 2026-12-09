@@ -1,5 +1,7 @@
 import { describe, expect, test } from 'vitest';
 
+import namedays_hu_f_3 from '../../data/3/f/HU.json';
+import namedays_hu_m_3 from '../../data/3/m/HU.json';
 import namedays_cz_f from '../../data/6/f/CZ.json';
 import namedays_f from '../../data/6/f/SK.json';
 import namedays_cz_m from '../../data/6/m/CZ.json';
@@ -10,7 +12,17 @@ import { getNameOnDate } from './getNameOnDate';
 
 describe('Should return name if date is provided as string', () => {
   test('without options', async () => {
-    expect(await getNameOnDate('6-29')).toEqual(['Peter', 'Pavol', 'Petra', 'Pedro', 'Pablo', 'Petr', 'Pavel']);
+    expect(await getNameOnDate('6-29')).toEqual([
+      'Peter',
+      'Pavol',
+      'Petra',
+      'Péter',
+      'Pál',
+      'Pedro',
+      'Pablo',
+      'Petr',
+      'Pavel',
+    ]);
   });
   test('with option defined specific language and sex', async () => {
     expect(await getNameOnDate('6-29', { lang: 'SK', sex: 'female' })).toEqual(namedays_f['6-29']);
@@ -21,7 +33,17 @@ describe('Should return date if in date format', () => {
   test('without options', async () => {
     // Months are 0-indexed in JS
     const date = new Date(1988, 5, 29);
-    expect(await getNameOnDate(date)).toEqual(['Peter', 'Pavol', 'Petra', 'Pedro', 'Pablo', 'Petr', 'Pavel']);
+    expect(await getNameOnDate(date)).toEqual([
+      'Peter',
+      'Pavol',
+      'Petra',
+      'Péter',
+      'Pál',
+      'Pedro',
+      'Pablo',
+      'Petr',
+      'Pavel',
+    ]);
   });
   test('with option defined specific language and sex', async () => {
     // Months are 0-indexed in JS
@@ -56,5 +78,22 @@ describe('Should return names for Spain', () => {
   test('Marian feast names', async () => {
     expect(await getNameOnDate(new Date(2024, 6, 16), { lang: 'ES' })).toEqual(['Carmelo', 'Carmen']);
     expect(await getNameOnDate('9-24', { lang: 'ES', sex: 'female' })).toEqual(['Mercedes']);
+  });
+});
+
+describe('Should return names for Hungary', () => {
+  test('with language only', async () => {
+    expect(await getNameOnDate('6-29', { lang: 'HU' })).toEqual(['Péter', 'Pál']);
+    expect(await getNameOnDate('8-20', { lang: 'HU' })).toEqual(['István']);
+  });
+  test('with language and sex', async () => {
+    expect(await getNameOnDate('3-24', { lang: 'HU', sex: 'female' })).toEqual(namedays_hu_f_3['3-24']);
+    expect(await getNameOnDate('3-24', { lang: 'HU', sex: 'male' })).toEqual(namedays_hu_m_3['3-24']);
+    expect(await getNameOnDate('3-24', { lang: 'HU', sex: 'female' })).toEqual(['Karina']);
+    expect(await getNameOnDate('3-24', { lang: 'HU', sex: 'male' })).toEqual(['Gábor']);
+  });
+  test('uses regular (non-leap) year dates', async () => {
+    expect(await getNameOnDate(new Date(2024, 1, 24), { lang: 'HU' })).toEqual(['Mátyás']);
+    expect(await getNameOnDate('2-29', { lang: 'HU' })).toBeUndefined();
   });
 });
