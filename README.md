@@ -32,7 +32,7 @@ If you are missing name days from your country please consider [CONTRIBUTING](ht
 
 - **DK**: Danmark (not yet)
 
-- **EE**: Eesti (not yet)
+- **EE**: Eesti (1111 names)
 
 - **ES**: España (647 names)
 
