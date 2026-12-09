@@ -28,7 +28,7 @@ If you are missing name days from your country please consider [CONTRIBUTING](ht
 
 - **CZ**: Česká republika (445 names)
 
-- **DE**: Deutschland (not yet)
+- **DE**: Deutschland (707 names)
 
 - **DK**: Danmark (not yet)
 
