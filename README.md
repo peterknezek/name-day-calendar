@@ -30,7 +30,7 @@ If you are missing name days from your country please consider [CONTRIBUTING](ht
 
 - **DE**: Deutschland (not yet)
 
-- **DK**: Danmark (not yet)
+- **DK**: Danmark (350 names)
 
 - **EE**: Eesti (not yet)
 
