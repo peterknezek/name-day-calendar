@@ -48,7 +48,7 @@ If you are missing name days from your country please consider [CONTRIBUTING](ht
 
 - **IE**: Éire / Ireland (not yet)
 
-- **IT**: Italia (not yet)
+- **IT**: Italia (520 names)
 
 - **LT**: Lietuva (not yet)
 

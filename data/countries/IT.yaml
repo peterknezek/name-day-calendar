@@ -1,0 +1,1408 @@
+# Italy (IT) name days ("onomastico").
+# There is no official (state-issued or legally binding) name-day calendar in Italy. A person celebrates their
+# onomastico on the feast of the saint they are named after, so the accepted reference is the Catholic calendar of
+# saints: the General Roman Calendar (Calendario Romano Generale) and the Roman Martyrology (Martyrologium Romanum,
+# 2004; Italian edition "Martirologio Romano", Conferenza Episcopale Italiana / Libreria Editrice Vaticana).
+# Names here are the 1-3 saints' names most commonly printed for each day in Italian calendars, in Italian form,
+# first names only (no titles such as "San"/"Santa" or epithets). Dates follow the current (post-1969) calendar,
+# so a few traditional dates moved (e.g. Benedetto 07-11, Tommaso 01-28); names derived from Marian feasts are kept
+# as names (Annunziata 03-25, Carmela/Carmelo 07-16, Assunta 08-15, Maria 09-12, Addolorata 09-15,
+# Rosario/Rosaria 10-07, Concetta/Immacolata 12-08), as is Natale 12-25.
+# Days whose main celebration is a feast of the Lord, of Mary or a collective feast (not a name), or that have no
+# widely printed name (08-30), are left out:
+# 01-01, 01-06, 01-25, 02-02, 02-11, 05-13, 05-24, 06-30, 08-06, 08-30, 09-08, 09-14, 10-02, 11-01, 11-02,
+# 11-21, 12-28. 02-29 has no entry. Many names have several saints, so calendars can differ in a few names.
+namedays:
+  IT:
+    countrie:
+      sk: Italia
+      en: Italy
+    days:
+      01-02:
+        - name: Basilio
+          sex: M
+        - name: Gregorio
+          sex: M
+      01-03:
+        - name: Genoveffa
+          sex: F
+      01-04:
+        - name: Angela
+          sex: F
+      01-05:
+        - name: Edoardo
+          sex: M
+        - name: Amelia
+          sex: F
+      01-07:
+        - name: Raimondo
+          sex: M
+        - name: Luciano
+          sex: M
+      01-08:
+        - name: Severino
+          sex: M
+        - name: Massimo
+          sex: M
+      01-09:
+        - name: Adriano
+          sex: M
+        - name: Marcellino
+          sex: M
+      01-10:
+        - name: Aldo
+          sex: M
+      01-11:
+        - name: Igino
+          sex: M
+        - name: Paolino
+          sex: M
+      01-12:
+        - name: Bernardo
+          sex: M
+        - name: Tatiana
+          sex: F
+      01-13:
+        - name: Ilario
+          sex: M
+        - name: Goffredo
+          sex: M
+      01-14:
+        - name: Felice
+          sex: M
+      01-15:
+        - name: Mauro
+          sex: M
+      01-16:
+        - name: Marcello
+          sex: M
+        - name: Tiziano
+          sex: M
+        - name: Priscilla
+          sex: F
+      01-17:
+        - name: Antonio
+          sex: M
+      01-18:
+        - name: Margherita
+          sex: F
+        - name: Prisca
+          sex: F
+      01-19:
+        - name: Mario
+          sex: M
+      01-20:
+        - name: Sebastiano
+          sex: M
+        - name: Fabiano
+          sex: M
+      01-21:
+        - name: Agnese
+          sex: F
+      01-22:
+        - name: Vincenzo
+          sex: M
+        - name: Gaudenzio
+          sex: M
+      01-23:
+        - name: Emerenziana
+          sex: F
+      01-24:
+        - name: Francesco
+          sex: M
+      01-26:
+        - name: Timoteo
+          sex: M
+        - name: Tito
+          sex: M
+        - name: Paola
+          sex: F
+      01-27:
+        - name: Angela
+          sex: F
+      01-28:
+        - name: Tommaso
+          sex: M
+      01-29:
+        - name: Costanzo
+          sex: M
+        - name: Valerio
+          sex: M
+      01-30:
+        - name: Martina
+          sex: F
+        - name: Giacinta
+          sex: F
+      01-31:
+        - name: Giovanni
+          sex: M
+        - name: Marcella
+          sex: F
+      02-01:
+        - name: Verdiana
+          sex: F
+        - name: Orso
+          sex: M
+      02-03:
+        - name: Biagio
+          sex: M
+        - name: Oscar
+          sex: M
+      02-04:
+        - name: Gilberto
+          sex: M
+      02-05:
+        - name: Agata
+          sex: F
+      02-06:
+        - name: Paolo
+          sex: M
+        - name: Dorotea
+          sex: F
+      02-07:
+        - name: Riccardo
+          sex: M
+      02-08:
+        - name: Girolamo
+          sex: M
+        - name: Giuseppina
+          sex: F
+      02-09:
+        - name: Apollonia
+          sex: F
+      02-10:
+        - name: Scolastica
+          sex: F
+      02-12:
+        - name: Eulalia
+          sex: F
+      02-13:
+        - name: Fosca
+          sex: F
+      02-14:
+        - name: Valentino
+          sex: M
+        - name: Cirillo
+          sex: M
+        - name: Metodio
+          sex: M
+      02-15:
+        - name: Faustino
+          sex: M
+        - name: Giovita
+          sex: M
+      02-16:
+        - name: Giuliana
+          sex: F
+      02-17:
+        - name: Alessio
+          sex: M
+      02-18:
+        - name: Simeone
+          sex: M
+      02-19:
+        - name: Mansueto
+          sex: M
+        - name: Corrado
+          sex: M
+      02-20:
+        - name: Eleuterio
+          sex: M
+        - name: Giacinta
+          sex: F
+      02-21:
+        - name: Eleonora
+          sex: F
+      02-22:
+        - name: Margherita
+          sex: F
+      02-23:
+        - name: Policarpo
+          sex: M
+      02-24:
+        - name: Modesto
+          sex: M
+      02-25:
+        - name: Cesario
+          sex: M
+      02-26:
+        - name: Alessandro
+          sex: M
+      02-27:
+        - name: Gabriele
+          sex: M
+        - name: Leandro
+          sex: M
+      02-28:
+        - name: Romano
+          sex: M
+      03-01:
+        - name: Albino
+          sex: M
+      03-02:
+        - name: Simplicio
+          sex: M
+      03-03:
+        - name: Cunegonda
+          sex: F
+        - name: Tiziano
+          sex: M
+      03-04:
+        - name: Casimiro
+          sex: M
+        - name: Lucio
+          sex: M
+      03-05:
+        - name: Olivia
+          sex: F
+      03-06:
+        - name: Coletta
+          sex: F
+      03-07:
+        - name: Perpetua
+          sex: F
+        - name: Felicita
+          sex: F
+      03-08:
+        - name: Giovanni
+          sex: M
+      03-09:
+        - name: Francesca
+          sex: F
+        - name: Domenico
+          sex: M
+      03-10:
+        - name: Macario
+          sex: M
+      03-11:
+        - name: Costantino
+          sex: M
+      03-12:
+        - name: Massimiliano
+          sex: M
+      03-13:
+        - name: Rodrigo
+          sex: M
+      03-14:
+        - name: Matilde
+          sex: F
+      03-15:
+        - name: Luisa
+          sex: F
+        - name: Longino
+          sex: M
+      03-16:
+        - name: Eriberto
+          sex: M
+      03-17:
+        - name: Patrizio
+          sex: M
+        - name: Geltrude
+          sex: F
+      03-18:
+        - name: Cirillo
+          sex: M
+        - name: Salvatore
+          sex: M
+      03-19:
+        - name: Giuseppe
+          sex: M
+        - name: Giuseppina
+          sex: F
+      03-20:
+        - name: Claudia
+          sex: F
+        - name: Alessandra
+          sex: F
+      03-21:
+        - name: Nicola
+          sex: M
+        - name: Benedetto
+          sex: M
+      03-22:
+        - name: Lea
+          sex: F
+        - name: Benvenuto
+          sex: M
+      03-23:
+        - name: Turibio
+          sex: M
+        - name: Rebecca
+          sex: F
+      03-24:
+        - name: Romolo
+          sex: M
+      03-25:
+        - name: Annunziata
+          sex: F
+      03-26:
+        - name: Emanuele
+          sex: M
+      03-27:
+        - name: Augusta
+          sex: F
+      03-28:
+        - name: Sisto
+          sex: M
+      03-29:
+        - name: Secondo
+          sex: M
+      03-30:
+        - name: Amedeo
+          sex: M
+      03-31:
+        - name: Beniamino
+          sex: M
+        - name: Guido
+          sex: M
+      04-01:
+        - name: Ugo
+          sex: M
+      04-02:
+        - name: Francesco
+          sex: M
+      04-03:
+        - name: Riccardo
+          sex: M
+      04-04:
+        - name: Isidoro
+          sex: M
+      04-05:
+        - name: Vincenzo
+          sex: M
+      04-06:
+        - name: Celestino
+          sex: M
+      04-07:
+        - name: Giovanni
+          sex: M
+        - name: Ermanno
+          sex: M
+      04-08:
+        - name: Dionigi
+          sex: M
+        - name: Gualtiero
+          sex: M
+      04-09:
+        - name: Demetrio
+          sex: M
+      04-10:
+        - name: Ezechiele
+          sex: M
+        - name: Terenzio
+          sex: M
+      04-11:
+        - name: Stanislao
+          sex: M
+        - name: Gemma
+          sex: F
+      04-12:
+        - name: Giulio
+          sex: M
+        - name: Zeno
+          sex: M
+      04-13:
+        - name: Martino
+          sex: M
+        - name: Ida
+          sex: F
+      04-14:
+        - name: Lamberto
+          sex: M
+      04-15:
+        - name: Damiano
+          sex: M
+      04-16:
+        - name: Bernadetta
+          sex: F
+      04-17:
+        - name: Roberto
+          sex: M
+        - name: Aniceto
+          sex: M
+      04-18:
+        - name: Galdino
+          sex: M
+      04-19:
+        - name: Leone
+          sex: M
+        - name: Emma
+          sex: F
+      04-20:
+        - name: Agnese
+          sex: F
+      04-21:
+        - name: Anselmo
+          sex: M
+      04-22:
+        - name: Caio
+          sex: M
+      04-23:
+        - name: Giorgio
+          sex: M
+        - name: Adalberto
+          sex: M
+      04-24:
+        - name: Fedele
+          sex: M
+      04-25:
+        - name: Marco
+          sex: M
+      04-26:
+        - name: Cleto
+          sex: M
+        - name: Alda
+          sex: F
+      04-27:
+        - name: Zita
+          sex: F
+      04-28:
+        - name: Valeria
+          sex: F
+        - name: Vitale
+          sex: M
+      04-29:
+        - name: Caterina
+          sex: F
+      04-30:
+        - name: Pio
+          sex: M
+      05-01:
+        - name: Geremia
+          sex: M
+      05-02:
+        - name: Atanasio
+          sex: M
+      05-03:
+        - name: Filippo
+          sex: M
+        - name: Giacomo
+          sex: M
+      05-04:
+        - name: Floriano
+          sex: M
+      05-05:
+        - name: Gottardo
+          sex: M
+        - name: Angelo
+          sex: M
+      05-06:
+        - name: Domenico
+          sex: M
+      05-07:
+        - name: Flavia
+          sex: F
+      05-08:
+        - name: Vittore
+          sex: M
+      05-09:
+        - name: Isaia
+          sex: M
+      05-10:
+        - name: Cataldo
+          sex: M
+        - name: Antonino
+          sex: M
+      05-11:
+        - name: Fabio
+          sex: M
+      05-12:
+        - name: Pancrazio
+          sex: M
+        - name: Nereo
+          sex: M
+      05-14:
+        - name: Mattia
+          sex: M
+      05-15:
+        - name: Isidoro
+          sex: M
+        - name: Torquato
+          sex: M
+      05-16:
+        - name: Ubaldo
+          sex: M
+      05-17:
+        - name: Pasquale
+          sex: M
+      05-18:
+        - name: Giovanni
+          sex: M
+      05-19:
+        - name: Celestino
+          sex: M
+        - name: Ivo
+          sex: M
+      05-20:
+        - name: Bernardino
+          sex: M
+      05-21:
+        - name: Eugenio
+          sex: M
+      05-22:
+        - name: Rita
+          sex: F
+        - name: Giulia
+          sex: F
+      05-23:
+        - name: Desiderio
+          sex: M
+      05-25:
+        - name: Beda
+          sex: M
+        - name: Urbano
+          sex: M
+      05-26:
+        - name: Filippo
+          sex: M
+      05-27:
+        - name: Agostino
+          sex: M
+      05-28:
+        - name: Emilio
+          sex: M
+        - name: Germano
+          sex: M
+      05-29:
+        - name: Massimo
+          sex: M
+      05-30:
+        - name: Ferdinando
+          sex: M
+        - name: Giovanna
+          sex: F
+      05-31:
+        - name: Petronilla
+          sex: F
+        - name: Camilla
+          sex: F
+      06-01:
+        - name: Giustino
+          sex: M
+      06-02:
+        - name: Erasmo
+          sex: M
+        - name: Marcellino
+          sex: M
+      06-03:
+        - name: Carlo
+          sex: M
+        - name: Clotilde
+          sex: F
+      06-04:
+        - name: Quirino
+          sex: M
+      06-05:
+        - name: Bonifacio
+          sex: M
+      06-06:
+        - name: Norberto
+          sex: M
+        - name: Claudio
+          sex: M
+      06-07:
+        - name: Roberto
+          sex: M
+      06-08:
+        - name: Medardo
+          sex: M
+      06-09:
+        - name: Efrem
+          sex: M
+        - name: Primo
+          sex: M
+        - name: Feliciano
+          sex: M
+      06-10:
+        - name: Diana
+          sex: F
+      06-11:
+        - name: Barnaba
+          sex: M
+      06-12:
+        - name: Onofrio
+          sex: M
+        - name: Guido
+          sex: M
+      06-13:
+        - name: Antonio
+          sex: M
+      06-14:
+        - name: Eliseo
+          sex: M
+      06-15:
+        - name: Vito
+          sex: M
+        - name: Germana
+          sex: F
+      06-16:
+        - name: Quirico
+          sex: M
+      06-17:
+        - name: Ranieri
+          sex: M
+      06-18:
+        - name: Gregorio
+          sex: M
+        - name: Marina
+          sex: F
+      06-19:
+        - name: Romualdo
+          sex: M
+        - name: Gervasio
+          sex: M
+        - name: Protasio
+          sex: M
+      06-20:
+        - name: Silverio
+          sex: M
+      06-21:
+        - name: Luigi
+          sex: M
+      06-22:
+        - name: Paolino
+          sex: M
+        - name: Tommaso
+          sex: M
+      06-23:
+        - name: Lanfranco
+          sex: M
+      06-24:
+        - name: Giovanni
+          sex: M
+        - name: Battista
+          sex: M
+      06-25:
+        - name: Guglielmo
+          sex: M
+        - name: Prospero
+          sex: M
+      06-26:
+        - name: Vigilio
+          sex: M
+      06-27:
+        - name: Cirillo
+          sex: M
+        - name: Ladislao
+          sex: M
+      06-28:
+        - name: Ireneo
+          sex: M
+        - name: Attilio
+          sex: M
+      06-29:
+        - name: Pietro
+          sex: M
+        - name: Paolo
+          sex: M
+      07-01:
+        - name: Aronne
+          sex: M
+        - name: Teobaldo
+          sex: M
+      07-02:
+        - name: Ottone
+          sex: M
+      07-03:
+        - name: Tommaso
+          sex: M
+      07-04:
+        - name: Elisabetta
+          sex: F
+        - name: Berta
+          sex: F
+      07-05:
+        - name: Antonio
+          sex: M
+      07-06:
+        - name: Maria
+          sex: F
+      07-07:
+        - name: Claudio
+          sex: M
+      07-08:
+        - name: Priscilla
+          sex: F
+        - name: Aquila
+          sex: M
+      07-09:
+        - name: Veronica
+          sex: F
+      07-10:
+        - name: Amalia
+          sex: F
+        - name: Felicita
+          sex: F
+      07-11:
+        - name: Benedetto
+          sex: M
+        - name: Olga
+          sex: F
+      07-12:
+        - name: Fortunato
+          sex: M
+      07-13:
+        - name: Enrico
+          sex: M
+        - name: Clelia
+          sex: F
+      07-14:
+        - name: Camillo
+          sex: M
+      07-15:
+        - name: Bonaventura
+          sex: M
+      07-16:
+        - name: Carmela
+          sex: F
+        - name: Carmelo
+          sex: M
+      07-17:
+        - name: Alessio
+          sex: M
+        - name: Marcellina
+          sex: F
+      07-18:
+        - name: Federico
+          sex: M
+      07-19:
+        - name: Simmaco
+          sex: M
+      07-20:
+        - name: Elia
+          sex: M
+        - name: Apollinare
+          sex: M
+      07-21:
+        - name: Daniele
+          sex: M
+        - name: Prassede
+          sex: F
+      07-22:
+        - name: Maddalena
+          sex: F
+      07-23:
+        - name: Brigida
+          sex: F
+      07-24:
+        - name: Cristina
+          sex: F
+      07-25:
+        - name: Giacomo
+          sex: M
+        - name: Cristoforo
+          sex: M
+      07-26:
+        - name: Anna
+          sex: F
+        - name: Gioacchino
+          sex: M
+      07-27:
+        - name: Pantaleone
+          sex: M
+        - name: Natalia
+          sex: F
+      07-28:
+        - name: Nazario
+          sex: M
+        - name: Celso
+          sex: M
+      07-29:
+        - name: Marta
+          sex: F
+        - name: Beatrice
+          sex: F
+      07-30:
+        - name: Pietro
+          sex: M
+        - name: Leopoldo
+          sex: M
+      07-31:
+        - name: Ignazio
+          sex: M
+      08-01:
+        - name: Alfonso
+          sex: M
+      08-02:
+        - name: Eusebio
+          sex: M
+      08-03:
+        - name: Lidia
+          sex: F
+      08-04:
+        - name: Giovanni
+          sex: M
+      08-05:
+        - name: Osvaldo
+          sex: M
+        - name: Nives
+          sex: F
+      08-07:
+        - name: Gaetano
+          sex: M
+        - name: Sisto
+          sex: M
+        - name: Donato
+          sex: M
+      08-08:
+        - name: Domenico
+          sex: M
+      08-09:
+        - name: Teresa
+          sex: F
+        - name: Fermo
+          sex: M
+      08-10:
+        - name: Lorenzo
+          sex: M
+      08-11:
+        - name: Chiara
+          sex: F
+      08-12:
+        - name: Giovanna
+          sex: F
+      08-13:
+        - name: Ippolito
+          sex: M
+        - name: Ponziano
+          sex: M
+      08-14:
+        - name: Massimiliano
+          sex: M
+      08-15:
+        - name: Assunta
+          sex: F
+      08-16:
+        - name: Rocco
+          sex: M
+        - name: Serena
+          sex: F
+      08-17:
+        - name: Giacinto
+          sex: M
+      08-18:
+        - name: Elena
+          sex: F
+      08-19:
+        - name: Ludovico
+          sex: M
+        - name: Mariano
+          sex: M
+      08-20:
+        - name: Bernardo
+          sex: M
+        - name: Samuele
+          sex: M
+      08-21:
+        - name: Pio
+          sex: M
+      08-22:
+        - name: Regina
+          sex: F
+      08-23:
+        - name: Rosa
+          sex: F
+      08-24:
+        - name: Bartolomeo
+          sex: M
+      08-25:
+        - name: Luigi
+          sex: M
+        - name: Patrizia
+          sex: F
+      08-26:
+        - name: Alessandro
+          sex: M
+      08-27:
+        - name: Monica
+          sex: F
+      08-28:
+        - name: Agostino
+          sex: M
+      08-29:
+        - name: Sabina
+          sex: F
+      08-31:
+        - name: Raimondo
+          sex: M
+        - name: Aristide
+          sex: M
+      09-01:
+        - name: Egidio
+          sex: M
+        - name: Giosuè
+          sex: M
+      09-02:
+        - name: Elpidio
+          sex: M
+      09-03:
+        - name: Gregorio
+          sex: M
+      09-04:
+        - name: Rosalia
+          sex: F
+        - name: Rosa
+          sex: F
+      09-05:
+        - name: Teresa
+          sex: F
+      09-06:
+        - name: Zaccaria
+          sex: M
+      09-07:
+        - name: Grato
+          sex: M
+      09-09:
+        - name: Sergio
+          sex: M
+        - name: Pietro
+          sex: M
+      09-10:
+        - name: Nicola
+          sex: M
+      09-11:
+        - name: Proto
+          sex: M
+        - name: Giacinto
+          sex: M
+      09-12:
+        - name: Maria
+          sex: F
+        - name: Guido
+          sex: M
+      09-13:
+        - name: Giovanni
+          sex: M
+      09-15:
+        - name: Addolorata
+          sex: F
+      09-16:
+        - name: Cornelio
+          sex: M
+        - name: Cipriano
+          sex: M
+        - name: Eufemia
+          sex: F
+      09-17:
+        - name: Roberto
+          sex: M
+        - name: Ildegarda
+          sex: F
+      09-18:
+        - name: Giuseppe
+          sex: M
+      09-19:
+        - name: Gennaro
+          sex: M
+        - name: Emilia
+          sex: F
+      09-20:
+        - name: Eustachio
+          sex: M
+      09-21:
+        - name: Matteo
+          sex: M
+      09-22:
+        - name: Maurizio
+          sex: M
+      09-23:
+        - name: Pio
+          sex: M
+        - name: Lino
+          sex: M
+        - name: Tecla
+          sex: F
+      09-24:
+        - name: Pacifico
+          sex: M
+      09-25:
+        - name: Aurelia
+          sex: F
+      09-26:
+        - name: Cosma
+          sex: M
+        - name: Damiano
+          sex: M
+      09-27:
+        - name: Vincenzo
+          sex: M
+      09-28:
+        - name: Venceslao
+          sex: M
+      09-29:
+        - name: Michele
+          sex: M
+        - name: Gabriele
+          sex: M
+        - name: Raffaele
+          sex: M
+      09-30:
+        - name: Girolamo
+          sex: M
+        - name: Sofia
+          sex: F
+      10-01:
+        - name: Teresa
+          sex: F
+        - name: Remigio
+          sex: M
+      10-03:
+        - name: Candido
+          sex: M
+        - name: Gerardo
+          sex: M
+      10-04:
+        - name: Francesco
+          sex: M
+      10-05:
+        - name: Placido
+          sex: M
+        - name: Faustina
+          sex: F
+      10-06:
+        - name: Bruno
+          sex: M
+        - name: Fede
+          sex: F
+      10-07:
+        - name: Rosario
+          sex: M
+        - name: Rosaria
+          sex: F
+        - name: Giustina
+          sex: F
+      10-08:
+        - name: Reparata
+          sex: F
+        - name: Pelagia
+          sex: F
+      10-09:
+        - name: Dionigi
+          sex: M
+      10-10:
+        - name: Daniele
+          sex: M
+      10-11:
+        - name: Giovanni
+          sex: M
+        - name: Firmino
+          sex: M
+      10-12:
+        - name: Serafino
+          sex: M
+      10-13:
+        - name: Edoardo
+          sex: M
+      10-14:
+        - name: Callisto
+          sex: M
+        - name: Fortunata
+          sex: F
+      10-15:
+        - name: Teresa
+          sex: F
+      10-16:
+        - name: Edvige
+          sex: F
+        - name: Gerardo
+          sex: M
+        - name: Margherita
+          sex: F
+      10-17:
+        - name: Ignazio
+          sex: M
+        - name: Rodolfo
+          sex: M
+      10-18:
+        - name: Luca
+          sex: M
+      10-19:
+        - name: Paolo
+          sex: M
+        - name: Isacco
+          sex: M
+        - name: Laura
+          sex: F
+      10-20:
+        - name: Irene
+          sex: F
+        - name: Adelina
+          sex: F
+      10-21:
+        - name: Orsola
+          sex: F
+      10-22:
+        - name: Donato
+          sex: M
+        - name: Salome
+          sex: F
+      10-23:
+        - name: Giovanni
+          sex: M
+      10-24:
+        - name: Antonio
+          sex: M
+      10-25:
+        - name: Crispino
+          sex: M
+        - name: Daria
+          sex: F
+      10-26:
+        - name: Evaristo
+          sex: M
+      10-27:
+        - name: Frumenzio
+          sex: M
+      10-28:
+        - name: Simone
+          sex: M
+        - name: Taddeo
+          sex: M
+      10-29:
+        - name: Narciso
+          sex: M
+        - name: Ermelinda
+          sex: F
+      10-30:
+        - name: Germano
+          sex: M
+      10-31:
+        - name: Quintino
+          sex: M
+        - name: Volfango
+          sex: M
+      11-03:
+        - name: Silvia
+          sex: F
+        - name: Martino
+          sex: M
+        - name: Uberto
+          sex: M
+      11-04:
+        - name: Carlo
+          sex: M
+      11-05:
+        - name: Zaccaria
+          sex: M
+        - name: Elisabetta
+          sex: F
+      11-06:
+        - name: Leonardo
+          sex: M
+      11-07:
+        - name: Ernesto
+          sex: M
+        - name: Prosdocimo
+          sex: M
+      11-08:
+        - name: Goffredo
+          sex: M
+        - name: Adeodato
+          sex: M
+      11-09:
+        - name: Oreste
+          sex: M
+        - name: Teodoro
+          sex: M
+      11-10:
+        - name: Leone
+          sex: M
+        - name: Andrea
+          sex: M
+      11-11:
+        - name: Martino
+          sex: M
+      11-12:
+        - name: Giosafat
+          sex: M
+        - name: Renato
+          sex: M
+      11-13:
+        - name: Diego
+          sex: M
+        - name: Omobono
+          sex: M
+      11-14:
+        - name: Giocondo
+          sex: M
+      11-15:
+        - name: Alberto
+          sex: M
+        - name: Leopoldo
+          sex: M
+      11-16:
+        - name: Margherita
+          sex: F
+        - name: Geltrude
+          sex: F
+      11-17:
+        - name: Elisabetta
+          sex: F
+      11-18:
+        - name: Oddone
+          sex: M
+      11-19:
+        - name: Fausto
+          sex: M
+      11-20:
+        - name: Edmondo
+          sex: M
+        - name: Ottavio
+          sex: M
+      11-22:
+        - name: Cecilia
+          sex: F
+      11-23:
+        - name: Clemente
+          sex: M
+        - name: Colombano
+          sex: M
+      11-24:
+        - name: Flora
+          sex: F
+      11-25:
+        - name: Caterina
+          sex: F
+      11-26:
+        - name: Corrado
+          sex: M
+        - name: Leonardo
+          sex: M
+      11-27:
+        - name: Virgilio
+          sex: M
+      11-28:
+        - name: Giacomo
+          sex: M
+      11-29:
+        - name: Saturnino
+          sex: M
+      11-30:
+        - name: Andrea
+          sex: M
+      12-01:
+        - name: Eligio
+          sex: M
+        - name: Ansano
+          sex: M
+      12-02:
+        - name: Bibiana
+          sex: F
+        - name: Viviana
+          sex: F
+      12-03:
+        - name: Francesco
+          sex: M
+        - name: Saverio
+          sex: M
+      12-04:
+        - name: Barbara
+          sex: F
+      12-05:
+        - name: Saba
+          sex: M
+      12-06:
+        - name: Nicola
+          sex: M
+      12-07:
+        - name: Ambrogio
+          sex: M
+      12-08:
+        - name: Concetta
+          sex: F
+        - name: Immacolata
+          sex: F
+      12-09:
+        - name: Siro
+          sex: M
+      12-10:
+        - name: Loreto
+          sex: M
+        - name: Eulalia
+          sex: F
+      12-11:
+        - name: Damaso
+          sex: M
+        - name: Sabino
+          sex: M
+      12-12:
+        - name: Giovanna
+          sex: F
+      12-13:
+        - name: Lucia
+          sex: F
+      12-14:
+        - name: Giovanni
+          sex: M
+      12-15:
+        - name: Valeriano
+          sex: M
+        - name: Virginia
+          sex: F
+      12-16:
+        - name: Adelaide
+          sex: F
+        - name: Albina
+          sex: F
+      12-17:
+        - name: Lazzaro
+          sex: M
+        - name: Olimpia
+          sex: F
+      12-18:
+        - name: Graziano
+          sex: M
+      12-19:
+        - name: Nemesio
+          sex: M
+        - name: Fausta
+          sex: F
+      12-20:
+        - name: Liberato
+          sex: M
+      12-21:
+        - name: Pietro
+          sex: M
+      12-22:
+        - name: Francesca
+          sex: F
+      12-23:
+        - name: Vittoria
+          sex: F
+        - name: Giovanni
+          sex: M
+      12-24:
+        - name: Adele
+          sex: F
+        - name: Irma
+          sex: F
+      12-25:
+        - name: Natale
+          sex: M
+        - name: Anastasia
+          sex: F
+      12-26:
+        - name: Stefano
+          sex: M
+      12-27:
+        - name: Giovanni
+          sex: M
+        - name: Fabiola
+          sex: F
+      12-29:
+        - name: Davide
+          sex: M
+        - name: Tommaso
+          sex: M
+      12-30:
+        - name: Eugenio
+          sex: M
+        - name: Ruggero
+          sex: M
+      12-31:
+        - name: Silvestro
+          sex: M
+        - name: Melania
+          sex: F
+        - name: Colomba
+          sex: F
