@@ -50,7 +50,7 @@ If you are missing name days from your country please consider [CONTRIBUTING](ht
 
 - **IT**: Italia (not yet)
 
-- **LT**: Lietuva (not yet)
+- **LT**: Lietuva (1551 names)
 
 - **LU**: Lëtzebuerg (not yet)
 
