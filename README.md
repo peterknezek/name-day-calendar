@@ -19,13 +19,13 @@ If you are missing name days from your country please consider [CONTRIBUTING](ht
 <!-- !tree -->
 
 ```
-Countries: 5
+Countries: 6
 ├── SK: Slovenská republika (467 names)
 ├── CZ: Česká republika (445 names)
 ├── ES: España (647 names)
 ├── HU: Magyarország (487 names)
 ├── AT: Österreich (495 names)
-└── PL: Polska (not yet)
+└── PL: Polska (1059 names)
 ```
 
 <!-- tree! -->
@@ -47,7 +47,7 @@ Function's parameters:
 async function getNameOnDate (
   date: `${Month}-${Day}` | Date,
   options?: {
-    lang?: 'SK' | 'CZ' | 'ES' | 'HU' | 'AT';
+    lang?: 'SK' | 'CZ' | 'ES' | 'HU' | 'AT' | 'PL';
     sex?: 'male' | 'female';
   }
 )
@@ -75,6 +75,9 @@ const name: string[] = await getNameOnDate('8-20', { lang: 'HU' }); // ['István
 // get all name days on a specific date and just for Austria.
 const name: string[] = await getNameOnDate('11-15', { lang: 'AT' }); // ['Leopold', 'Albert']
 
+// get all name days on a specific date and just for Poland.
+const name: string[] = await getNameOnDate('6-29', { lang: 'PL' }); // ['Piotr', 'Paweł']
+
 // get all name days on a specific date, just for Slovakia, and just male-specific names
 const name: string[] = await getNameOnDate('6-30', { sex: 'male', lang: 'SK' });
 ```
@@ -95,7 +98,7 @@ Function parameters:
 async function getNameOnDate (
   options: {
     month: number; // 1-12 
-    lang?: 'SK' | 'CZ' | 'ES' | 'HU' | 'AT';
+    lang?: 'SK' | 'CZ' | 'ES' | 'HU' | 'AT' | 'PL';
     sex?: 'male' | 'female';
   }
 )

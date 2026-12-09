@@ -3,8 +3,10 @@ import { describe, expect, test } from 'vitest';
 import namedays_hu_f_3 from '../../data/3/f/HU.json';
 import namedays_hu_m_3 from '../../data/3/m/HU.json';
 import namedays_cz_f from '../../data/6/f/CZ.json';
+import namedays_pl_f from '../../data/6/f/PL.json';
 import namedays_f from '../../data/6/f/SK.json';
 import namedays_cz_m from '../../data/6/m/CZ.json';
+import namedays_pl_m from '../../data/6/m/PL.json';
 import namedays_m from '../../data/6/m/SK.json';
 import namedays_es_f_10 from '../../data/10/f/ES.json';
 import namedays_es_m_10 from '../../data/10/m/ES.json';
@@ -18,6 +20,8 @@ describe('Should return name if date is provided as string', () => {
       'Peter',
       'Pavol',
       'Petra',
+      'Piotr',
+      'Paweł',
       'Péter',
       'Pál',
       'Pedro',
@@ -41,6 +45,8 @@ describe('Should return date if in date format', () => {
       'Peter',
       'Pavol',
       'Petra',
+      'Piotr',
+      'Paweł',
       'Péter',
       'Pál',
       'Pedro',
@@ -120,5 +126,21 @@ describe('Should return names for Austria', () => {
   test('in date format', async () => {
     // Months are 0-indexed in JS
     expect(await getNameOnDate(new Date(2024, 9, 13), { lang: 'AT' })).toEqual(['Koloman', 'Eduard']);
+  });
+});
+
+describe('Should return names for Poland', () => {
+  test('with language only', async () => {
+    expect(await getNameOnDate('6-29', { lang: 'PL' })).toEqual(['Piotr', 'Paweł']);
+    expect(await getNameOnDate(new Date(1988, 11, 24), { lang: 'PL' })).toEqual(['Adam', 'Ewa', 'Irmina']);
+  });
+  test('with language and sex', async () => {
+    expect(await getNameOnDate('6-15', { lang: 'PL', sex: 'female' })).toEqual(namedays_pl_f['6-15']);
+    expect(await getNameOnDate('6-15', { lang: 'PL', sex: 'male' })).toEqual(namedays_pl_m['6-15']);
+    expect(await getNameOnDate('6-15', { lang: 'PL', sex: 'female' })).toEqual(['Jolanta']);
+    expect(await getNameOnDate('6-15', { lang: 'PL', sex: 'male' })).toEqual(['Wit', 'Witold']);
+  });
+  test('on leap day', async () => {
+    expect(await getNameOnDate('2-29', { lang: 'PL' })).toEqual(['Dobronieg', 'Roman']);
   });
 });
