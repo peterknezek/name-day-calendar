@@ -68,7 +68,7 @@ If you are missing name days from your country please consider [CONTRIBUTING](ht
 
 - **SE**: Sverige (627 names)
 
-- **SI**: Slovenija (not yet)
+- **SI**: Slovenija (492 names)
 
 - **SK**: Slovenská republika (467 names)
 
