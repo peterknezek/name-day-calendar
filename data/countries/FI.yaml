@@ -1,0 +1,2031 @@
+# Finland (FI) name days (nimipäivät), Finnish-language calendar.
+# The Finnish name-day calendar is compiled and revised (every five years) by the Almanac Office of the University of
+# Helsinki (Helsingin yliopiston almanakkatoimisto, https://almanakka.helsinki.fi). The university
+# holds the statutory almanac privilege under the Universities Act, so this is the accepted reference printed in Finnish
+# calendars; it is issued by a state university, not a legally binding register of names.
+# Names follow the current Finnish-language list. Only the first four names of each day (in the order the list gives
+# them) are kept, like the SK/CZ calendars; 77 days of the full list have more names. The office's Finland-Swedish
+# (namnsdagar), Sámi and Orthodox name-day lists are not included.
+# Days without a name: 01-01, 12-25 (and 02-29). Some calendars print "Kustaa Aadolf" on 11-06 (Gustavus Adolphus day,
+# a commemoration, not a name); it was left out, the only name on 11-06 is Mimosa.
+namedays:
+  FI:
+    countrie:
+      sk: Suomi
+      en: Finland
+    days:
+      01-02:
+        - name: Aapeli
+          sex: M
+      01-03:
+        - name: Elmo
+          sex: M
+        - name: Elmeri
+          sex: M
+        - name: Elmer
+          sex: M
+      01-04:
+        - name: Ruut
+          sex: F
+        - name: Tiitus
+          sex: M
+      01-05:
+        - name: Lea
+          sex: F
+        - name: Leea
+          sex: F
+      01-06:
+        - name: Harri
+          sex: M
+      01-07:
+        - name: Aku
+          sex: M
+        - name: Aukusti
+          sex: M
+        - name: August
+          sex: M
+      01-08:
+        - name: Titta
+          sex: F
+        - name: Hilppa
+          sex: F
+      01-09:
+        - name: Veikko
+          sex: M
+        - name: Veli
+          sex: M
+        - name: Veijo
+          sex: M
+        - name: Veikka
+          sex: M
+      01-10:
+        - name: Nyyrikki
+          sex: M
+      01-11:
+        - name: Kari
+          sex: M
+        - name: Karri
+          sex: M
+      01-12:
+        - name: Toini
+          sex: F
+      01-13:
+        - name: Nuutti
+          sex: M
+      01-14:
+        - name: Sakari
+          sex: M
+        - name: Saku
+          sex: M
+        - name: Sasu
+          sex: M
+      01-15:
+        - name: Solja
+          sex: F
+      01-16:
+        - name: Ilmari
+          sex: M
+        - name: Ilmo
+          sex: M
+      01-17:
+        - name: Toni
+          sex: M
+        - name: Anton
+          sex: M
+        - name: Antto
+          sex: M
+        - name: Anttoni
+          sex: M
+      01-18:
+        - name: Laura
+          sex: F
+      01-19:
+        - name: Heikki
+          sex: M
+        - name: Henrik
+          sex: M
+        - name: Henna
+          sex: F
+        - name: Henni
+          sex: F
+      01-20:
+        - name: Sebastian
+          sex: M
+      01-21:
+        - name: Aune
+          sex: F
+        - name: Oona
+          sex: F
+        - name: Auni
+          sex: F
+        - name: Netta
+          sex: F
+      01-22:
+        - name: Visa
+          sex: M
+      01-23:
+        - name: Enni
+          sex: F
+        - name: Eine
+          sex: F
+        - name: Eini
+          sex: F
+        - name: Enna
+          sex: F
+      01-24:
+        - name: Senja
+          sex: F
+      01-25:
+        - name: Paavo
+          sex: M
+        - name: Pauli
+          sex: M
+        - name: Paulus
+          sex: M
+        - name: Paavali
+          sex: M
+      01-26:
+        - name: Joonatan
+          sex: M
+      01-27:
+        - name: Viljo
+          sex: M
+      01-28:
+        - name: Kalle
+          sex: M
+        - name: Kaarlo
+          sex: M
+        - name: Kaarle
+          sex: M
+        - name: Mies
+          sex: M
+      01-29:
+        - name: Valtteri
+          sex: M
+      01-30:
+        - name: Irja
+          sex: F
+      01-31:
+        - name: Alli
+          sex: F
+      02-01:
+        - name: Riitta
+          sex: F
+      02-02:
+        - name: Jemina
+          sex: F
+        - name: Aamu
+          sex: F
+        - name: Lumi
+          sex: F
+      02-03:
+        - name: Valo
+          sex: M
+        - name: Hugo
+          sex: M
+      02-04:
+        - name: Armi
+          sex: F
+        - name: Ronja
+          sex: F
+        - name: Mio
+          sex: M
+      02-05:
+        - name: Asser
+          sex: M
+      02-06:
+        - name: Terhi
+          sex: F
+        - name: Teija
+          sex: F
+        - name: Tiia
+          sex: F
+        - name: Tea
+          sex: F
+      02-07:
+        - name: Riku
+          sex: M
+        - name: Rikhard
+          sex: M
+      02-08:
+        - name: Laina
+          sex: F
+      02-09:
+        - name: Raija
+          sex: F
+        - name: Raisa
+          sex: F
+      02-10:
+        - name: Elina
+          sex: F
+        - name: Ella
+          sex: F
+        - name: Ellen
+          sex: F
+        - name: Elle
+          sex: F
+      02-11:
+        - name: Talvikki
+          sex: F
+        - name: Iisa
+          sex: F
+        - name: Isabella
+          sex: F
+      02-12:
+        - name: Elma
+          sex: F
+        - name: Elmi
+          sex: F
+      02-13:
+        - name: Sulo
+          sex: M
+        - name: Sulho
+          sex: M
+      02-14:
+        - name: Voitto
+          sex: M
+        - name: Valentin
+          sex: M
+        - name: Tino
+          sex: M
+      02-15:
+        - name: Sipi
+          sex: M
+        - name: Sippo
+          sex: M
+      02-16:
+        - name: Kai
+          sex: M
+        - name: Kaius
+          sex: M
+      02-17:
+        - name: Väinö
+          sex: M
+        - name: Väinämö
+          sex: M
+        - name: Karita
+          sex: F
+        - name: Rita
+          sex: F
+      02-18:
+        - name: Kaino
+          sex: B
+      02-19:
+        - name: Eija
+          sex: F
+      02-20:
+        - name: Heli
+          sex: F
+        - name: Helinä
+          sex: F
+        - name: Hely
+          sex: F
+        - name: Heljä
+          sex: F
+      02-21:
+        - name: Alva
+          sex: F
+        - name: Keijo
+          sex: M
+      02-22:
+        - name: Tuulikki
+          sex: F
+        - name: Tuuli
+          sex: F
+        - name: Tuulia
+          sex: F
+        - name: Hilda
+          sex: F
+      02-23:
+        - name: Aslak
+          sex: M
+      02-24:
+        - name: Matti
+          sex: M
+        - name: Matias
+          sex: M
+      02-25:
+        - name: Jessica
+          sex: F
+        - name: Tuija
+          sex: F
+        - name: Tuire
+          sex: F
+        - name: Vanessa
+          sex: F
+      02-26:
+        - name: Nestori
+          sex: M
+      02-27:
+        - name: Torsti
+          sex: M
+      02-28:
+        - name: Onni
+          sex: M
+        - name: Sisu
+          sex: M
+      03-01:
+        - name: Alpo
+          sex: M
+        - name: Alpi
+          sex: M
+        - name: Alvi
+          sex: M
+      03-02:
+        - name: Virve
+          sex: F
+        - name: Virva
+          sex: F
+        - name: Fanni
+          sex: F
+        - name: Fiona
+          sex: F
+      03-03:
+        - name: Kauko
+          sex: M
+      03-04:
+        - name: Ari
+          sex: M
+        - name: Arsi
+          sex: M
+        - name: Atro
+          sex: M
+      03-05:
+        - name: Leila
+          sex: F
+        - name: Laila
+          sex: F
+      03-06:
+        - name: Rolf
+          sex: M
+        - name: Tarmo
+          sex: M
+      03-07:
+        - name: Tarja
+          sex: F
+        - name: Taru
+          sex: F
+        - name: Taika
+          sex: F
+      03-08:
+        - name: Vilppu
+          sex: M
+      03-09:
+        - name: Auvo
+          sex: M
+        - name: Edvin
+          sex: M
+      03-10:
+        - name: Aurora
+          sex: F
+        - name: Aura
+          sex: F
+        - name: Auri
+          sex: F
+      03-11:
+        - name: Kalervo
+          sex: M
+      03-12:
+        - name: Reijo
+          sex: M
+        - name: Reko
+          sex: M
+      03-13:
+        - name: Erno
+          sex: M
+        - name: Ernesti
+          sex: M
+        - name: Tarvo
+          sex: M
+      03-14:
+        - name: Matilda
+          sex: F
+        - name: Tilda
+          sex: F
+        - name: Mette
+          sex: F
+        - name: Malla
+          sex: F
+      03-15:
+        - name: Risto
+          sex: M
+      03-16:
+        - name: Ilkka
+          sex: M
+      03-17:
+        - name: Kerttu
+          sex: F
+        - name: Kerttuli
+          sex: F
+      03-18:
+        - name: Eetu
+          sex: M
+        - name: Edvard
+          sex: M
+        - name: Eppu
+          sex: M
+      03-19:
+        - name: Juuso
+          sex: M
+        - name: Josefiina
+          sex: F
+        - name: Jose
+          sex: M
+        - name: Joosef
+          sex: M
+      03-20:
+        - name: Aki
+          sex: M
+        - name: Kim
+          sex: M
+        - name: Joakim
+          sex: M
+        - name: Jooa
+          sex: M
+      03-21:
+        - name: Pentti
+          sex: M
+      03-22:
+        - name: Vihtori
+          sex: M
+        - name: Viktor
+          sex: M
+      03-23:
+        - name: Akseli
+          sex: M
+        - name: Selina
+          sex: F
+      03-24:
+        - name: Gabriel
+          sex: M
+        - name: Kaapo
+          sex: M
+        - name: Kaappo
+          sex: M
+        - name: Kaapro
+          sex: M
+      03-25:
+        - name: Aija
+          sex: F
+        - name: Aava
+          sex: F
+      03-26:
+        - name: Manu
+          sex: M
+        - name: Manne
+          sex: M
+        - name: Immanuel
+          sex: M
+        - name: Immo
+          sex: M
+      03-27:
+        - name: Sauli
+          sex: M
+        - name: Saul
+          sex: M
+      03-28:
+        - name: Armas
+          sex: M
+      03-29:
+        - name: Jouni
+          sex: M
+        - name: Joni
+          sex: M
+        - name: Joonas
+          sex: M
+        - name: Joona
+          sex: M
+      03-30:
+        - name: Usko
+          sex: M
+      03-31:
+        - name: Irma
+          sex: F
+        - name: Irmeli
+          sex: F
+        - name: Aamos
+          sex: M
+      04-01:
+        - name: Raita
+          sex: F
+        - name: Pulmu
+          sex: F
+        - name: Peppi
+          sex: F
+      04-02:
+        - name: Pellervo
+          sex: M
+      04-03:
+        - name: Sampo
+          sex: M
+        - name: Veeti
+          sex: M
+      04-04:
+        - name: Ukko
+          sex: M
+      04-05:
+        - name: Irene
+          sex: F
+        - name: Irina
+          sex: F
+        - name: Ira
+          sex: F
+        - name: Iro
+          sex: F
+      04-06:
+        - name: Ville
+          sex: M
+        - name: Vilho
+          sex: M
+        - name: Viljami
+          sex: M
+        - name: Jami
+          sex: M
+      04-07:
+        - name: Allan
+          sex: M
+        - name: Ahvo
+          sex: M
+      04-08:
+        - name: Suoma
+          sex: F
+        - name: Suometar
+          sex: F
+      04-09:
+        - name: Elias
+          sex: M
+        - name: Eelis
+          sex: M
+        - name: Eeli
+          sex: M
+        - name: Eljas
+          sex: M
+      04-10:
+        - name: Tero
+          sex: M
+      04-11:
+        - name: Verna
+          sex: F
+        - name: Minea
+          sex: F
+        - name: Minka
+          sex: F
+      04-12:
+        - name: Julia
+          sex: F
+        - name: Julius
+          sex: M
+        - name: Janna
+          sex: F
+        - name: Juliaana
+          sex: F
+      04-13:
+        - name: Tellervo
+          sex: F
+      04-14:
+        - name: Taito
+          sex: M
+      04-15:
+        - name: Linda
+          sex: F
+        - name: Tuomi
+          sex: F
+      04-16:
+        - name: Jalo
+          sex: M
+        - name: Patrik
+          sex: M
+      04-17:
+        - name: Otto
+          sex: M
+      04-18:
+        - name: Valto
+          sex: M
+        - name: Valdemar
+          sex: M
+      04-19:
+        - name: Pilvi
+          sex: F
+        - name: Pälvi
+          sex: F
+      04-20:
+        - name: Lauha
+          sex: F
+        - name: Neela
+          sex: F
+        - name: Nella
+          sex: F
+      04-21:
+        - name: Camilla
+          sex: F
+        - name: Anssi
+          sex: M
+        - name: Anselmi
+          sex: M
+      04-22:
+        - name: Alina
+          sex: F
+        - name: Aida
+          sex: F
+      04-23:
+        - name: Yrjö
+          sex: M
+        - name: Jyrki
+          sex: M
+        - name: Jyri
+          sex: M
+        - name: Jiri
+          sex: M
+      04-24:
+        - name: Pertti
+          sex: M
+        - name: Albert
+          sex: M
+        - name: Altti
+          sex: M
+      04-25:
+        - name: Markku
+          sex: M
+        - name: Marko
+          sex: M
+        - name: Markus
+          sex: M
+      04-26:
+        - name: Terttu
+          sex: F
+        - name: Tessa
+          sex: F
+        - name: Teresa
+          sex: F
+      04-27:
+        - name: Merja
+          sex: F
+        - name: Meea
+          sex: F
+      04-28:
+        - name: Ilpo
+          sex: M
+        - name: Tuure
+          sex: M
+        - name: Ilppo
+          sex: M
+      04-29:
+        - name: Teijo
+          sex: M
+      04-30:
+        - name: Mirja
+          sex: F
+        - name: Miia
+          sex: F
+        - name: Mira
+          sex: F
+        - name: Mirva
+          sex: F
+      05-01:
+        - name: Vappu
+          sex: F
+        - name: Valpuri
+          sex: F
+      05-02:
+        - name: Vivian
+          sex: F
+        - name: Vuokko
+          sex: F
+        - name: Viivi
+          sex: F
+      05-03:
+        - name: Outi
+          sex: F
+        - name: Linus
+          sex: M
+      05-04:
+        - name: Roosa
+          sex: F
+        - name: Ruusu
+          sex: F
+        - name: Rosa
+          sex: F
+      05-05:
+        - name: Maini
+          sex: F
+        - name: Melina
+          sex: F
+        - name: Melissa
+          sex: F
+      05-06:
+        - name: Ylermi
+          sex: M
+      05-07:
+        - name: Helmi
+          sex: F
+        - name: Kastehelmi
+          sex: F
+      05-08:
+        - name: Heino
+          sex: M
+      05-09:
+        - name: Timo
+          sex: M
+        - name: Timi
+          sex: M
+      05-10:
+        - name: Aino
+          sex: F
+        - name: Aini
+          sex: F
+        - name: Aina
+          sex: F
+        - name: Ainikki
+          sex: F
+      05-11:
+        - name: Osmo
+          sex: M
+      05-12:
+        - name: Lotta
+          sex: F
+      05-13:
+        - name: Kukka
+          sex: F
+        - name: Floora
+          sex: F
+      05-14:
+        - name: Tuula
+          sex: F
+      05-15:
+        - name: Sofia
+          sex: F
+        - name: Sonja
+          sex: F
+        - name: Sohvi
+          sex: F
+      05-16:
+        - name: Ester
+          sex: F
+        - name: Essi
+          sex: F
+        - name: Esteri
+          sex: F
+      05-17:
+        - name: Maila
+          sex: F
+        - name: Rebekka
+          sex: F
+        - name: Maili
+          sex: F
+        - name: Mailis
+          sex: F
+      05-18:
+        - name: Erkki
+          sex: M
+        - name: Eero
+          sex: M
+        - name: Eerika
+          sex: F
+        - name: Eerik
+          sex: M
+      05-19:
+        - name: Emilia
+          sex: F
+        - name: Emma
+          sex: F
+        - name: Mila
+          sex: F
+        - name: Milena
+          sex: F
+      05-20:
+        - name: Lilian
+          sex: F
+        - name: Lilja
+          sex: F
+        - name: Karoliina
+          sex: F
+        - name: Lila
+          sex: F
+      05-21:
+        - name: Kosti
+          sex: M
+        - name: Konsta
+          sex: M
+        - name: Konstantin
+          sex: M
+      05-22:
+        - name: Hemminki
+          sex: M
+        - name: Hemmo
+          sex: M
+      05-23:
+        - name: Lyydia
+          sex: F
+        - name: Lyyli
+          sex: F
+      05-24:
+        - name: Tuukka
+          sex: M
+        - name: Touko
+          sex: M
+      05-25:
+        - name: Urpo
+          sex: M
+      05-26:
+        - name: Minna
+          sex: F
+        - name: Vilma
+          sex: F
+        - name: Minni
+          sex: F
+        - name: Miina
+          sex: F
+      05-27:
+        - name: Ritva
+          sex: F
+      05-28:
+        - name: Alma
+          sex: F
+      05-29:
+        - name: Oiva
+          sex: M
+        - name: Oliver
+          sex: M
+        - name: Olivia
+          sex: F
+        - name: Livia
+          sex: F
+      05-30:
+        - name: Pasi
+          sex: M
+      05-31:
+        - name: Helka
+          sex: F
+        - name: Helga
+          sex: F
+      06-01:
+        - name: Teemu
+          sex: M
+        - name: Nikodemus
+          sex: M
+      06-02:
+        - name: Venla
+          sex: F
+      06-03:
+        - name: Orvokki
+          sex: F
+        - name: Viola
+          sex: F
+      06-04:
+        - name: Toivo
+          sex: M
+      06-05:
+        - name: Sulevi
+          sex: M
+      06-06:
+        - name: Kustaa
+          sex: M
+        - name: Kyösti
+          sex: M
+        - name: Kustavi
+          sex: M
+      06-07:
+        - name: Suvi
+          sex: F
+        - name: Roope
+          sex: M
+        - name: Robert
+          sex: M
+        - name: Robin
+          sex: M
+      06-08:
+        - name: Salomon
+          sex: M
+        - name: Salomo
+          sex: M
+      06-09:
+        - name: Ensio
+          sex: M
+      06-10:
+        - name: Seppo
+          sex: M
+      06-11:
+        - name: Impi
+          sex: F
+        - name: Immi
+          sex: F
+      06-12:
+        - name: Esko
+          sex: M
+      06-13:
+        - name: Raili
+          sex: F
+        - name: Raila
+          sex: F
+      06-14:
+        - name: Kielo
+          sex: F
+        - name: Pihla
+          sex: F
+      06-15:
+        - name: Mona
+          sex: F
+        - name: Vieno
+          sex: B
+        - name: Moona
+          sex: F
+        - name: Viena
+          sex: F
+      06-16:
+        - name: Päivi
+          sex: F
+        - name: Päivikki
+          sex: F
+        - name: Päivä
+          sex: F
+      06-17:
+        - name: Urho
+          sex: M
+      06-18:
+        - name: Tapio
+          sex: M
+      06-19:
+        - name: Siiri
+          sex: F
+      06-20:
+        - name: Into
+          sex: M
+      06-21:
+        - name: Ahti
+          sex: M
+        - name: Ahto
+          sex: M
+      06-22:
+        - name: Paula
+          sex: F
+        - name: Pauliina
+          sex: F
+        - name: Liina
+          sex: F
+      06-23:
+        - name: Aatu
+          sex: M
+        - name: Aatto
+          sex: M
+        - name: Aadolf
+          sex: M
+      06-24:
+        - name: Johannes
+          sex: M
+        - name: Juhani
+          sex: M
+        - name: Jussi
+          sex: M
+        - name: Jani
+          sex: M
+      06-25:
+        - name: Uuno
+          sex: M
+      06-26:
+        - name: Jorma
+          sex: M
+        - name: Jarmo
+          sex: M
+        - name: Jarkko
+          sex: M
+        - name: Jarno
+          sex: M
+      06-27:
+        - name: Elviira
+          sex: F
+        - name: Elvi
+          sex: F
+      06-28:
+        - name: Leo
+          sex: M
+      06-29:
+        - name: Pekka
+          sex: M
+        - name: Petri
+          sex: M
+        - name: Petra
+          sex: F
+        - name: Peetu
+          sex: M
+      06-30:
+        - name: Päiviö
+          sex: M
+        - name: Päivö
+          sex: M
+      07-01:
+        - name: Aaro
+          sex: M
+        - name: Aaron
+          sex: M
+      07-02:
+        - name: Maria
+          sex: F
+        - name: Maija
+          sex: F
+        - name: Mari
+          sex: F
+        - name: Meeri
+          sex: F
+      07-03:
+        - name: Arvo
+          sex: M
+      07-04:
+        - name: Ulla
+          sex: F
+        - name: Ulpu
+          sex: F
+      07-05:
+        - name: Unto
+          sex: M
+        - name: Untamo
+          sex: M
+      07-06:
+        - name: Esa
+          sex: M
+        - name: Esaias
+          sex: M
+      07-07:
+        - name: Klaus
+          sex: M
+        - name: Launo
+          sex: M
+      07-08:
+        - name: Turo
+          sex: M
+        - name: Turkka
+          sex: M
+      07-09:
+        - name: Jasmin
+          sex: F
+        - name: Ilta
+          sex: F
+        - name: Jade
+          sex: F
+        - name: Nanna
+          sex: F
+      07-10:
+        - name: Saima
+          sex: F
+        - name: Saimi
+          sex: F
+      07-11:
+        - name: Elli
+          sex: F
+        - name: Noora
+          sex: F
+        - name: Nelli
+          sex: F
+        - name: Eleonoora
+          sex: F
+      07-12:
+        - name: Hermanni
+          sex: M
+        - name: Herkko
+          sex: M
+        - name: Herman
+          sex: M
+      07-13:
+        - name: Joel
+          sex: M
+        - name: Ilari
+          sex: M
+        - name: Lari
+          sex: M
+      07-14:
+        - name: Aliisa
+          sex: F
+        - name: Alisa
+          sex: F
+        - name: Alissa
+          sex: F
+      07-15:
+        - name: Rauni
+          sex: F
+        - name: Rauna
+          sex: F
+      07-16:
+        - name: Reino
+          sex: M
+        - name: Rene
+          sex: M
+      07-17:
+        - name: Ossi
+          sex: M
+        - name: Ossian
+          sex: M
+      07-18:
+        - name: Riikka
+          sex: F
+      07-19:
+        - name: Sari
+          sex: F
+        - name: Saara
+          sex: F
+        - name: Sara
+          sex: F
+        - name: Sarita
+          sex: F
+      07-20:
+        - name: Marketta
+          sex: F
+        - name: Maarit
+          sex: F
+        - name: Maaret
+          sex: F
+        - name: Margareeta
+          sex: F
+      07-21:
+        - name: Jonna
+          sex: F
+        - name: Johanna
+          sex: F
+        - name: Hanna
+          sex: F
+        - name: Jenni
+          sex: F
+      07-22:
+        - name: Leena
+          sex: F
+        - name: Leeni
+          sex: F
+        - name: Lenita
+          sex: F
+        - name: Matleena
+          sex: F
+      07-23:
+        - name: Olga
+          sex: F
+        - name: Oili
+          sex: F
+      07-24:
+        - name: Tiina
+          sex: F
+        - name: Kirsti
+          sex: F
+        - name: Kirsi
+          sex: F
+        - name: Kiia
+          sex: F
+      07-25:
+        - name: Jaakko
+          sex: M
+        - name: Jimi
+          sex: M
+        - name: Jasu
+          sex: M
+        - name: Jaakob
+          sex: M
+      07-26:
+        - name: Martta
+          sex: F
+      07-27:
+        - name: Heidi
+          sex: F
+      07-28:
+        - name: Atso
+          sex: M
+      07-29:
+        - name: Olavi
+          sex: M
+        - name: Olli
+          sex: M
+        - name: Uolevi
+          sex: M
+        - name: Uoti
+          sex: M
+      07-30:
+        - name: Asta
+          sex: F
+      07-31:
+        - name: Helena
+          sex: F
+        - name: Elena
+          sex: F
+      08-01:
+        - name: Maire
+          sex: F
+      08-02:
+        - name: Kimmo
+          sex: M
+      08-03:
+        - name: Nea
+          sex: F
+        - name: Linnea
+          sex: F
+        - name: Neea
+          sex: F
+        - name: Vanamo
+          sex: F
+      08-04:
+        - name: Veera
+          sex: F
+      08-05:
+        - name: Salme
+          sex: F
+        - name: Sanelma
+          sex: F
+      08-06:
+        - name: Toimi
+          sex: M
+        - name: Keimo
+          sex: M
+      08-07:
+        - name: Lahja
+          sex: F
+      08-08:
+        - name: Sylvi
+          sex: F
+        - name: Sylvia
+          sex: F
+        - name: Silva
+          sex: F
+      08-09:
+        - name: Erja
+          sex: F
+        - name: Eira
+          sex: F
+        - name: Nadja
+          sex: F
+      08-10:
+        - name: Lauri
+          sex: M
+        - name: Lasse
+          sex: M
+        - name: Lassi
+          sex: M
+      08-11:
+        - name: Sanna
+          sex: F
+        - name: Susanna
+          sex: F
+        - name: Sanni
+          sex: F
+        - name: Susanne
+          sex: F
+      08-12:
+        - name: Klaara
+          sex: F
+        - name: Kiira
+          sex: F
+        - name: Kira
+          sex: F
+      08-13:
+        - name: Jesse
+          sex: M
+        - name: Okko
+          sex: M
+      08-14:
+        - name: Onerva
+          sex: F
+        - name: Kanerva
+          sex: F
+      08-15:
+        - name: Marjatta
+          sex: F
+        - name: Marja
+          sex: F
+        - name: Jaana
+          sex: F
+        - name: Marianna
+          sex: F
+      08-16:
+        - name: Aulis
+          sex: M
+      08-17:
+        - name: Verneri
+          sex: M
+        - name: Venni
+          sex: M
+      08-18:
+        - name: Leevi
+          sex: M
+      08-19:
+        - name: Mauno
+          sex: M
+        - name: Maunu
+          sex: M
+      08-20:
+        - name: Sami
+          sex: M
+        - name: Samuli
+          sex: M
+        - name: Samu
+          sex: M
+        - name: Samuel
+          sex: M
+      08-21:
+        - name: Soini
+          sex: M
+        - name: Veini
+          sex: M
+      08-22:
+        - name: Iivari
+          sex: M
+        - name: Iivo
+          sex: M
+      08-23:
+        - name: Signe
+          sex: F
+        - name: Varma
+          sex: F
+      08-24:
+        - name: Perttu
+          sex: M
+        - name: Bertta
+          sex: F
+      08-25:
+        - name: Loviisa
+          sex: F
+      08-26:
+        - name: Ilmi
+          sex: F
+        - name: Ilma
+          sex: F
+        - name: Ilmatar
+          sex: F
+      08-27:
+        - name: Rauli
+          sex: M
+      08-28:
+        - name: Tauno
+          sex: M
+      08-29:
+        - name: Iina
+          sex: F
+        - name: Iines
+          sex: F
+        - name: Inari
+          sex: F
+        - name: Inna
+          sex: F
+      08-30:
+        - name: Eemil
+          sex: M
+        - name: Eemeli
+          sex: M
+        - name: Eemi
+          sex: M
+      08-31:
+        - name: Arvi
+          sex: M
+      09-01:
+        - name: Pirkka
+          sex: M
+      09-02:
+        - name: Sinikka
+          sex: F
+        - name: Sini
+          sex: F
+        - name: Justus
+          sex: M
+      09-03:
+        - name: Soile
+          sex: F
+        - name: Soili
+          sex: F
+        - name: Soila
+          sex: F
+      09-04:
+        - name: Ansa
+          sex: F
+      09-05:
+        - name: Roni
+          sex: M
+        - name: Mainio
+          sex: M
+      09-06:
+        - name: Asko
+          sex: M
+        - name: Felix
+          sex: M
+      09-07:
+        - name: Miro
+          sex: M
+        - name: Arho
+          sex: M
+        - name: Arhippa
+          sex: M
+        - name: Milo
+          sex: M
+      09-08:
+        - name: Taimi
+          sex: F
+      09-09:
+        - name: Eevert
+          sex: M
+        - name: Isto
+          sex: M
+        - name: Vertti
+          sex: M
+      09-10:
+        - name: Kalevi
+          sex: M
+        - name: Kaleva
+          sex: M
+      09-11:
+        - name: Santeri
+          sex: M
+        - name: Aleksanteri
+          sex: M
+        - name: Santtu
+          sex: M
+        - name: Aleksandra
+          sex: F
+      09-12:
+        - name: Valma
+          sex: F
+        - name: Vilja
+          sex: F
+        - name: Neo
+          sex: M
+      09-13:
+        - name: Orvo
+          sex: M
+      09-14:
+        - name: Iida
+          sex: F
+        - name: Iita
+          sex: F
+        - name: Isla
+          sex: F
+      09-15:
+        - name: Sirpa
+          sex: F
+      09-16:
+        - name: Hilla
+          sex: F
+        - name: Hellevi
+          sex: F
+        - name: Hille
+          sex: F
+        - name: Hillevi
+          sex: F
+      09-17:
+        - name: Aili
+          sex: F
+        - name: Aila
+          sex: F
+      09-18:
+        - name: Tyyne
+          sex: F
+        - name: Tytti
+          sex: F
+        - name: Tyyni
+          sex: F
+      09-19:
+        - name: Reija
+          sex: F
+      09-20:
+        - name: Varpu
+          sex: F
+        - name: Vaula
+          sex: F
+      09-21:
+        - name: Mervi
+          sex: F
+      09-22:
+        - name: Mauri
+          sex: M
+      09-23:
+        - name: Mielikki
+          sex: F
+        - name: Miisa
+          sex: F
+        - name: Minja
+          sex: F
+      09-24:
+        - name: Alvar
+          sex: M
+        - name: Auno
+          sex: M
+      09-25:
+        - name: Kullervo
+          sex: M
+      09-26:
+        - name: Kuisma
+          sex: M
+      09-27:
+        - name: Vesa
+          sex: M
+      09-28:
+        - name: Arja
+          sex: F
+        - name: Lenni
+          sex: M
+        - name: Leon
+          sex: M
+      09-29:
+        - name: Mikko
+          sex: M
+        - name: Mika
+          sex: M
+        - name: Mikael
+          sex: M
+        - name: Miki
+          sex: M
+      09-30:
+        - name: Sirja
+          sex: F
+        - name: Sorja
+          sex: F
+        - name: Siru
+          sex: F
+      10-01:
+        - name: Rauno
+          sex: M
+        - name: Rainer
+          sex: M
+        - name: Raine
+          sex: M
+      10-02:
+        - name: Valio
+          sex: M
+      10-03:
+        - name: Raimo
+          sex: M
+      10-04:
+        - name: Saija
+          sex: F
+        - name: Saila
+          sex: F
+        - name: Sinna
+          sex: F
+        - name: Frans
+          sex: M
+      10-05:
+        - name: Inkeri
+          sex: F
+        - name: Inka
+          sex: F
+      10-06:
+        - name: Pinja
+          sex: F
+        - name: Minttu
+          sex: F
+      10-07:
+        - name: Pirkko
+          sex: F
+        - name: Pirjo
+          sex: F
+        - name: Birgitta
+          sex: F
+        - name: Pirita
+          sex: F
+      10-08:
+        - name: Hilja
+          sex: F
+      10-09:
+        - name: Ilona
+          sex: F
+      10-10:
+        - name: Aleksi
+          sex: M
+        - name: Aleksis
+          sex: M
+      10-11:
+        - name: Otso
+          sex: M
+        - name: Ohto
+          sex: M
+      10-12:
+        - name: Aarre
+          sex: M
+        - name: Aarto
+          sex: M
+      10-13:
+        - name: Taina
+          sex: F
+        - name: Tanja
+          sex: F
+        - name: Taija
+          sex: F
+      10-14:
+        - name: Elsa
+          sex: F
+        - name: Else
+          sex: F
+        - name: Elsi
+          sex: F
+      10-15:
+        - name: Helvi
+          sex: F
+        - name: Heta
+          sex: F
+      10-16:
+        - name: Sirkka
+          sex: F
+        - name: Sirkku
+          sex: F
+        - name: Luna
+          sex: F
+        - name: Stella
+          sex: F
+      10-17:
+        - name: Saana
+          sex: F
+        - name: Saini
+          sex: F
+        - name: Saaga
+          sex: F
+      10-18:
+        - name: Satu
+          sex: F
+        - name: Säde
+          sex: F
+        - name: Luukas
+          sex: M
+        - name: Luka
+          sex: M
+      10-19:
+        - name: Uljas
+          sex: M
+      10-20:
+        - name: Kasperi
+          sex: M
+        - name: Kauno
+          sex: M
+        - name: Jasper
+          sex: M
+        - name: Jesper
+          sex: M
+      10-21:
+        - name: Ursula
+          sex: F
+      10-22:
+        - name: Anja
+          sex: F
+        - name: Anita
+          sex: F
+        - name: Anniina
+          sex: F
+        - name: Nita
+          sex: F
+      10-23:
+        - name: Severi
+          sex: M
+      10-24:
+        - name: Rasmus
+          sex: M
+        - name: Asmo
+          sex: M
+      10-25:
+        - name: Sointu
+          sex: F
+      10-26:
+        - name: Niina
+          sex: F
+        - name: Nina
+          sex: F
+        - name: Amanda
+          sex: F
+        - name: Manta
+          sex: F
+      10-27:
+        - name: Helli
+          sex: F
+        - name: Hellin
+          sex: F
+        - name: Helle
+          sex: F
+        - name: Hellä
+          sex: F
+      10-28:
+        - name: Simo
+          sex: M
+      10-29:
+        - name: Alfred
+          sex: M
+        - name: Urmas
+          sex: M
+      10-30:
+        - name: Eila
+          sex: F
+      10-31:
+        - name: Arto
+          sex: M
+        - name: Arttu
+          sex: M
+        - name: Artturi
+          sex: M
+      11-01:
+        - name: Pyry
+          sex: M
+        - name: Lyly
+          sex: M
+      11-02:
+        - name: Topi
+          sex: M
+        - name: Topias
+          sex: M
+      11-03:
+        - name: Terho
+          sex: M
+      11-04:
+        - name: Hertta
+          sex: F
+      11-05:
+        - name: Reima
+          sex: M
+      11-06:
+        - name: Mimosa
+          sex: F
+      11-07:
+        - name: Kevin
+          sex: M
+        - name: Taisto
+          sex: M
+        - name: Erin
+          sex: F
+      11-08:
+        - name: Aatos
+          sex: M
+      11-09:
+        - name: Teuvo
+          sex: M
+        - name: Teo
+          sex: M
+      11-10:
+        - name: Martin
+          sex: M
+        - name: Martti
+          sex: M
+      11-11:
+        - name: Panu
+          sex: M
+      11-12:
+        - name: Virpi
+          sex: F
+      11-13:
+        - name: Kristian
+          sex: M
+        - name: Ano
+          sex: M
+      11-14:
+        - name: Iiris
+          sex: F
+      11-15:
+        - name: Janina
+          sex: F
+        - name: Janika
+          sex: F
+        - name: Janita
+          sex: F
+        - name: Janette
+          sex: F
+      11-16:
+        - name: Aarne
+          sex: M
+        - name: Aarno
+          sex: M
+        - name: Aarni
+          sex: M
+      11-17:
+        - name: Eino
+          sex: M
+        - name: Einari
+          sex: M
+      11-18:
+        - name: Tenho
+          sex: M
+        - name: Jousia
+          sex: M
+        - name: Max
+          sex: M
+      11-19:
+        - name: Liisa
+          sex: F
+        - name: Elisa
+          sex: F
+        - name: Eliisa
+          sex: F
+        - name: Elisabet
+          sex: F
+      11-20:
+        - name: Jari
+          sex: M
+        - name: Jalmari
+          sex: M
+        - name: Jare
+          sex: M
+      11-21:
+        - name: Hilma
+          sex: F
+      11-22:
+        - name: Silja
+          sex: F
+        - name: Selja
+          sex: F
+        - name: Seela
+          sex: F
+        - name: Cecilia
+          sex: F
+      11-23:
+        - name: Ismo
+          sex: M
+      11-24:
+        - name: Lempi
+          sex: F
+        - name: Lemmikki
+          sex: F
+        - name: Sivi
+          sex: F
+      11-25:
+        - name: Katri
+          sex: F
+        - name: Kaija
+          sex: F
+        - name: Katja
+          sex: F
+        - name: Kaisa
+          sex: F
+      11-26:
+        - name: Sisko
+          sex: F
+      11-27:
+        - name: Hilkka
+          sex: F
+      11-28:
+        - name: Heini
+          sex: F
+        - name: Kaisla
+          sex: F
+      11-29:
+        - name: Aimo
+          sex: M
+      11-30:
+        - name: Antti
+          sex: M
+        - name: Antero
+          sex: M
+        - name: Atte
+          sex: M
+        - name: Andreas
+          sex: M
+      12-01:
+        - name: Oskari
+          sex: M
+        - name: Oskar
+          sex: M
+      12-02:
+        - name: Anelma
+          sex: F
+        - name: Unelma
+          sex: F
+        - name: Unna
+          sex: F
+      12-03:
+        - name: Meri
+          sex: F
+        - name: Vellamo
+          sex: F
+      12-04:
+        - name: Airi
+          sex: F
+        - name: Aira
+          sex: F
+      12-05:
+        - name: Selma
+          sex: F
+      12-06:
+        - name: Niilo
+          sex: M
+        - name: Niko
+          sex: M
+        - name: Niki
+          sex: M
+        - name: Nikolas
+          sex: M
+      12-07:
+        - name: Sampsa
+          sex: M
+      12-08:
+        - name: Kyllikki
+          sex: F
+        - name: Kylli
+          sex: F
+      12-09:
+        - name: Anna
+          sex: F
+        - name: Anne
+          sex: F
+        - name: Anni
+          sex: F
+        - name: Anu
+          sex: F
+      12-10:
+        - name: Jutta
+          sex: F
+      12-11:
+        - name: Tatu
+          sex: M
+        - name: Taneli
+          sex: M
+        - name: Daniel
+          sex: M
+        - name: Daniela
+          sex: F
+      12-12:
+        - name: Tuovi
+          sex: F
+      12-13:
+        - name: Seija
+          sex: F
+      12-14:
+        - name: Jouko
+          sex: M
+      12-15:
+        - name: Heimo
+          sex: M
+        - name: Nooa
+          sex: M
+      12-16:
+        - name: Auli
+          sex: F
+        - name: Aulikki
+          sex: F
+        - name: Aada
+          sex: F
+        - name: Adele
+          sex: F
+      12-17:
+        - name: Raakel
+          sex: F
+      12-18:
+        - name: Aapo
+          sex: M
+        - name: Rami
+          sex: M
+        - name: Aappo
+          sex: M
+      12-19:
+        - name: Iiro
+          sex: M
+        - name: Iisakki
+          sex: M
+        - name: Iikka
+          sex: M
+        - name: Isko
+          sex: M
+      12-20:
+        - name: Benjamin
+          sex: M
+        - name: Kerkko
+          sex: M
+      12-21:
+        - name: Tuomas
+          sex: M
+        - name: Tomi
+          sex: M
+        - name: Tommi
+          sex: M
+        - name: Tuomo
+          sex: M
+      12-22:
+        - name: Raafael
+          sex: M
+      12-23:
+        - name: Senni
+          sex: F
+        - name: Noel
+          sex: M
+      12-24:
+        - name: Aatami
+          sex: M
+        - name: Eeva
+          sex: F
+        - name: Eevi
+          sex: F
+        - name: Eveliina
+          sex: F
+      12-26:
+        - name: Tapani
+          sex: M
+        - name: Teppo
+          sex: M
+        - name: Tahvo
+          sex: M
+      12-27:
+        - name: Hannu
+          sex: M
+        - name: Hannes
+          sex: M
+        - name: Hans
+          sex: M
+      12-28:
+        - name: Piia
+          sex: F
+      12-29:
+        - name: Rauha
+          sex: F
+      12-30:
+        - name: Taavetti
+          sex: M
+        - name: Taavi
+          sex: M
+        - name: Daavid
+          sex: M
+      12-31:
+        - name: Sylvester
+          sex: M
+        - name: Silvo
+          sex: M
