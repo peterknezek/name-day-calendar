@@ -1,26 +1,33 @@
 import mergeWith from 'lodash.mergewith';
 import { describe, expect, test } from 'vitest';
 
+import namedays_cz_f from '../../data/6/f/CZ.json';
 import namedays_f from '../../data/6/f/SK.json';
+import namedays_cz_m from '../../data/6/m/CZ.json';
 import namedays_m from '../../data/6/m/SK.json';
 import { customizerMergeOfCalendars } from '../../utils';
 import { getNamesByMonth } from './getNamesByMonth';
+
+/**
+ * Merge calendars without mutating the imported JSON modules (they are shared with the data loader).
+ */
+const merge = (...calendars: object[]) =>
+  calendars.reduce((acc, curr) => mergeWith(acc, structuredClone(curr), customizerMergeOfCalendars), {});
 
 describe('Feature getNamesByMonth()', () => {
   describe('Should return names', () => {
     test('with all options', async () => {
       expect(await getNamesByMonth({ lang: 'SK', month: 6, sex: 'male' })).toEqual(namedays_m);
       expect(await getNamesByMonth({ lang: 'SK', month: 6, sex: 'female' })).toEqual(namedays_f);
+      expect(await getNamesByMonth({ lang: 'CZ', month: 6, sex: 'male' })).toEqual(namedays_cz_m);
+      expect(await getNamesByMonth({ lang: 'CZ', month: 6, sex: 'female' })).toEqual(namedays_cz_f);
     });
     test('without a gender', async () => {
-      expect(await getNamesByMonth({ lang: 'SK', month: 6 })).toEqual(
-        mergeWith(namedays_f, namedays_m, customizerMergeOfCalendars),
-      );
+      expect(await getNamesByMonth({ lang: 'SK', month: 6 })).toEqual(merge(namedays_f, namedays_m));
+      expect(await getNamesByMonth({ lang: 'CZ', month: 6 })).toEqual(merge(namedays_cz_f, namedays_cz_m));
     });
     test('without a gender and language', async () => {
-      expect(await getNamesByMonth({ month: 6 })).toEqual(
-        mergeWith(namedays_f, namedays_m, customizerMergeOfCalendars),
-      );
+      expect(await getNamesByMonth({ month: 6 })).toEqual(merge(namedays_cz_f, namedays_cz_m, namedays_f, namedays_m));
     });
   });
 });
