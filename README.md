@@ -58,7 +58,7 @@ If you are missing name days from your country please consider [CONTRIBUTING](ht
 
 - **MT**: Malta (82 names)
 
-- **NL**: Nederland (not yet)
+- **NL**: Nederland (399 names)
 
 - **PL**: Polska (1059 names)
 
