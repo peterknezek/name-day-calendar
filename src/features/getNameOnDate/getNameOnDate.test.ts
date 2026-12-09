@@ -12,25 +12,28 @@ import namedays_es_f_10 from '../../data/10/f/ES.json';
 import namedays_es_m_10 from '../../data/10/m/ES.json';
 import namedays_at_f_11 from '../../data/11/f/AT.json';
 import namedays_at_m_11 from '../../data/11/m/AT.json';
+import { ECountryCode, type TStringDate } from '../../types';
 import { getNameOnDate } from './getNameOnDate';
+
+/**
+ * Names of every supported country for a date, in the order the data loader merges them
+ * (countries in reverse order, male names before female names). Country-specific tests live in
+ * `getNameOnDate.<country code>.test.ts`, so adding a country doesn't touch this file.
+ */
+const namesOfAllCountries = async (date: TStringDate | Date) => {
+  const perCountry = await Promise.all(
+    Object.values(ECountryCode).map(async (lang) => [
+      ...((await getNameOnDate(date, { lang, sex: 'male' })) ?? []),
+      ...((await getNameOnDate(date, { lang, sex: 'female' })) ?? []),
+    ]),
+  );
+  return perCountry.reverse().flat();
+};
 
 describe('Should return name if date is provided as string', () => {
   test('without options', async () => {
-    expect(await getNameOnDate('6-29')).toEqual([
-      'Peter',
-      'Pavol',
-      'Petra',
-      'Piotr',
-      'Paweł',
-      'Péter',
-      'Pál',
-      'Pedro',
-      'Pablo',
-      'Petr',
-      'Pavel',
-      'Peter',
-      'Paul',
-    ]);
+    expect(await getNameOnDate('6-29')).toEqual(await namesOfAllCountries('6-29'));
+    expect(await getNameOnDate('6-29')).toEqual(expect.arrayContaining(['Peter', 'Pavol', 'Petra']));
   });
   test('with option defined specific language and sex', async () => {
     expect(await getNameOnDate('6-29', { lang: 'SK', sex: 'female' })).toEqual(namedays_f['6-29']);
@@ -41,21 +44,7 @@ describe('Should return date if in date format', () => {
   test('without options', async () => {
     // Months are 0-indexed in JS
     const date = new Date(1988, 5, 29);
-    expect(await getNameOnDate(date)).toEqual([
-      'Peter',
-      'Pavol',
-      'Petra',
-      'Piotr',
-      'Paweł',
-      'Péter',
-      'Pál',
-      'Pedro',
-      'Pablo',
-      'Petr',
-      'Pavel',
-      'Peter',
-      'Paul',
-    ]);
+    expect(await getNameOnDate(date)).toEqual(await namesOfAllCountries(date));
   });
   test('with option defined specific language and sex', async () => {
     // Months are 0-indexed in JS

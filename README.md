@@ -16,19 +16,61 @@ npm install name-day-calendar
 
 If you are missing name days from your country please consider [CONTRIBUTING](https://github.com/peterknezek/name-day-calendar/blob/main/CONTRIBUTING.md).
 
-<!-- !tree -->
+<!-- One line per country, separated by blank lines, so that pull requests adding different countries don't conflict. -->
 
-```
-Countries: 6
-├── SK: Slovenská republika (467 names)
-├── CZ: Česká republika (445 names)
-├── ES: España (647 names)
-├── HU: Magyarország (487 names)
-├── AT: Österreich (495 names)
-└── PL: Polska (1059 names)
-```
+- **AT**: Österreich (495 names)
 
-<!-- tree! -->
+- **BE**: België / Belgique (not yet)
+
+- **BG**: България (not yet)
+
+- **CY**: Κύπρος (not yet)
+
+- **CZ**: Česká republika (445 names)
+
+- **DE**: Deutschland (not yet)
+
+- **DK**: Danmark (not yet)
+
+- **EE**: Eesti (not yet)
+
+- **ES**: España (647 names)
+
+- **FI**: Suomi (not yet)
+
+- **FR**: France (not yet)
+
+- **GR**: Ελλάδα (not yet)
+
+- **HR**: Hrvatska (not yet)
+
+- **HU**: Magyarország (487 names)
+
+- **IE**: Éire / Ireland (not yet)
+
+- **IT**: Italia (not yet)
+
+- **LT**: Lietuva (not yet)
+
+- **LU**: Lëtzebuerg (not yet)
+
+- **LV**: Latvija (not yet)
+
+- **MT**: Malta (not yet)
+
+- **NL**: Nederland (not yet)
+
+- **PL**: Polska (1059 names)
+
+- **PT**: Portugal (not yet)
+
+- **RO**: România (not yet)
+
+- **SE**: Sverige (not yet)
+
+- **SI**: Slovenija (not yet)
+
+- **SK**: Slovenská republika (467 names)
 
 ## Usage
 
@@ -47,7 +89,7 @@ Function's parameters:
 async function getNameOnDate (
   date: `${Month}-${Day}` | Date,
   options?: {
-    lang?: 'SK' | 'CZ' | 'ES' | 'HU' | 'AT' | 'PL';
+    lang?: CountryCode; // e.g. 'SK', 'CZ', 'PL' (see Supported Countries)
     sex?: 'male' | 'female';
   }
 )
@@ -98,7 +140,7 @@ Function parameters:
 async function getNameOnDate (
   options: {
     month: number; // 1-12 
-    lang?: 'SK' | 'CZ' | 'ES' | 'HU' | 'AT' | 'PL';
+    lang?: CountryCode; // e.g. 'SK', 'CZ', 'PL' (see Supported Countries)
     sex?: 'male' | 'female';
   }
 )

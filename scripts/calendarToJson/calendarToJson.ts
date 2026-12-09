@@ -125,11 +125,22 @@ class CalendarToJson {
     this.createFolderIfNotExist(path.resolve(config.types.countryCodes));
     fs.writeFileSync(
       path.resolve(config.types.countryCodes, 'countryCode.ts'),
-      `export type CountryCode = ${this.countryCodes.map((code) => `'${code}'`).join(' | ')};\n` +
+      `${this.countryCodeType()}\n` +
         `export enum ECountryCode {\n${this.countryCodes.map((code) => `  ${code} = '${code}',`).join('\n')}\n}\n`,
       'utf8',
     );
     fs.writeFileSync(path.resolve(config.types.countryCodes, 'index.ts'), `export * from './countryCode';\n`);
+  }
+
+  /**
+   * `CountryCode` union type, formatted the way Prettier would (one line if it fits, otherwise one member per line).
+   */
+  private countryCodeType() {
+    const members = this.countryCodes.map((code) => `'${code}'`);
+    const singleLine = `export type CountryCode = ${members.join(' | ')};`;
+    return singleLine.length <= 120
+      ? singleLine
+      : `export type CountryCode =\n${members.map((member) => `  | ${member}`).join('\n')};`;
   }
 
   private generateLoaders() {
