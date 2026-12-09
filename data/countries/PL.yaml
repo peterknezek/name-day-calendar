@@ -1,0 +1,2498 @@
+# Poland (PL) name days (imieniny).
+# There is no state-issued (legally binding) name-day calendar in Poland, and neither the Polish Language Council
+# (Rada Języka Polskiego) nor any other public body maintains one. The traditional list derives from the Roman Catholic
+# calendar of saints (General Roman Calendar, Martyrologium Romanum, and the proper calendar of the Church in Poland),
+# supplemented by calendar publishers with Old Polish (Slavic) names, so printed calendars differ in details.
+# Names here are the ones commonly printed in Polish wall and tear-off calendars (2-4 per day), each one cross-checked
+# against two independent compilations of the traditional Polish name-day list. Feast-day titles are left out.
+# 02-29 is included (Dobronieg, Roman), as in Polish calendars.
+namedays:
+  PL:
+    countrie:
+      sk: Polska
+      en: Poland
+    days:
+      01-01:
+        - name: Mieczysław
+          sex: M
+        - name: Mieszko
+          sex: M
+        - name: Masław
+          sex: M
+      01-02:
+        - name: Bazyli
+          sex: M
+        - name: Makary
+          sex: M
+        - name: Achacy
+          sex: M
+      01-03:
+        - name: Genowefa
+          sex: F
+        - name: Danuta
+          sex: F
+        - name: Arleta
+          sex: F
+      01-04:
+        - name: Aniela
+          sex: F
+        - name: Eugeniusz
+          sex: M
+        - name: Tytus
+          sex: M
+      01-05:
+        - name: Edward
+          sex: M
+        - name: Szymon
+          sex: M
+      01-06:
+        - name: Kacper
+          sex: M
+        - name: Melchior
+          sex: M
+        - name: Baltazar
+          sex: M
+      01-07:
+        - name: Lucjan
+          sex: M
+        - name: Julian
+          sex: M
+        - name: Walenty
+          sex: M
+      01-08:
+        - name: Seweryn
+          sex: M
+        - name: Mścisław
+          sex: M
+      01-09:
+        - name: Marcelina
+          sex: F
+        - name: Julianna
+          sex: F
+        - name: Antoni
+          sex: M
+      01-10:
+        - name: Wilhelm
+          sex: M
+        - name: Jan
+          sex: M
+        - name: Agaton
+          sex: M
+      01-11:
+        - name: Honorata
+          sex: F
+        - name: Matylda
+          sex: F
+        - name: Feliks
+          sex: M
+      01-12:
+        - name: Arkadiusz
+          sex: M
+        - name: Benedykt
+          sex: M
+        - name: Czesława
+          sex: F
+      01-13:
+        - name: Weronika
+          sex: F
+        - name: Bogumił
+          sex: M
+        - name: Bogusława
+          sex: F
+      01-14:
+        - name: Feliks
+          sex: M
+        - name: Nina
+          sex: F
+        - name: Odo
+          sex: M
+      01-15:
+        - name: Paweł
+          sex: M
+        - name: Aleksander
+          sex: M
+        - name: Dąbrówka
+          sex: F
+      01-16:
+        - name: Marcel
+          sex: M
+        - name: Włodzimierz
+          sex: M
+      01-17:
+        - name: Antoni
+          sex: M
+        - name: Rościsław
+          sex: M
+        - name: Jan
+          sex: M
+      01-18:
+        - name: Małgorzata
+          sex: F
+        - name: Piotr
+          sex: M
+        - name: Krystyna
+          sex: F
+      01-19:
+        - name: Henryk
+          sex: M
+        - name: Mariusz
+          sex: M
+        - name: Marta
+          sex: F
+      01-20:
+        - name: Fabian
+          sex: M
+        - name: Sebastian
+          sex: M
+      01-21:
+        - name: Agnieszka
+          sex: F
+        - name: Jarosław
+          sex: M
+        - name: Jarosława
+          sex: F
+      01-22:
+        - name: Wincenty
+          sex: M
+        - name: Anastazy
+          sex: M
+        - name: Dorian
+          sex: M
+      01-23:
+        - name: Ildefons
+          sex: M
+        - name: Rajmund
+          sex: M
+        - name: Jan
+          sex: M
+      01-24:
+        - name: Felicja
+          sex: F
+        - name: Rafał
+          sex: M
+        - name: Tymoteusz
+          sex: M
+      01-25:
+        - name: Paweł
+          sex: M
+        - name: Miłosz
+          sex: M
+        - name: Tatiana
+          sex: F
+      01-26:
+        - name: Paula
+          sex: F
+        - name: Tymoteusz
+          sex: M
+        - name: Wanda
+          sex: F
+      01-27:
+        - name: Angelika
+          sex: F
+        - name: Julian
+          sex: M
+        - name: Ilona
+          sex: F
+      01-28:
+        - name: Tomasz
+          sex: M
+        - name: Karol
+          sex: M
+        - name: Piotr
+          sex: M
+      01-29:
+        - name: Zdzisław
+          sex: M
+        - name: Walerian
+          sex: M
+      01-30:
+        - name: Maciej
+          sex: M
+        - name: Martyna
+          sex: F
+        - name: Feliks
+          sex: M
+      01-31:
+        - name: Jan
+          sex: M
+        - name: Marcela
+          sex: F
+        - name: Ludwika
+          sex: F
+      02-01:
+        - name: Brygida
+          sex: F
+        - name: Ignacy
+          sex: M
+        - name: Paweł
+          sex: M
+      02-02:
+        - name: Maria
+          sex: F
+        - name: Joanna
+          sex: F
+        - name: Miłosława
+          sex: F
+      02-03:
+        - name: Błażej
+          sex: M
+        - name: Hipolit
+          sex: M
+        - name: Oskar
+          sex: M
+      02-04:
+        - name: Andrzej
+          sex: M
+        - name: Weronika
+          sex: F
+        - name: Mariusz
+          sex: M
+      02-05:
+        - name: Agata
+          sex: F
+        - name: Adelajda
+          sex: F
+      02-06:
+        - name: Dorota
+          sex: F
+        - name: Bohdan
+          sex: M
+        - name: Paweł
+          sex: M
+      02-07:
+        - name: Ryszard
+          sex: M
+        - name: Romuald
+          sex: M
+        - name: Alfons
+          sex: M
+      02-08:
+        - name: Sebastian
+          sex: M
+        - name: Piotr
+          sex: M
+        - name: Jan
+          sex: M
+      02-09:
+        - name: Apolonia
+          sex: F
+        - name: Eryk
+          sex: M
+        - name: Cyryl
+          sex: M
+      02-10:
+        - name: Scholastyka
+          sex: F
+        - name: Elwira
+          sex: F
+        - name: Jacek
+          sex: M
+      02-11:
+        - name: Lucjan
+          sex: M
+        - name: Olgierd
+          sex: M
+        - name: Maria
+          sex: F
+      02-12:
+        - name: Eulalia
+          sex: F
+        - name: Modest
+          sex: M
+        - name: Julian
+          sex: M
+      02-13:
+        - name: Grzegorz
+          sex: M
+        - name: Katarzyna
+          sex: F
+        - name: Jordan
+          sex: M
+      02-14:
+        - name: Walenty
+          sex: M
+        - name: Cyryl
+          sex: M
+        - name: Józef
+          sex: M
+      02-15:
+        - name: Jowita
+          sex: F
+        - name: Faustyn
+          sex: M
+        - name: Georgina
+          sex: F
+      02-16:
+        - name: Julianna
+          sex: F
+        - name: Daniel
+          sex: M
+        - name: Samuel
+          sex: M
+      02-17:
+        - name: Zbigniew
+          sex: M
+        - name: Łukasz
+          sex: M
+        - name: Franciszek
+          sex: M
+      02-18:
+        - name: Konstancja
+          sex: F
+        - name: Albert
+          sex: M
+        - name: Więcesława
+          sex: F
+      02-19:
+        - name: Konrad
+          sex: M
+        - name: Arnold
+          sex: M
+        - name: Henryk
+          sex: M
+      02-20:
+        - name: Leon
+          sex: M
+        - name: Ludmiła
+          sex: F
+        - name: Ludomiła
+          sex: F
+      02-21:
+        - name: Eleonora
+          sex: F
+        - name: Fortunat
+          sex: M
+        - name: Kiejstut
+          sex: M
+      02-22:
+        - name: Małgorzata
+          sex: F
+        - name: Marta
+          sex: F
+        - name: Piotr
+          sex: M
+      02-23:
+        - name: Damian
+          sex: M
+        - name: Romana
+          sex: F
+        - name: Seweryn
+          sex: M
+      02-24:
+        - name: Maciej
+          sex: M
+        - name: Bogusz
+          sex: M
+        - name: Piotr
+          sex: M
+      02-25:
+        - name: Cezary
+          sex: M
+        - name: Małgorzata
+          sex: F
+        - name: Bolebor
+          sex: M
+      02-26:
+        - name: Mirosław
+          sex: M
+        - name: Aleksander
+          sex: M
+        - name: Bogumił
+          sex: M
+      02-27:
+        - name: Gabriel
+          sex: M
+        - name: Anastazja
+          sex: F
+        - name: Aleksander
+          sex: M
+      02-28:
+        - name: Roman
+          sex: M
+        - name: Józef
+          sex: M
+      02-29:
+        - name: Dobronieg
+          sex: M
+        - name: Roman
+          sex: M
+      03-01:
+        - name: Albin
+          sex: M
+        - name: Antonina
+          sex: F
+        - name: Radosław
+          sex: M
+      03-02:
+        - name: Helena
+          sex: F
+        - name: Henryk
+          sex: M
+        - name: Paweł
+          sex: M
+      03-03:
+        - name: Kunegunda
+          sex: F
+        - name: Maryna
+          sex: F
+        - name: Hieronim
+          sex: M
+      03-04:
+        - name: Kazimierz
+          sex: M
+        - name: Łucja
+          sex: F
+        - name: Adrian
+          sex: M
+      03-05:
+        - name: Fryderyk
+          sex: M
+        - name: Wacław
+          sex: M
+        - name: Adrian
+          sex: M
+      03-06:
+        - name: Róża
+          sex: F
+        - name: Wiktor
+          sex: M
+        - name: Eugenia
+          sex: F
+      03-07:
+        - name: Tomasz
+          sex: M
+        - name: Felicyta
+          sex: F
+        - name: Paweł
+          sex: M
+      03-08:
+        - name: Beata
+          sex: F
+        - name: Wincenty
+          sex: M
+        - name: Jan
+          sex: M
+      03-09:
+        - name: Franciszka
+          sex: F
+        - name: Katarzyna
+          sex: F
+        - name: Dominik
+          sex: M
+      03-10:
+        - name: Cyprian
+          sex: M
+        - name: Aleksander
+          sex: M
+      03-11:
+        - name: Benedykt
+          sex: M
+        - name: Konstanty
+          sex: M
+        - name: Edwin
+          sex: M
+      03-12:
+        - name: Grzegorz
+          sex: M
+        - name: Bernard
+          sex: M
+        - name: Józefina
+          sex: F
+      03-13:
+        - name: Krystyna
+          sex: F
+        - name: Bożena
+          sex: F
+        - name: Ernest
+          sex: M
+      03-14:
+        - name: Matylda
+          sex: F
+        - name: Leon
+          sex: M
+        - name: Ewa
+          sex: F
+      03-15:
+        - name: Klemens
+          sex: M
+        - name: Ludwika
+          sex: F
+        - name: Longin
+          sex: M
+      03-16:
+        - name: Izabela
+          sex: F
+        - name: Hilary
+          sex: M
+        - name: Herbert
+          sex: M
+      03-17:
+        - name: Patryk
+          sex: M
+        - name: Zbigniew
+          sex: M
+        - name: Gertruda
+          sex: F
+      03-18:
+        - name: Cyryl
+          sex: M
+        - name: Edward
+          sex: M
+        - name: Aleksander
+          sex: M
+      03-19:
+        - name: Józef
+          sex: M
+        - name: Bogdan
+          sex: M
+      03-20:
+        - name: Klaudia
+          sex: F
+        - name: Eufemia
+          sex: F
+        - name: Aleksandra
+          sex: F
+      03-21:
+        - name: Benedykt
+          sex: M
+        - name: Lubomira
+          sex: F
+        - name: Mikołaj
+          sex: M
+      03-22:
+        - name: Bogusław
+          sex: M
+        - name: Katarzyna
+          sex: F
+        - name: Godzisław
+          sex: M
+      03-23:
+        - name: Pelagia
+          sex: F
+        - name: Feliks
+          sex: M
+        - name: Oktawian
+          sex: M
+      03-24:
+        - name: Marek
+          sex: M
+        - name: Gabriel
+          sex: M
+        - name: Szymon
+          sex: M
+      03-25:
+        - name: Maria
+          sex: F
+        - name: Wieńczysław
+          sex: M
+        - name: Ireneusz
+          sex: M
+      03-26:
+        - name: Emanuel
+          sex: M
+        - name: Larysa
+          sex: F
+        - name: Teodor
+          sex: M
+      03-27:
+        - name: Lidia
+          sex: F
+        - name: Ernest
+          sex: M
+        - name: Jan
+          sex: M
+      03-28:
+        - name: Aniela
+          sex: F
+        - name: Jan
+          sex: M
+        - name: Antoni
+          sex: M
+      03-29:
+        - name: Cyryl
+          sex: M
+        - name: Eustachy
+          sex: M
+      03-30:
+        - name: Amelia
+          sex: F
+        - name: Leonard
+          sex: M
+        - name: Aniela
+          sex: F
+      03-31:
+        - name: Beniamin
+          sex: M
+        - name: Kornelia
+          sex: F
+        - name: Gwidon
+          sex: M
+      04-01:
+        - name: Grażyna
+          sex: F
+        - name: Zbigniew
+          sex: M
+        - name: Hugo
+          sex: M
+      04-02:
+        - name: Franciszek
+          sex: M
+        - name: Władysław
+          sex: M
+      04-03:
+        - name: Ryszard
+          sex: M
+        - name: Pankracy
+          sex: M
+        - name: Antoni
+          sex: M
+      04-04:
+        - name: Izydor
+          sex: M
+        - name: Wacław
+          sex: M
+        - name: Ambroży
+          sex: M
+      04-05:
+        - name: Irena
+          sex: F
+        - name: Wincenty
+          sex: M
+        - name: Borzywoj
+          sex: M
+      04-06:
+        - name: Celestyn
+          sex: M
+        - name: Wilhelm
+          sex: M
+        - name: Ireneusz
+          sex: M
+      04-07:
+        - name: Herman
+          sex: M
+        - name: Donat
+          sex: M
+        - name: Rufin
+          sex: M
+      04-08:
+        - name: Cezary
+          sex: M
+        - name: Dionizy
+          sex: M
+        - name: Radosław
+          sex: M
+      04-09:
+        - name: Maja
+          sex: F
+        - name: Dymitr
+          sex: M
+        - name: Dobrosława
+          sex: F
+      04-10:
+        - name: Michał
+          sex: M
+        - name: Makary
+          sex: M
+        - name: Daniel
+          sex: M
+      04-11:
+        - name: Filip
+          sex: M
+        - name: Leon
+          sex: M
+        - name: Jaromir
+          sex: M
+      04-12:
+        - name: Juliusz
+          sex: M
+        - name: Zenon
+          sex: M
+        - name: Andrzej
+          sex: M
+      04-13:
+        - name: Przemysław
+          sex: M
+        - name: Hermenegilda
+          sex: F
+        - name: Marcin
+          sex: M
+      04-14:
+        - name: Justyna
+          sex: F
+        - name: Maria
+          sex: F
+        - name: Julianna
+          sex: F
+      04-15:
+        - name: Wacław
+          sex: M
+        - name: Anastazja
+          sex: F
+        - name: Tytus
+          sex: M
+      04-16:
+        - name: Bernadeta
+          sex: F
+        - name: Julia
+          sex: F
+        - name: Benedykt
+          sex: M
+      04-17:
+        - name: Robert
+          sex: M
+        - name: Rudolf
+          sex: M
+        - name: Anicet
+          sex: M
+      04-18:
+        - name: Bogusław
+          sex: M
+        - name: Apoloniusz
+          sex: M
+        - name: Gościsław
+          sex: M
+      04-19:
+        - name: Adolf
+          sex: M
+        - name: Tymon
+          sex: M
+        - name: Leon
+          sex: M
+      04-20:
+        - name: Czesław
+          sex: M
+        - name: Agnieszka
+          sex: F
+        - name: Teodor
+          sex: M
+      04-21:
+        - name: Bartosz
+          sex: M
+        - name: Feliks
+          sex: M
+        - name: Anzelm
+          sex: M
+      04-22:
+        - name: Kaja
+          sex: F
+        - name: Łukasz
+          sex: M
+        - name: Teodor
+          sex: M
+      04-23:
+        - name: Wojciech
+          sex: M
+        - name: Jerzy
+          sex: M
+        - name: Gerard
+          sex: M
+      04-24:
+        - name: Grzegorz
+          sex: M
+        - name: Aleksander
+          sex: M
+        - name: Horacy
+          sex: M
+      04-25:
+        - name: Marek
+          sex: M
+        - name: Jarosław
+          sex: M
+      04-26:
+        - name: Marzena
+          sex: F
+        - name: Maria
+          sex: F
+        - name: Spycimir
+          sex: M
+      04-27:
+        - name: Zyta
+          sex: F
+        - name: Teofil
+          sex: M
+        - name: Piotr
+          sex: M
+      04-28:
+        - name: Paweł
+          sex: M
+        - name: Waleria
+          sex: F
+        - name: Witalis
+          sex: M
+      04-29:
+        - name: Piotr
+          sex: M
+        - name: Robert
+          sex: M
+        - name: Bogusław
+          sex: M
+      04-30:
+        - name: Marian
+          sex: M
+        - name: Katarzyna
+          sex: F
+        - name: Jakub
+          sex: M
+      05-01:
+        - name: Józef
+          sex: M
+        - name: Jeremiasz
+          sex: M
+        - name: Filip
+          sex: M
+      05-02:
+        - name: Zygmunt
+          sex: M
+        - name: Atanazy
+          sex: M
+        - name: Anatol
+          sex: M
+      05-03:
+        - name: Maria
+          sex: F
+        - name: Antonina
+          sex: F
+        - name: Aleksander
+          sex: M
+      05-04:
+        - name: Monika
+          sex: F
+        - name: Florian
+          sex: M
+        - name: Michał
+          sex: M
+      05-05:
+        - name: Irena
+          sex: F
+        - name: Waldemar
+          sex: M
+        - name: Pius
+          sex: M
+      05-06:
+        - name: Jan
+          sex: M
+        - name: Judyta
+          sex: F
+        - name: Filip
+          sex: M
+      05-07:
+        - name: Ludmiła
+          sex: F
+        - name: Gizela
+          sex: F
+        - name: Domicela
+          sex: F
+      05-08:
+        - name: Stanisław
+          sex: M
+        - name: Michał
+          sex: M
+      05-09:
+        - name: Bożydar
+          sex: M
+        - name: Grzegorz
+          sex: M
+        - name: Karolina
+          sex: F
+      05-10:
+        - name: Jan
+          sex: M
+        - name: Częstomir
+          sex: M
+      05-11:
+        - name: Franciszek
+          sex: M
+        - name: Mamert
+          sex: M
+        - name: Ignacy
+          sex: M
+      05-12:
+        - name: Pankracy
+          sex: M
+        - name: Dominik
+          sex: M
+        - name: Joanna
+          sex: F
+      05-13:
+        - name: Serwacy
+          sex: M
+        - name: Robert
+          sex: M
+        - name: Gloria
+          sex: F
+      05-14:
+        - name: Bonifacy
+          sex: M
+        - name: Maciej
+          sex: M
+        - name: Dobiesław
+          sex: M
+      05-15:
+        - name: Zofia
+          sex: F
+        - name: Nadzieja
+          sex: F
+        - name: Izydor
+          sex: M
+      05-16:
+        - name: Andrzej
+          sex: M
+        - name: Jędrzej
+          sex: M
+        - name: Szymon
+          sex: M
+      05-17:
+        - name: Paschalis
+          sex: M
+        - name: Weronika
+          sex: F
+        - name: Sławomir
+          sex: M
+      05-18:
+        - name: Eryk
+          sex: M
+        - name: Feliks
+          sex: M
+        - name: Aleksandra
+          sex: F
+      05-19:
+        - name: Iwo
+          sex: M
+        - name: Mikołaj
+          sex: M
+        - name: Piotr
+          sex: M
+      05-20:
+        - name: Bernardyn
+          sex: M
+        - name: Teodor
+          sex: M
+        - name: Wiktoria
+          sex: F
+      05-21:
+        - name: Wiktor
+          sex: M
+        - name: Tymoteusz
+          sex: M
+        - name: Jan
+          sex: M
+      05-22:
+        - name: Helena
+          sex: F
+        - name: Wiesław
+          sex: M
+        - name: Julia
+          sex: F
+      05-23:
+        - name: Michał
+          sex: M
+        - name: Iwona
+          sex: F
+        - name: Dezydery
+          sex: M
+      05-24:
+        - name: Joanna
+          sex: F
+        - name: Zuzanna
+          sex: F
+        - name: Jan
+          sex: M
+      05-25:
+        - name: Grzegorz
+          sex: M
+        - name: Urban
+          sex: M
+        - name: Imisława
+          sex: F
+      05-26:
+        - name: Filip
+          sex: M
+        - name: Paulina
+          sex: F
+        - name: Ewelina
+          sex: F
+      05-27:
+        - name: Jan
+          sex: M
+        - name: Juliusz
+          sex: M
+        - name: Magdalena
+          sex: F
+      05-28:
+        - name: Augustyn
+          sex: M
+        - name: Jaromir
+          sex: M
+        - name: Wilhelm
+          sex: M
+      05-29:
+        - name: Maria
+          sex: F
+        - name: Magdalena
+          sex: F
+        - name: Maksymilian
+          sex: M
+      05-30:
+        - name: Joanna
+          sex: F
+        - name: Ferdynand
+          sex: M
+        - name: Feliks
+          sex: M
+      05-31:
+        - name: Aniela
+          sex: F
+        - name: Petronela
+          sex: F
+        - name: Kamila
+          sex: F
+      06-01:
+        - name: Jakub
+          sex: M
+        - name: Konrad
+          sex: M
+        - name: Justyn
+          sex: M
+      06-02:
+        - name: Marianna
+          sex: F
+        - name: Erazm
+          sex: M
+        - name: Piotr
+          sex: M
+      06-03:
+        - name: Leszek
+          sex: M
+        - name: Tamara
+          sex: F
+        - name: Karol
+          sex: M
+      06-04:
+        - name: Franciszek
+          sex: M
+        - name: Karol
+          sex: M
+      06-05:
+        - name: Bonifacy
+          sex: M
+        - name: Walter
+          sex: M
+        - name: Dobrociech
+          sex: M
+      06-06:
+        - name: Norbert
+          sex: M
+        - name: Laurenty
+          sex: M
+        - name: Paulina
+          sex: F
+      06-07:
+        - name: Robert
+          sex: M
+        - name: Wiesław
+          sex: M
+        - name: Paweł
+          sex: M
+      06-08:
+        - name: Medard
+          sex: M
+        - name: Maksym
+          sex: M
+        - name: Seweryn
+          sex: M
+      06-09:
+        - name: Felicjan
+          sex: M
+        - name: Pelagia
+          sex: F
+        - name: Anna
+          sex: F
+      06-10:
+        - name: Bogumił
+          sex: M
+        - name: Małgorzata
+          sex: F
+        - name: Edgar
+          sex: M
+      06-11:
+        - name: Barnaba
+          sex: M
+        - name: Radomił
+          sex: M
+        - name: Feliks
+          sex: M
+      06-12:
+        - name: Jan
+          sex: M
+        - name: Onufry
+          sex: M
+        - name: Leon
+          sex: M
+      06-13:
+        - name: Antoni
+          sex: M
+        - name: Lucjan
+          sex: M
+        - name: Tobiasz
+          sex: M
+      06-14:
+        - name: Justyn
+          sex: M
+        - name: Eliza
+          sex: F
+        - name: Ninogniew
+          sex: M
+      06-15:
+        - name: Wit
+          sex: M
+        - name: Jolanta
+          sex: F
+        - name: Witold
+          sex: M
+      06-16:
+        - name: Alina
+          sex: F
+        - name: Benon
+          sex: M
+        - name: Justyna
+          sex: F
+      06-17:
+        - name: Adolf
+          sex: M
+        - name: Laura
+          sex: F
+        - name: Marcjan
+          sex: M
+      06-18:
+        - name: Elżbieta
+          sex: F
+        - name: Marek
+          sex: M
+        - name: Paula
+          sex: F
+      06-19:
+        - name: Gerwazy
+          sex: M
+        - name: Protazy
+          sex: M
+        - name: Julianna
+          sex: F
+      06-20:
+        - name: Bogna
+          sex: F
+        - name: Florentyna
+          sex: F
+        - name: Rafał
+          sex: M
+      06-21:
+        - name: Alicja
+          sex: F
+        - name: Alojzy
+          sex: M
+        - name: Rudolf
+          sex: M
+      06-22:
+        - name: Paulina
+          sex: F
+        - name: Tomasz
+          sex: M
+      06-23:
+        - name: Wanda
+          sex: F
+        - name: Zenon
+          sex: M
+        - name: Józef
+          sex: M
+      06-24:
+        - name: Jan
+          sex: M
+        - name: Danuta
+          sex: F
+      06-25:
+        - name: Łucja
+          sex: F
+        - name: Wilhelm
+          sex: M
+        - name: Prosper
+          sex: M
+      06-26:
+        - name: Jan
+          sex: M
+        - name: Paweł
+          sex: M
+        - name: Jeremiasz
+          sex: M
+      06-27:
+        - name: Władysław
+          sex: M
+        - name: Cyryl
+          sex: M
+      06-28:
+        - name: Leon
+          sex: M
+        - name: Ireneusz
+          sex: M
+      06-29:
+        - name: Piotr
+          sex: M
+        - name: Paweł
+          sex: M
+      06-30:
+        - name: Emilia
+          sex: F
+        - name: Lucyna
+          sex: F
+      07-01:
+        - name: Halina
+          sex: F
+        - name: Marian
+          sex: M
+        - name: Bogusław
+          sex: M
+      07-02:
+        - name: Maria
+          sex: F
+        - name: Urban
+          sex: M
+        - name: Jagoda
+          sex: F
+      07-03:
+        - name: Jacek
+          sex: M
+        - name: Anatol
+          sex: M
+        - name: Leon
+          sex: M
+      07-04:
+        - name: Elżbieta
+          sex: F
+        - name: Malwina
+          sex: F
+        - name: Innocenty
+          sex: M
+      07-05:
+        - name: Antoni
+          sex: M
+        - name: Karolina
+          sex: F
+        - name: Wilhelm
+          sex: M
+      07-06:
+        - name: Dominika
+          sex: F
+        - name: Łucja
+          sex: F
+      07-07:
+        - name: Cyryl
+          sex: M
+        - name: Metody
+          sex: M
+        - name: Antoni
+          sex: M
+      07-08:
+        - name: Elżbieta
+          sex: F
+        - name: Edgar
+          sex: M
+        - name: Prokop
+          sex: M
+      07-09:
+        - name: Weronika
+          sex: F
+        - name: Zenon
+          sex: M
+        - name: Mikołaj
+          sex: M
+      07-10:
+        - name: Amelia
+          sex: F
+        - name: Witalis
+          sex: M
+        - name: Filip
+          sex: M
+      07-11:
+        - name: Olga
+          sex: F
+        - name: Kalina
+          sex: F
+        - name: Benedykt
+          sex: M
+      07-12:
+        - name: Paweł
+          sex: M
+        - name: Feliks
+          sex: M
+        - name: Andrzej
+          sex: M
+      07-13:
+        - name: Henryk
+          sex: M
+        - name: Ernest
+          sex: M
+        - name: Małgorzata
+          sex: F
+      07-14:
+        - name: Bonawentura
+          sex: M
+        - name: Kamil
+          sex: M
+        - name: Franciszek
+          sex: M
+      07-15:
+        - name: Henryk
+          sex: M
+        - name: Włodzimierz
+          sex: M
+        - name: Dawid
+          sex: M
+      07-16:
+        - name: Andrzej
+          sex: M
+        - name: Eustachy
+          sex: M
+        - name: Stefan
+          sex: M
+      07-17:
+        - name: Aleksy
+          sex: M
+        - name: Andrzej
+          sex: M
+        - name: Bogdan
+          sex: M
+      07-18:
+        - name: Szymon
+          sex: M
+        - name: Kamil
+          sex: M
+        - name: Robert
+          sex: M
+      07-19:
+        - name: Wincenty
+          sex: M
+        - name: Alfred
+          sex: M
+        - name: Lutobor
+          sex: M
+      07-20:
+        - name: Czesław
+          sex: M
+        - name: Hieronim
+          sex: M
+        - name: Małgorzata
+          sex: F
+      07-21:
+        - name: Daniel
+          sex: M
+        - name: Wiktor
+          sex: M
+        - name: Andrzej
+          sex: M
+      07-22:
+        - name: Magdalena
+          sex: F
+        - name: Bolesława
+          sex: F
+      07-23:
+        - name: Bogna
+          sex: F
+        - name: Apolinary
+          sex: M
+        - name: Żelisław
+          sex: M
+      07-24:
+        - name: Kinga
+          sex: F
+        - name: Krystyna
+          sex: F
+      07-25:
+        - name: Jakub
+          sex: M
+        - name: Krzysztof
+          sex: M
+        - name: Walentyna
+          sex: F
+      07-26:
+        - name: Anna
+          sex: F
+        - name: Mirosława
+          sex: F
+        - name: Grażyna
+          sex: F
+      07-27:
+        - name: Julia
+          sex: F
+        - name: Lilla
+          sex: F
+        - name: Natalia
+          sex: F
+      07-28:
+        - name: Innocenty
+          sex: M
+        - name: Wiktor
+          sex: M
+        - name: Pantaleon
+          sex: M
+      07-29:
+        - name: Marta
+          sex: F
+        - name: Olaf
+          sex: M
+        - name: Beatrycze
+          sex: F
+      07-30:
+        - name: Julita
+          sex: F
+        - name: Piotr
+          sex: M
+        - name: Julia
+          sex: F
+      07-31:
+        - name: Ignacy
+          sex: M
+        - name: Helena
+          sex: F
+        - name: Emilian
+          sex: M
+      08-01:
+        - name: Piotr
+          sex: M
+        - name: Justyn
+          sex: M
+        - name: Konrad
+          sex: M
+      08-02:
+        - name: Gustaw
+          sex: M
+        - name: Maria
+          sex: F
+        - name: Stefan
+          sex: M
+      08-03:
+        - name: Lidia
+          sex: F
+        - name: Nikodem
+          sex: M
+        - name: Szczepan
+          sex: M
+      08-04:
+        - name: Dominik
+          sex: M
+        - name: Maria
+          sex: F
+      08-05:
+        - name: Maria
+          sex: F
+        - name: Oswald
+          sex: M
+      08-06:
+        - name: Sława
+          sex: F
+        - name: Jakub
+          sex: M
+        - name: Stefan
+          sex: M
+      08-07:
+        - name: Kajetan
+          sex: M
+        - name: Dorota
+          sex: F
+        - name: Dobiemir
+          sex: M
+      08-08:
+        - name: Cyprian
+          sex: M
+        - name: Dominik
+          sex: M
+        - name: Emilian
+          sex: M
+      08-09:
+        - name: Roman
+          sex: M
+        - name: Romuald
+          sex: M
+        - name: Jan
+          sex: M
+      08-10:
+        - name: Wawrzyniec
+          sex: M
+        - name: Bogdan
+          sex: M
+        - name: Borys
+          sex: M
+      08-11:
+        - name: Zuzanna
+          sex: F
+        - name: Ligia
+          sex: F
+        - name: Aleksander
+          sex: M
+      08-12:
+        - name: Klara
+          sex: F
+        - name: Lech
+          sex: M
+      08-13:
+        - name: Hipolit
+          sex: M
+        - name: Diana
+          sex: F
+        - name: Kasjan
+          sex: M
+      08-14:
+        - name: Alfred
+          sex: M
+        - name: Euzebiusz
+          sex: M
+        - name: Maksymilian
+          sex: M
+      08-15:
+        - name: Maria
+          sex: F
+        - name: Napoleon
+          sex: M
+        - name: Stefan
+          sex: M
+      08-16:
+        - name: Stefan
+          sex: M
+        - name: Joachim
+          sex: M
+        - name: Roch
+          sex: M
+      08-17:
+        - name: Anita
+          sex: F
+        - name: Jacek
+          sex: M
+        - name: Eliza
+          sex: F
+      08-18:
+        - name: Ilona
+          sex: F
+        - name: Bronisław
+          sex: M
+        - name: Helena
+          sex: F
+      08-19:
+        - name: Bolesław
+          sex: M
+        - name: Julian
+          sex: M
+        - name: Ludwik
+          sex: M
+      08-20:
+        - name: Bernard
+          sex: M
+        - name: Sobiesław
+          sex: M
+        - name: Samuel
+          sex: M
+      08-21:
+        - name: Joanna
+          sex: F
+        - name: Kazimiera
+          sex: F
+        - name: Franciszek
+          sex: M
+      08-22:
+        - name: Cezary
+          sex: M
+        - name: Tymoteusz
+          sex: M
+        - name: Zygfryd
+          sex: M
+      08-23:
+        - name: Apolinary
+          sex: M
+        - name: Filip
+          sex: M
+        - name: Róża
+          sex: F
+      08-24:
+        - name: Bartłomiej
+          sex: M
+        - name: Jerzy
+          sex: M
+        - name: Malina
+          sex: F
+      08-25:
+        - name: Ludwik
+          sex: M
+        - name: Luiza
+          sex: F
+        - name: Grzegorz
+          sex: M
+      08-26:
+        - name: Maria
+          sex: F
+        - name: Joanna
+          sex: F
+        - name: Konstanty
+          sex: M
+      08-27:
+        - name: Józef
+          sex: M
+        - name: Cezary
+          sex: M
+        - name: Monika
+          sex: F
+      08-28:
+        - name: Augustyn
+          sex: M
+        - name: Patrycja
+          sex: F
+        - name: Aleksander
+          sex: M
+      08-29:
+        - name: Jan
+          sex: M
+        - name: Sabina
+          sex: F
+        - name: Racibor
+          sex: M
+      08-30:
+        - name: Róża
+          sex: F
+        - name: Szczęsna
+          sex: F
+        - name: Miron
+          sex: M
+      08-31:
+        - name: Bohdan
+          sex: M
+        - name: Rajmund
+          sex: M
+        - name: Paulina
+          sex: F
+      09-01:
+        - name: Idzi
+          sex: M
+        - name: Bronisław
+          sex: M
+        - name: Anna
+          sex: F
+      09-02:
+        - name: Stefan
+          sex: M
+        - name: Wilhelm
+          sex: M
+        - name: Julian
+          sex: M
+      09-03:
+        - name: Izabela
+          sex: F
+        - name: Szymon
+          sex: M
+        - name: Jan
+          sex: M
+      09-04:
+        - name: Rozalia
+          sex: F
+        - name: Róża
+          sex: F
+        - name: Ida
+          sex: F
+      09-05:
+        - name: Dorota
+          sex: F
+        - name: Wawrzyniec
+          sex: M
+        - name: Justyna
+          sex: F
+      09-06:
+        - name: Beata
+          sex: F
+        - name: Eugeniusz
+          sex: M
+        - name: Zachariasz
+          sex: M
+      09-07:
+        - name: Regina
+          sex: F
+        - name: Melchior
+          sex: M
+        - name: Ryszard
+          sex: M
+      09-08:
+        - name: Maria
+          sex: F
+        - name: Adrian
+          sex: M
+        - name: Radosław
+          sex: M
+      09-09:
+        - name: Sergiusz
+          sex: M
+        - name: Piotr
+          sex: M
+        - name: Ścibor
+          sex: M
+      09-10:
+        - name: Mikołaj
+          sex: M
+        - name: Łukasz
+          sex: M
+        - name: Aldona
+          sex: F
+      09-11:
+        - name: Jacek
+          sex: M
+        - name: Feliks
+          sex: M
+        - name: Prot
+          sex: M
+      09-12:
+        - name: Maria
+          sex: F
+        - name: Gwidon
+          sex: M
+        - name: Sylwin
+          sex: M
+      09-13:
+        - name: Eugenia
+          sex: F
+        - name: Aureliusz
+          sex: M
+        - name: Aleksander
+          sex: M
+      09-14:
+        - name: Roksana
+          sex: F
+        - name: Bernard
+          sex: M
+        - name: Cyprian
+          sex: M
+      09-15:
+        - name: Albin
+          sex: M
+        - name: Nikodem
+          sex: M
+        - name: Maria
+          sex: F
+      09-16:
+        - name: Edyta
+          sex: F
+        - name: Kornel
+          sex: M
+        - name: Cyprian
+          sex: M
+      09-17:
+        - name: Franciszek
+          sex: M
+        - name: Hildegarda
+          sex: F
+        - name: Justyna
+          sex: F
+      09-18:
+        - name: Józef
+          sex: M
+        - name: Stanisław
+          sex: M
+        - name: Irena
+          sex: F
+      09-19:
+        - name: Konstancja
+          sex: F
+        - name: Teodor
+          sex: M
+        - name: Więcemir
+          sex: M
+      09-20:
+        - name: Filipina
+          sex: F
+        - name: Eustachy
+          sex: M
+        - name: Fausta
+          sex: F
+      09-21:
+        - name: Hipolit
+          sex: M
+        - name: Mateusz
+          sex: M
+        - name: Jonasz
+          sex: M
+      09-22:
+        - name: Tomasz
+          sex: M
+        - name: Maurycy
+          sex: M
+        - name: Joachim
+          sex: M
+      09-23:
+        - name: Tekla
+          sex: F
+        - name: Bogusław
+          sex: M
+        - name: Liwiusz
+          sex: M
+      09-24:
+        - name: Gerard
+          sex: M
+        - name: Teodor
+          sex: M
+        - name: Maria
+          sex: F
+      09-25:
+        - name: Aurelia
+          sex: F
+        - name: Władysław
+          sex: M
+        - name: Kleofas
+          sex: M
+      09-26:
+        - name: Justyna
+          sex: F
+        - name: Cyprian
+          sex: M
+        - name: Euzebiusz
+          sex: M
+      09-27:
+        - name: Damian
+          sex: M
+        - name: Kosma
+          sex: M
+      09-28:
+        - name: Wacław
+          sex: M
+        - name: Wacława
+          sex: F
+        - name: Marek
+          sex: M
+      09-29:
+        - name: Michał
+          sex: M
+        - name: Gabriel
+          sex: M
+        - name: Rafał
+          sex: M
+      09-30:
+        - name: Hieronim
+          sex: M
+        - name: Zofia
+          sex: F
+        - name: Wiktor
+          sex: M
+      10-01:
+        - name: Danuta
+          sex: F
+        - name: Remigiusz
+          sex: M
+        - name: Teresa
+          sex: F
+      10-02:
+        - name: Teofil
+          sex: M
+        - name: Dionizy
+          sex: M
+        - name: Stanimir
+          sex: M
+      10-03:
+        - name: Teresa
+          sex: F
+        - name: Gerard
+          sex: M
+        - name: Sierosław
+          sex: M
+      10-04:
+        - name: Rozalia
+          sex: F
+        - name: Franciszek
+          sex: M
+        - name: Edwin
+          sex: M
+      10-05:
+        - name: Placyd
+          sex: M
+        - name: Apolinary
+          sex: M
+        - name: Justyn
+          sex: M
+      10-06:
+        - name: Artur
+          sex: M
+        - name: Brunon
+          sex: M
+        - name: Roman
+          sex: M
+      10-07:
+        - name: Marek
+          sex: M
+        - name: Maria
+          sex: F
+        - name: Justyna
+          sex: F
+      10-08:
+        - name: Pelagia
+          sex: F
+        - name: Brygida
+          sex: F
+        - name: Marcin
+          sex: M
+      10-09:
+        - name: Ludwik
+          sex: M
+        - name: Dionizy
+          sex: M
+        - name: Sybilla
+          sex: F
+      10-10:
+        - name: Paulin
+          sex: M
+        - name: Franciszek
+          sex: M
+        - name: Lutomir
+          sex: M
+      10-11:
+        - name: Emil
+          sex: M
+        - name: Aldona
+          sex: F
+        - name: Brunon
+          sex: M
+      10-12:
+        - name: Eustachy
+          sex: M
+        - name: Maksymilian
+          sex: M
+        - name: Serafin
+          sex: M
+      10-13:
+        - name: Edward
+          sex: M
+        - name: Teofil
+          sex: M
+        - name: Mikołaj
+          sex: M
+      10-14:
+        - name: Kalikst
+          sex: M
+        - name: Dominik
+          sex: M
+        - name: Fortunata
+          sex: F
+      10-15:
+        - name: Teresa
+          sex: F
+        - name: Jadwiga
+          sex: F
+        - name: Tekla
+          sex: F
+      10-16:
+        - name: Gaweł
+          sex: M
+        - name: Ambroży
+          sex: M
+        - name: Florentyna
+          sex: F
+      10-17:
+        - name: Małgorzata
+          sex: F
+        - name: Wiktor
+          sex: M
+        - name: Ignacy
+          sex: M
+      10-18:
+        - name: Łukasz
+          sex: M
+        - name: Julian
+          sex: M
+      10-19:
+        - name: Piotr
+          sex: M
+        - name: Ziemowit
+          sex: M
+        - name: Ferdynand
+          sex: M
+      10-20:
+        - name: Irena
+          sex: F
+        - name: Jan
+          sex: M
+      10-21:
+        - name: Urszula
+          sex: F
+        - name: Hilary
+          sex: M
+        - name: Celina
+          sex: F
+      10-22:
+        - name: Kordula
+          sex: F
+        - name: Filip
+          sex: M
+      10-23:
+        - name: Seweryn
+          sex: M
+        - name: Ignacy
+          sex: M
+        - name: Marlena
+          sex: F
+      10-24:
+        - name: Rafał
+          sex: M
+        - name: Marcin
+          sex: M
+        - name: Antoni
+          sex: M
+      10-25:
+        - name: Daria
+          sex: F
+        - name: Kryspin
+          sex: M
+        - name: Sambor
+          sex: M
+      10-26:
+        - name: Ewaryst
+          sex: M
+        - name: Ludmiła
+          sex: F
+        - name: Lucyna
+          sex: F
+      10-27:
+        - name: Iwona
+          sex: F
+        - name: Sabina
+          sex: F
+        - name: Wincenty
+          sex: M
+      10-28:
+        - name: Szymon
+          sex: M
+        - name: Tadeusz
+          sex: M
+      10-29:
+        - name: Wioletta
+          sex: F
+        - name: Narcyz
+          sex: M
+        - name: Franciszek
+          sex: M
+      10-30:
+        - name: Zenobia
+          sex: F
+        - name: Przemysław
+          sex: M
+        - name: Edmund
+          sex: M
+      10-31:
+        - name: Urban
+          sex: M
+        - name: Saturnin
+          sex: M
+        - name: Antoni
+          sex: M
+      11-01:
+        - name: Wiktoryna
+          sex: F
+        - name: Andrzej
+          sex: M
+        - name: Seweryn
+          sex: M
+      11-02:
+        - name: Bohdana
+          sex: F
+        - name: Bożydar
+          sex: M
+        - name: Tobiasz
+          sex: M
+      11-03:
+        - name: Hubert
+          sex: M
+        - name: Sylwia
+          sex: F
+        - name: Marcin
+          sex: M
+      11-04:
+        - name: Karol
+          sex: M
+        - name: Olgierd
+          sex: M
+        - name: Modesta
+          sex: F
+      11-05:
+        - name: Elżbieta
+          sex: F
+        - name: Sławomir
+          sex: M
+        - name: Dalemir
+          sex: M
+      11-06:
+        - name: Feliks
+          sex: M
+        - name: Leonard
+          sex: M
+        - name: Ziemowit
+          sex: M
+      11-07:
+        - name: Antoni
+          sex: M
+        - name: Florentyn
+          sex: M
+        - name: Przemił
+          sex: M
+      11-08:
+        - name: Seweryn
+          sex: M
+        - name: Klaudiusz
+          sex: M
+        - name: Wiktor
+          sex: M
+      11-09:
+        - name: Teodor
+          sex: M
+        - name: Ursyn
+          sex: M
+        - name: Genowefa
+          sex: F
+      11-10:
+        - name: Leon
+          sex: M
+        - name: Ludomir
+          sex: M
+        - name: Andrzej
+          sex: M
+      11-11:
+        - name: Marcin
+          sex: M
+        - name: Prot
+          sex: M
+        - name: Bartłomiej
+          sex: M
+      11-12:
+        - name: Renata
+          sex: F
+        - name: Witold
+          sex: M
+        - name: Jozafat
+          sex: M
+      11-13:
+        - name: Mikołaj
+          sex: M
+        - name: Stanisław
+          sex: M
+        - name: Arkadiusz
+          sex: M
+      11-14:
+        - name: Józef
+          sex: M
+        - name: Serafin
+          sex: M
+        - name: Emil
+          sex: M
+      11-15:
+        - name: Albert
+          sex: M
+        - name: Leopold
+          sex: M
+        - name: Artur
+          sex: M
+      11-16:
+        - name: Gertruda
+          sex: F
+        - name: Edmund
+          sex: M
+        - name: Marek
+          sex: M
+      11-17:
+        - name: Grzegorz
+          sex: M
+        - name: Dionizy
+          sex: M
+      11-18:
+        - name: Roman
+          sex: M
+        - name: Klaudyna
+          sex: F
+        - name: Otto
+          sex: M
+      11-19:
+        - name: Elżbieta
+          sex: F
+        - name: Seweryn
+          sex: M
+        - name: Paweł
+          sex: M
+      11-20:
+        - name: Feliks
+          sex: M
+        - name: Anatol
+          sex: M
+        - name: Edmund
+          sex: M
+      11-21:
+        - name: Maria
+          sex: F
+        - name: Janusz
+          sex: M
+        - name: Konrad
+          sex: M
+      11-22:
+        - name: Cecylia
+          sex: F
+        - name: Marek
+          sex: M
+        - name: Wszemiła
+          sex: F
+      11-23:
+        - name: Adela
+          sex: F
+        - name: Klemens
+          sex: M
+        - name: Felicyta
+          sex: F
+      11-24:
+        - name: Flora
+          sex: F
+        - name: Emma
+          sex: F
+        - name: Jan
+          sex: M
+      11-25:
+        - name: Katarzyna
+          sex: F
+        - name: Erazm
+          sex: M
+      11-26:
+        - name: Konrad
+          sex: M
+        - name: Sylwester
+          sex: M
+        - name: Jan
+          sex: M
+      11-27:
+        - name: Walery
+          sex: M
+        - name: Wirgiliusz
+          sex: M
+        - name: Dominik
+          sex: M
+      11-28:
+        - name: Lesław
+          sex: M
+        - name: Zdzisław
+          sex: M
+        - name: Grzegorz
+          sex: M
+      11-29:
+        - name: Błażej
+          sex: M
+        - name: Saturnin
+          sex: M
+        - name: Fryderyk
+          sex: M
+      11-30:
+        - name: Andrzej
+          sex: M
+        - name: Justyna
+          sex: F
+      12-01:
+        - name: Natalia
+          sex: F
+        - name: Eligiusz
+          sex: M
+        - name: Edmund
+          sex: M
+      12-02:
+        - name: Balbina
+          sex: F
+        - name: Paulina
+          sex: F
+        - name: Bibiana
+          sex: F
+      12-03:
+        - name: Franciszek
+          sex: M
+        - name: Ksawery
+          sex: M
+        - name: Kasjan
+          sex: M
+      12-04:
+        - name: Barbara
+          sex: F
+        - name: Krystian
+          sex: M
+        - name: Piotr
+          sex: M
+      12-05:
+        - name: Kryspina
+          sex: F
+        - name: Gerald
+          sex: M
+        - name: Krystyna
+          sex: F
+      12-06:
+        - name: Mikołaj
+          sex: M
+        - name: Dionizja
+          sex: F
+        - name: Emilian
+          sex: M
+      12-07:
+        - name: Ambroży
+          sex: M
+        - name: Marcin
+          sex: M
+        - name: Ninomysł
+          sex: M
+      12-08:
+        - name: Maria
+          sex: F
+        - name: Światozar
+          sex: M
+        - name: Boguwola
+          sex: F
+      12-09:
+        - name: Wiesław
+          sex: M
+        - name: Leokadia
+          sex: F
+        - name: Joachim
+          sex: M
+      12-10:
+        - name: Daniel
+          sex: M
+        - name: Julia
+          sex: F
+        - name: Judyta
+          sex: F
+      12-11:
+        - name: Damazy
+          sex: M
+        - name: Waldemar
+          sex: M
+        - name: Daniel
+          sex: M
+      12-12:
+        - name: Aleksander
+          sex: M
+        - name: Dagmara
+          sex: F
+        - name: Joanna
+          sex: F
+      12-13:
+        - name: Łucja
+          sex: F
+        - name: Otylia
+          sex: F
+      12-14:
+        - name: Alfred
+          sex: M
+        - name: Izydor
+          sex: M
+        - name: Sławobor
+          sex: M
+      12-15:
+        - name: Celina
+          sex: F
+        - name: Nina
+          sex: F
+        - name: Walerian
+          sex: M
+      12-16:
+        - name: Albina
+          sex: F
+        - name: Zdzisława
+          sex: F
+        - name: Adelajda
+          sex: F
+      12-17:
+        - name: Łazarz
+          sex: M
+        - name: Florian
+          sex: M
+        - name: Jolanta
+          sex: F
+      12-18:
+        - name: Gracjan
+          sex: M
+        - name: Bogusław
+          sex: M
+        - name: Laurencja
+          sex: F
+      12-19:
+        - name: Dariusz
+          sex: M
+        - name: Gabriela
+          sex: F
+        - name: Urban
+          sex: M
+      12-20:
+        - name: Bogumiła
+          sex: F
+        - name: Dominik
+          sex: M
+        - name: Zefiryn
+          sex: M
+      12-21:
+        - name: Tomasz
+          sex: M
+        - name: Tomisław
+          sex: M
+      12-22:
+        - name: Zenon
+          sex: M
+        - name: Honorata
+          sex: F
+        - name: Franciszka
+          sex: F
+      12-23:
+        - name: Wiktoria
+          sex: F
+        - name: Sławomira
+          sex: F
+        - name: Sławomir
+          sex: M
+      12-24:
+        - name: Adam
+          sex: M
+        - name: Ewa
+          sex: F
+        - name: Irmina
+          sex: F
+      12-25:
+        - name: Anastazja
+          sex: F
+        - name: Eugenia
+          sex: F
+        - name: Piotr
+          sex: M
+      12-26:
+        - name: Szczepan
+          sex: M
+        - name: Dionizy
+          sex: M
+      12-27:
+        - name: Jan
+          sex: M
+        - name: Fabiola
+          sex: F
+        - name: Żaneta
+          sex: F
+      12-28:
+        - name: Antoni
+          sex: M
+        - name: Godzisław
+          sex: M
+        - name: Emma
+          sex: F
+      12-29:
+        - name: Dawid
+          sex: M
+        - name: Tomasz
+          sex: M
+        - name: Dominik
+          sex: M
+      12-30:
+        - name: Eugeniusz
+          sex: M
+        - name: Irmina
+          sex: F
+        - name: Katarzyna
+          sex: F
+      12-31:
+        - name: Sylwester
+          sex: M
+        - name: Melania
+          sex: F
+        - name: Mariusz
+          sex: M
