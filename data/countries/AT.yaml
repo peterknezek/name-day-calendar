@@ -1,0 +1,1372 @@
+# Austria (AT) name days ("Namenstage").
+# There is no state-issued (legally binding) name-day calendar in Austria. A person celebrates the feast of
+# the saint they are named after, so the accepted reference is the Catholic calendar of saints: the
+# "Regionalkalender für das deutsche Sprachgebiet" (approved for Austria by the Österreichische
+# Bischofskonferenz) together with the Roman Martyrology (Martyrologium Romanum, 2004). Austrian calendars
+# print one to three customary names per day taken from it, so individual calendars can differ in a few names.
+# Austrian patrons are on their Austrian dates, e.g. Severin 01-08, Josef 03-19, Florian 05-04, Hemma 06-27,
+# Rupert and Virgil 09-24, Maximilian 10-12, Koloman 10-13, Leopold 11-15.
+# Only first names are listed; feasts without a name (e.g. Allerheiligen, Christi Himmelfahrt) are left out.
+# Marian feasts are listed as "Maria" (01-01, 02-02, 08-15, 09-12 Mariä Namen).
+namedays:
+  AT:
+    countrie:
+      sk: Österreich
+      en: Austria
+    days:
+      01-01:
+        - name: Maria
+          sex: F
+      01-02:
+        - name: Basilius
+          sex: M
+        - name: Gregor
+          sex: M
+      01-03:
+        - name: Genoveva
+          sex: F
+      01-04:
+        - name: Angelika
+          sex: F
+      01-05:
+        - name: Eduard
+          sex: M
+        - name: Emilie
+          sex: F
+      01-06:
+        - name: Kaspar
+          sex: M
+        - name: Melchior
+          sex: M
+        - name: Balthasar
+          sex: M
+      01-07:
+        - name: Valentin
+          sex: M
+        - name: Raimund
+          sex: M
+      01-08:
+        - name: Severin
+          sex: M
+        - name: Erhard
+          sex: M
+      01-09:
+        - name: Julian
+          sex: M
+        - name: Adrian
+          sex: M
+      01-10:
+        - name: Wilhelm
+          sex: M
+        - name: Gregor
+          sex: M
+      01-11:
+        - name: Paulin
+          sex: M
+      01-12:
+        - name: Ernst
+          sex: M
+        - name: Tatjana
+          sex: F
+      01-13:
+        - name: Hilarius
+          sex: M
+        - name: Gottfried
+          sex: M
+      01-14:
+        - name: Felix
+          sex: M
+      01-15:
+        - name: Maurus
+          sex: M
+        - name: Arnold
+          sex: M
+      01-16:
+        - name: Marcel
+          sex: M
+      01-17:
+        - name: Anton
+          sex: M
+      01-18:
+        - name: Priska
+          sex: F
+      01-19:
+        - name: Marius
+          sex: M
+      01-20:
+        - name: Fabian
+          sex: M
+        - name: Sebastian
+          sex: M
+      01-21:
+        - name: Agnes
+          sex: F
+        - name: Meinrad
+          sex: M
+      01-22:
+        - name: Vinzenz
+          sex: M
+      01-23:
+        - name: Heinrich
+          sex: M
+      01-24:
+        - name: Franz
+          sex: M
+        - name: Vera
+          sex: F
+      01-25:
+        - name: Paul
+          sex: M
+      01-26:
+        - name: Timotheus
+          sex: M
+        - name: Titus
+          sex: M
+        - name: Paula
+          sex: F
+      01-27:
+        - name: Angela
+          sex: F
+      01-28:
+        - name: Thomas
+          sex: M
+        - name: Karl
+          sex: M
+      01-29:
+        - name: Valerius
+          sex: M
+      01-30:
+        - name: Martina
+          sex: F
+        - name: Adelgunde
+          sex: F
+      01-31:
+        - name: Johannes
+          sex: M
+        - name: Marcella
+          sex: F
+      02-01:
+        - name: Brigitte
+          sex: F
+      02-02:
+        - name: Maria
+          sex: F
+      02-03:
+        - name: Blasius
+          sex: M
+        - name: Ansgar
+          sex: M
+      02-04:
+        - name: Veronika
+          sex: F
+        - name: Johanna
+          sex: F
+      02-05:
+        - name: Agatha
+          sex: F
+      02-06:
+        - name: Dorothea
+          sex: F
+      02-07:
+        - name: Richard
+          sex: M
+      02-08:
+        - name: Hieronymus
+          sex: M
+        - name: Josefine
+          sex: F
+      02-09:
+        - name: Apollonia
+          sex: F
+      02-10:
+        - name: Scholastika
+          sex: F
+        - name: Wilhelm
+          sex: M
+      02-11:
+        - name: Theodor
+          sex: M
+        - name: Benedikt
+          sex: M
+      02-12:
+        - name: Eulalia
+          sex: F
+      02-13:
+        - name: Ekkehard
+          sex: M
+        - name: Christina
+          sex: F
+      02-14:
+        - name: Valentin
+          sex: M
+      02-15:
+        - name: Siegfried
+          sex: M
+      02-16:
+        - name: Juliana
+          sex: F
+      02-17:
+        - name: Alexius
+          sex: M
+      02-18:
+        - name: Simon
+          sex: M
+        - name: Bernadette
+          sex: F
+      02-19:
+        - name: Konrad
+          sex: M
+      02-20:
+        - name: Falko
+          sex: M
+        - name: Leo
+          sex: M
+      02-21:
+        - name: Peter
+          sex: M
+      02-22:
+        - name: Isabella
+          sex: F
+      02-23:
+        - name: Polykarp
+          sex: M
+        - name: Romana
+          sex: F
+      02-24:
+        - name: Matthias
+          sex: M
+      02-25:
+        - name: Walburga
+          sex: F
+      02-26:
+        - name: Mechthild
+          sex: F
+        - name: Alexander
+          sex: M
+      02-27:
+        - name: Gabriel
+          sex: M
+      02-28:
+        - name: Roman
+          sex: M
+      02-29:
+        - name: Oswald
+          sex: M
+      03-01:
+        - name: Albin
+          sex: M
+        - name: David
+          sex: M
+      03-02:
+        - name: Agnes
+          sex: F
+      03-03:
+        - name: Kunigunde
+          sex: F
+      03-04:
+        - name: Kasimir
+          sex: M
+      03-05:
+        - name: Olivia
+          sex: F
+      03-06:
+        - name: Fridolin
+          sex: M
+        - name: Coletta
+          sex: F
+      03-07:
+        - name: Perpetua
+          sex: F
+        - name: Felizitas
+          sex: F
+      03-08:
+        - name: Johannes
+          sex: M
+      03-09:
+        - name: Franziska
+          sex: F
+      03-10:
+        - name: Gustav
+          sex: M
+      03-11:
+        - name: Rosina
+          sex: F
+      03-12:
+        - name: Maximilian
+          sex: M
+        - name: Beatrix
+          sex: F
+      03-13:
+        - name: Leander
+          sex: M
+        - name: Paulina
+          sex: F
+      03-14:
+        - name: Mathilde
+          sex: F
+      03-15:
+        - name: Klemens
+          sex: M
+        - name: Luise
+          sex: F
+      03-16:
+        - name: Heribert
+          sex: M
+      03-17:
+        - name: Gertrud
+          sex: F
+        - name: Patrick
+          sex: M
+      03-18:
+        - name: Cyrill
+          sex: M
+        - name: Eduard
+          sex: M
+      03-19:
+        - name: Josef
+          sex: M
+      03-20:
+        - name: Claudia
+          sex: F
+        - name: Wolfram
+          sex: M
+      03-21:
+        - name: Christian
+          sex: M
+      03-22:
+        - name: Lea
+          sex: F
+      03-23:
+        - name: Otto
+          sex: M
+        - name: Rebekka
+          sex: F
+      03-24:
+        - name: Karin
+          sex: F
+      03-25:
+        - name: Humbert
+          sex: M
+      03-26:
+        - name: Emanuel
+          sex: M
+        - name: Ludger
+          sex: M
+      03-27:
+        - name: Rupert
+          sex: M
+      03-28:
+        - name: Guntram
+          sex: M
+      03-29:
+        - name: Berthold
+          sex: M
+      03-30:
+        - name: Amadeus
+          sex: M
+      03-31:
+        - name: Kornelia
+          sex: F
+        - name: Benjamin
+          sex: M
+      04-01:
+        - name: Hugo
+          sex: M
+      04-02:
+        - name: Franz
+          sex: M
+      04-03:
+        - name: Richard
+          sex: M
+      04-04:
+        - name: Isidor
+          sex: M
+      04-05:
+        - name: Vinzenz
+          sex: M
+        - name: Crescentia
+          sex: F
+      04-06:
+        - name: Sixtus
+          sex: M
+      04-07:
+        - name: Johann
+          sex: M
+        - name: Hermann
+          sex: M
+      04-08:
+        - name: Walter
+          sex: M
+      04-09:
+        - name: Waltraud
+          sex: F
+      04-10:
+        - name: Engelbert
+          sex: M
+      04-11:
+        - name: Stanislaus
+          sex: M
+        - name: Gemma
+          sex: F
+      04-12:
+        - name: Julius
+          sex: M
+        - name: Zeno
+          sex: M
+      04-13:
+        - name: Martin
+          sex: M
+        - name: Ida
+          sex: F
+      04-14:
+        - name: Lidwina
+          sex: F
+      04-15:
+        - name: Damian
+          sex: M
+      04-16:
+        - name: Bernadette
+          sex: F
+        - name: Benedikt
+          sex: M
+      04-17:
+        - name: Rudolf
+          sex: M
+      04-18:
+        - name: Werner
+          sex: M
+      04-19:
+        - name: Leo
+          sex: M
+        - name: Emma
+          sex: F
+        - name: Gerold
+          sex: M
+      04-20:
+        - name: Hildegund
+          sex: F
+      04-21:
+        - name: Konrad
+          sex: M
+        - name: Anselm
+          sex: M
+      04-22:
+        - name: Alfred
+          sex: M
+      04-23:
+        - name: Georg
+          sex: M
+        - name: Adalbert
+          sex: M
+      04-24:
+        - name: Fidelis
+          sex: M
+      04-25:
+        - name: Markus
+          sex: M
+      04-26:
+        - name: Helene
+          sex: F
+      04-27:
+        - name: Petrus
+          sex: M
+        - name: Zita
+          sex: F
+      04-28:
+        - name: Ludwig
+          sex: M
+        - name: Vitalis
+          sex: M
+      04-29:
+        - name: Katharina
+          sex: F
+      04-30:
+        - name: Pius
+          sex: M
+      05-01:
+        - name: Josef
+          sex: M
+        - name: Sigismund
+          sex: M
+      05-02:
+        - name: Athanasius
+          sex: M
+      05-03:
+        - name: Philipp
+          sex: M
+        - name: Jakob
+          sex: M
+      05-04:
+        - name: Florian
+          sex: M
+      05-05:
+        - name: Gotthard
+          sex: M
+      05-06:
+        - name: Antonia
+          sex: F
+        - name: Gundula
+          sex: F
+      05-07:
+        - name: Gisela
+          sex: F
+      05-08:
+        - name: Ulrike
+          sex: F
+      05-09:
+        - name: Beatus
+          sex: M
+      05-10:
+        - name: Gordian
+          sex: M
+      05-11:
+        - name: Mamertus
+          sex: M
+      05-12:
+        - name: Pankratius
+          sex: M
+      05-13:
+        - name: Servatius
+          sex: M
+        - name: Imelda
+          sex: F
+      05-14:
+        - name: Bonifatius
+          sex: M
+        - name: Christian
+          sex: M
+      05-15:
+        - name: Sophie
+          sex: F
+      05-16:
+        - name: Johannes
+          sex: M
+      05-17:
+        - name: Paschalis
+          sex: M
+      05-18:
+        - name: Erich
+          sex: M
+      05-19:
+        - name: Ivo
+          sex: M
+      05-20:
+        - name: Bernhardin
+          sex: M
+      05-21:
+        - name: Konstantin
+          sex: M
+        - name: Hermann
+          sex: M
+      05-22:
+        - name: Rita
+          sex: F
+        - name: Julia
+          sex: F
+      05-23:
+        - name: Renate
+          sex: F
+      05-24:
+        - name: Dagmar
+          sex: F
+        - name: Esther
+          sex: F
+      05-25:
+        - name: Urban
+          sex: M
+        - name: Beda
+          sex: M
+      05-26:
+        - name: Philipp
+          sex: M
+      05-27:
+        - name: Augustin
+          sex: M
+        - name: Bruno
+          sex: M
+      05-28:
+        - name: Wilhelm
+          sex: M
+      05-29:
+        - name: Maximin
+          sex: M
+      05-30:
+        - name: Johanna
+          sex: F
+        - name: Ferdinand
+          sex: M
+      05-31:
+        - name: Petronilla
+          sex: F
+      06-01:
+        - name: Justin
+          sex: M
+      06-02:
+        - name: Erasmus
+          sex: M
+      06-03:
+        - name: Karl
+          sex: M
+        - name: Klothilde
+          sex: F
+      06-04:
+        - name: Christa
+          sex: F
+        - name: Quirin
+          sex: M
+      06-05:
+        - name: Bonifatius
+          sex: M
+      06-06:
+        - name: Norbert
+          sex: M
+      06-07:
+        - name: Robert
+          sex: M
+      06-08:
+        - name: Medardus
+          sex: M
+      06-09:
+        - name: Ephräm
+          sex: M
+        - name: Primus
+          sex: M
+      06-10:
+        - name: Diana
+          sex: F
+      06-11:
+        - name: Barnabas
+          sex: M
+      06-12:
+        - name: Guido
+          sex: M
+      06-13:
+        - name: Anton
+          sex: M
+      06-14:
+        - name: Hartwig
+          sex: M
+      06-15:
+        - name: Vitus
+          sex: M
+      06-16:
+        - name: Benno
+          sex: M
+        - name: Luitgard
+          sex: F
+      06-17:
+        - name: Rainer
+          sex: M
+        - name: Adolf
+          sex: M
+      06-18:
+        - name: Marina
+          sex: F
+      06-19:
+        - name: Romuald
+          sex: M
+      06-20:
+        - name: Adalbert
+          sex: M
+        - name: Florentina
+          sex: F
+      06-21:
+        - name: Alois
+          sex: M
+      06-22:
+        - name: Thomas
+          sex: M
+        - name: Paulin
+          sex: M
+      06-23:
+        - name: Edeltraud
+          sex: F
+      06-24:
+        - name: Johannes
+          sex: M
+      06-25:
+        - name: Dorothea
+          sex: F
+        - name: Eleonore
+          sex: F
+      06-26:
+        - name: Vigilius
+          sex: M
+      06-27:
+        - name: Hemma
+          sex: F
+      06-28:
+        - name: Irenäus
+          sex: M
+      06-29:
+        - name: Peter
+          sex: M
+        - name: Paul
+          sex: M
+      06-30:
+        - name: Otto
+          sex: M
+      07-01:
+        - name: Theobald
+          sex: M
+      07-02:
+        - name: Wiltrud
+          sex: F
+      07-03:
+        - name: Thomas
+          sex: M
+      07-04:
+        - name: Ulrich
+          sex: M
+        - name: Elisabeth
+          sex: F
+      07-05:
+        - name: Anton
+          sex: M
+      07-06:
+        - name: Goar
+          sex: M
+      07-07:
+        - name: Willibald
+          sex: M
+      07-08:
+        - name: Kilian
+          sex: M
+      07-09:
+        - name: Veronika
+          sex: F
+      07-10:
+        - name: Knud
+          sex: M
+        - name: Amalia
+          sex: F
+      07-11:
+        - name: Benedikt
+          sex: M
+        - name: Olga
+          sex: F
+      07-12:
+        - name: Felix
+          sex: M
+      07-13:
+        - name: Heinrich
+          sex: M
+      07-14:
+        - name: Kamillus
+          sex: M
+      07-15:
+        - name: Egon
+          sex: M
+        - name: Bonaventura
+          sex: M
+      07-16:
+        - name: Carmen
+          sex: F
+      07-17:
+        - name: Alexius
+          sex: M
+      07-18:
+        - name: Friedrich
+          sex: M
+        - name: Arnold
+          sex: M
+      07-19:
+        - name: Vinzenz
+          sex: M
+      07-20:
+        - name: Margarete
+          sex: F
+        - name: Elias
+          sex: M
+      07-21:
+        - name: Daniel
+          sex: M
+      07-22:
+        - name: Magdalena
+          sex: F
+      07-23:
+        - name: Birgitta
+          sex: F
+      07-24:
+        - name: Christoph
+          sex: M
+        - name: Christina
+          sex: F
+      07-25:
+        - name: Jakob
+          sex: M
+      07-26:
+        - name: Anna
+          sex: F
+        - name: Joachim
+          sex: M
+      07-27:
+        - name: Pantaleon
+          sex: M
+        - name: Natalie
+          sex: F
+      07-28:
+        - name: Viktor
+          sex: M
+      07-29:
+        - name: Martha
+          sex: F
+        - name: Olaf
+          sex: M
+      07-30:
+        - name: Ingeborg
+          sex: F
+      07-31:
+        - name: Ignaz
+          sex: M
+      08-01:
+        - name: Alfons
+          sex: M
+      08-02:
+        - name: Eusebius
+          sex: M
+      08-03:
+        - name: Lydia
+          sex: F
+      08-04:
+        - name: Johannes
+          sex: M
+      08-05:
+        - name: Oswald
+          sex: M
+      08-06:
+        - name: Gilbert
+          sex: M
+      08-07:
+        - name: Kajetan
+          sex: M
+        - name: Afra
+          sex: F
+      08-08:
+        - name: Dominikus
+          sex: M
+      08-09:
+        - name: Edith
+          sex: F
+      08-10:
+        - name: Laurenz
+          sex: M
+      08-11:
+        - name: Klara
+          sex: F
+        - name: Susanne
+          sex: F
+      08-12:
+        - name: Johanna
+          sex: F
+      08-13:
+        - name: Hippolyt
+          sex: M
+        - name: Kassian
+          sex: M
+        - name: Radegund
+          sex: F
+      08-14:
+        - name: Maximilian
+          sex: M
+        - name: Eberhard
+          sex: M
+      08-15:
+        - name: Maria
+          sex: F
+      08-16:
+        - name: Rochus
+          sex: M
+        - name: Stephan
+          sex: M
+      08-17:
+        - name: Hyazinth
+          sex: M
+      08-18:
+        - name: Helene
+          sex: F
+      08-19:
+        - name: Sebald
+          sex: M
+      08-20:
+        - name: Bernhard
+          sex: M
+      08-21:
+        - name: Pius
+          sex: M
+      08-22:
+        - name: Regina
+          sex: F
+        - name: Siegfried
+          sex: M
+      08-23:
+        - name: Rosa
+          sex: F
+      08-24:
+        - name: Bartholomäus
+          sex: M
+      08-25:
+        - name: Ludwig
+          sex: M
+        - name: Patricia
+          sex: F
+      08-26:
+        - name: Miriam
+          sex: F
+      08-27:
+        - name: Monika
+          sex: F
+      08-28:
+        - name: Augustin
+          sex: M
+      08-29:
+        - name: Sabine
+          sex: F
+      08-30:
+        - name: Felix
+          sex: M
+      08-31:
+        - name: Raimund
+          sex: M
+      09-01:
+        - name: Ägidius
+          sex: M
+        - name: Verena
+          sex: F
+      09-02:
+        - name: Ingrid
+          sex: F
+      09-03:
+        - name: Gregor
+          sex: M
+      09-04:
+        - name: Rosalia
+          sex: F
+        - name: Ida
+          sex: F
+      09-05:
+        - name: Roswitha
+          sex: F
+      09-06:
+        - name: Magnus
+          sex: M
+      09-07:
+        - name: Regina
+          sex: F
+      09-08:
+        - name: Adrian
+          sex: M
+      09-09:
+        - name: Korbinian
+          sex: M
+      09-10:
+        - name: Nikolaus
+          sex: M
+      09-11:
+        - name: Helga
+          sex: F
+      09-12:
+        - name: Maria
+          sex: F
+      09-13:
+        - name: Notburga
+          sex: F
+        - name: Tobias
+          sex: M
+      09-14:
+        - name: Irmgard
+          sex: F
+      09-15:
+        - name: Dolores
+          sex: F
+        - name: Roland
+          sex: M
+      09-16:
+        - name: Cornelius
+          sex: M
+        - name: Ludmilla
+          sex: F
+      09-17:
+        - name: Hildegard
+          sex: F
+      09-18:
+        - name: Lambert
+          sex: M
+      09-19:
+        - name: Januarius
+          sex: M
+      09-20:
+        - name: Eustachius
+          sex: M
+      09-21:
+        - name: Matthäus
+          sex: M
+      09-22:
+        - name: Moritz
+          sex: M
+        - name: Emmeram
+          sex: M
+      09-23:
+        - name: Thekla
+          sex: F
+        - name: Linus
+          sex: M
+      09-24:
+        - name: Rupert
+          sex: M
+        - name: Virgil
+          sex: M
+      09-25:
+        - name: Klaus
+          sex: M
+      09-26:
+        - name: Kosmas
+          sex: M
+        - name: Damian
+          sex: M
+      09-27:
+        - name: Vinzenz
+          sex: M
+      09-28:
+        - name: Wenzel
+          sex: M
+        - name: Lioba
+          sex: F
+      09-29:
+        - name: Michael
+          sex: M
+        - name: Gabriel
+          sex: M
+        - name: Raphael
+          sex: M
+      09-30:
+        - name: Hieronymus
+          sex: M
+      10-01:
+        - name: Theresia
+          sex: F
+        - name: Remigius
+          sex: M
+      10-02:
+        - name: Leodegar
+          sex: M
+      10-03:
+        - name: Ewald
+          sex: M
+        - name: Gerhard
+          sex: M
+      10-04:
+        - name: Franz
+          sex: M
+      10-05:
+        - name: Placidus
+          sex: M
+        - name: Faustina
+          sex: F
+      10-06:
+        - name: Bruno
+          sex: M
+        - name: Adalbero
+          sex: M
+      10-07:
+        - name: Justina
+          sex: F
+      10-08:
+        - name: Sibylle
+          sex: F
+      10-09:
+        - name: Dionys
+          sex: M
+        - name: Günther
+          sex: M
+      10-10:
+        - name: Gereon
+          sex: M
+      10-11:
+        - name: Bruno
+          sex: M
+      10-12:
+        - name: Maximilian
+          sex: M
+      10-13:
+        - name: Koloman
+          sex: M
+        - name: Eduard
+          sex: M
+      10-14:
+        - name: Burkhard
+          sex: M
+        - name: Kallistus
+          sex: M
+      10-15:
+        - name: Theresia
+          sex: F
+        - name: Aurelia
+          sex: F
+      10-16:
+        - name: Hedwig
+          sex: F
+        - name: Gallus
+          sex: M
+      10-17:
+        - name: Ignaz
+          sex: M
+      10-18:
+        - name: Lukas
+          sex: M
+      10-19:
+        - name: Paul
+          sex: M
+        - name: Frieda
+          sex: F
+      10-20:
+        - name: Wendelin
+          sex: M
+      10-21:
+        - name: Ursula
+          sex: F
+      10-22:
+        - name: Kordula
+          sex: F
+      10-23:
+        - name: Johannes
+          sex: M
+      10-24:
+        - name: Anton
+          sex: M
+      10-25:
+        - name: Krispin
+          sex: M
+        - name: Daria
+          sex: F
+      10-26:
+        - name: Amandus
+          sex: M
+      10-27:
+        - name: Wolfhard
+          sex: M
+        - name: Sabina
+          sex: F
+      10-28:
+        - name: Simon
+          sex: M
+        - name: Thaddäus
+          sex: M
+      10-29:
+        - name: Ermelinde
+          sex: F
+      10-30:
+        - name: Alfons
+          sex: M
+      10-31:
+        - name: Wolfgang
+          sex: M
+      11-01:
+        - name: Harald
+          sex: M
+      11-02:
+        - name: Angela
+          sex: F
+      11-03:
+        - name: Hubert
+          sex: M
+      11-04:
+        - name: Karl
+          sex: M
+        - name: Emmerich
+          sex: M
+      11-05:
+        - name: Zacharias
+          sex: M
+      11-06:
+        - name: Leonhard
+          sex: M
+      11-07:
+        - name: Engelbert
+          sex: M
+        - name: Willibrord
+          sex: M
+      11-08:
+        - name: Gottfried
+          sex: M
+      11-09:
+        - name: Theodor
+          sex: M
+      11-10:
+        - name: Leo
+          sex: M
+      11-11:
+        - name: Martin
+          sex: M
+      11-12:
+        - name: Christian
+          sex: M
+      11-13:
+        - name: Stanislaus
+          sex: M
+      11-14:
+        - name: Alberich
+          sex: M
+      11-15:
+        - name: Leopold
+          sex: M
+        - name: Albert
+          sex: M
+      11-16:
+        - name: Otmar
+          sex: M
+        - name: Margarete
+          sex: F
+      11-17:
+        - name: Gertrud
+          sex: F
+      11-18:
+        - name: Odo
+          sex: M
+      11-19:
+        - name: Elisabeth
+          sex: F
+      11-20:
+        - name: Edmund
+          sex: M
+      11-21:
+        - name: Amalia
+          sex: F
+      11-22:
+        - name: Cäcilia
+          sex: F
+      11-23:
+        - name: Klemens
+          sex: M
+        - name: Kolumban
+          sex: M
+      11-24:
+        - name: Flora
+          sex: F
+      11-25:
+        - name: Katharina
+          sex: F
+      11-26:
+        - name: Konrad
+          sex: M
+      11-27:
+        - name: Virgil
+          sex: M
+      11-28:
+        - name: Berta
+          sex: F
+      11-29:
+        - name: Friedrich
+          sex: M
+      11-30:
+        - name: Andreas
+          sex: M
+      12-01:
+        - name: Eligius
+          sex: M
+        - name: Natalie
+          sex: F
+      12-02:
+        - name: Bibiana
+          sex: F
+      12-03:
+        - name: Xaver
+          sex: M
+      12-04:
+        - name: Barbara
+          sex: F
+      12-05:
+        - name: Gerald
+          sex: M
+      12-06:
+        - name: Nikolaus
+          sex: M
+      12-07:
+        - name: Ambrosius
+          sex: M
+      12-08:
+        - name: Elfriede
+          sex: F
+      12-09:
+        - name: Valerie
+          sex: F
+      12-10:
+        - name: Herbert
+          sex: M
+      12-11:
+        - name: Damasus
+          sex: M
+      12-12:
+        - name: Dietrich
+          sex: M
+      12-13:
+        - name: Lucia
+          sex: F
+        - name: Ottilie
+          sex: F
+      12-14:
+        - name: Berthold
+          sex: M
+      12-15:
+        - name: Christiane
+          sex: F
+        - name: Nina
+          sex: F
+      12-16:
+        - name: Adelheid
+          sex: F
+      12-17:
+        - name: Lazarus
+          sex: M
+      12-18:
+        - name: Wunibald
+          sex: M
+      12-19:
+        - name: Urban
+          sex: M
+      12-20:
+        - name: Julius
+          sex: M
+      12-21:
+        - name: Thomas
+          sex: M
+      12-22:
+        - name: Jutta
+          sex: F
+      12-23:
+        - name: Viktoria
+          sex: F
+        - name: Hartmann
+          sex: M
+      12-24:
+        - name: Adam
+          sex: M
+        - name: Eva
+          sex: F
+      12-25:
+        - name: Anastasia
+          sex: F
+        - name: Eugenia
+          sex: F
+      12-26:
+        - name: Stephan
+          sex: M
+      12-27:
+        - name: Johannes
+          sex: M
+      12-28:
+        - name: Hermann
+          sex: M
+      12-29:
+        - name: David
+          sex: M
+        - name: Thomas
+          sex: M
+      12-30:
+        - name: Felix
+          sex: M
+      12-31:
+        - name: Silvester
+          sex: M
+        - name: Melanie
+          sex: F
