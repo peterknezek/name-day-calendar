@@ -1,0 +1,255 @@
+# Malta (MT) name days.
+# There is no official (state-issued or legally binding) name-day calendar in Malta, and personal name days are
+# celebrated far less than parish feasts (festi). Traditionally a person's name day (ismu / il-festa ta' ismu) is the
+# feast of the saint they are named after, so the accepted reference is the Catholic liturgical calendar used in Malta:
+# the General Roman Calendar (Calendarium Romanum Generale / Martyrologium Romanum, 2004) together with the proper
+# calendar of the dioceses of Malta and Gozo (Kalendarju Liturġiku, Archdiocese of Malta), which adds e.g. St Publius
+# (01-22) and the Shipwreck of St Paul (02-10, a public holiday) and keeps St Catherine of Alexandria (11-25).
+# Names are written in their Maltese forms with Maltese letters (ċ, ġ, ħ, ż), e.g. Ġużeppi, Ġorġ, Pawlu, Ġwann.
+# Names taken from Marian feasts use the form used as a given name in Malta (Marija 08-15, Karmenu/Karmena 07-16,
+# Lourdes 02-11, Vittorja 09-08, Dolores 09-15, Kunċetta 12-08).
+# Each name is listed once, on the date of its best-known feast in Malta (e.g. Pawlu on 02-10 rather than 06-29,
+# Anton on 06-13, Vinċenz on 09-27, Girgor on 09-03). Feasts without a given name (Holy Name of Jesus, Annunciation,
+# All Saints, Christmas, ...), movable feasts, blesseds, and rarely used saint names were left out, so many days
+# have no name; St Roch (Rokku, 08-16) comes from the Roman Martyrology because of his popularity in Malta.
+namedays:
+  MT:
+    countrie:
+      sk: Malta
+      en: Malta
+    days:
+      01-02:
+        - name: Bażilju
+          sex: M
+      01-20:
+        - name: Fabjan
+          sex: M
+        - name: Bastjan
+          sex: M
+      01-21:
+        - name: Agnese
+          sex: F
+      01-22:
+        - name: Publju
+          sex: M
+      01-26:
+        - name: Timotju
+          sex: M
+        - name: Titu
+          sex: M
+      01-27:
+        - name: Anġela
+          sex: F
+      02-03:
+        - name: Blas
+          sex: M
+      02-05:
+        - name: Agata
+          sex: F
+      02-10:
+        - name: Pawlu
+          sex: M
+        - name: Pawla
+          sex: F
+      02-11:
+        - name: Lourdes
+          sex: F
+      02-14:
+        - name: Ċirillu
+          sex: M
+        - name: Metodju
+          sex: M
+      03-09:
+        - name: Franġiska
+          sex: F
+      03-19:
+        - name: Ġużeppi
+          sex: M
+        - name: Ġużeppina
+          sex: F
+      04-23:
+        - name: Ġorġ
+          sex: M
+      04-25:
+        - name: Mark
+          sex: M
+      04-30:
+        - name: Piju
+          sex: M
+      05-03:
+        - name: Filep
+          sex: M
+      05-14:
+        - name: Mattija
+          sex: M
+      05-22:
+        - name: Rita
+          sex: F
+      06-11:
+        - name: Barnaba
+          sex: M
+      06-13:
+        - name: Anton
+          sex: M
+      06-21:
+        - name: Alwiġi
+          sex: M
+      06-24:
+        - name: Ġwann
+          sex: M
+        - name: Ġwanna
+          sex: F
+      06-29:
+        - name: Pietru
+          sex: M
+      07-03:
+        - name: Tumas
+          sex: M
+      07-11:
+        - name: Benedittu
+          sex: M
+      07-13:
+        - name: Enriku
+          sex: M
+      07-15:
+        - name: Bonaventura
+          sex: M
+      07-16:
+        - name: Karmenu
+          sex: M
+        - name: Karmena
+          sex: F
+      07-22:
+        - name: Maddalena
+          sex: F
+      07-23:
+        - name: Briġida
+          sex: F
+      07-25:
+        - name: Ġakbu
+          sex: M
+      07-26:
+        - name: Ġwakkin
+          sex: M
+        - name: Anna
+          sex: F
+      07-29:
+        - name: Marta
+          sex: F
+      07-31:
+        - name: Injazju
+          sex: M
+      08-07:
+        - name: Gejtanu
+          sex: M
+      08-08:
+        - name: Duminku
+          sex: M
+      08-10:
+        - name: Lawrenz
+          sex: M
+      08-11:
+        - name: Klara
+          sex: F
+      08-15:
+        - name: Marija
+          sex: F
+      08-16:
+        - name: Rokku
+          sex: M
+      08-22:
+        - name: Reġina
+          sex: F
+      08-24:
+        - name: Bartilmew
+          sex: M
+      08-25:
+        - name: Lwiġi
+          sex: M
+      08-27:
+        - name: Monika
+          sex: F
+      08-28:
+        - name: Wistin
+          sex: M
+      09-03:
+        - name: Girgor
+          sex: M
+      09-08:
+        - name: Vittorja
+          sex: F
+      09-15:
+        - name: Dolores
+          sex: F
+      09-21:
+        - name: Mattew
+          sex: M
+      09-27:
+        - name: Vinċenz
+          sex: M
+      09-29:
+        - name: Mikiel
+          sex: M
+        - name: Gabrijel
+          sex: M
+        - name: Rafel
+          sex: M
+      09-30:
+        - name: Ġirolmu
+          sex: M
+      10-04:
+        - name: Franġisku
+          sex: M
+      10-15:
+        - name: Tereża
+          sex: F
+      10-16:
+        - name: Margerita
+          sex: F
+      10-18:
+        - name: Luqa
+          sex: M
+      10-28:
+        - name: Xmun
+          sex: M
+        - name: Ġuda
+          sex: M
+      11-04:
+        - name: Karlu
+          sex: M
+      11-11:
+        - name: Martin
+          sex: M
+      11-17:
+        - name: Eliżabetta
+          sex: F
+      11-22:
+        - name: Ċeċilja
+          sex: F
+      11-23:
+        - name: Klement
+          sex: M
+      11-25:
+        - name: Katarina
+          sex: F
+      11-30:
+        - name: Andrija
+          sex: M
+      12-03:
+        - name: Saverju
+          sex: M
+      12-06:
+        - name: Nikola
+          sex: M
+      12-08:
+        - name: Kunċetta
+          sex: F
+      12-13:
+        - name: Luċija
+          sex: F
+      12-26:
+        - name: Stiefnu
+          sex: M
+      12-31:
+        - name: Silvestru
+          sex: M
