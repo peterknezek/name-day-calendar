@@ -36,7 +36,7 @@ If you are missing name days from your country please consider [CONTRIBUTING](ht
 
 - **ES**: España (647 names)
 
-- **FI**: Suomi (not yet)
+- **FI**: Suomi (826 names)
 
 - **FR**: France (not yet)
 
