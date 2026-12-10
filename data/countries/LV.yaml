@@ -1,0 +1,2451 @@
+# Latvia (LV) name days ("vārda dienas").
+# Latvia has an official name-day calendar: the traditional calendar-name list ("tradicionālais kalendārvārdu
+# saraksts") kept by the Calendar Name Expert Commission (Kalendārvārdu ekspertu komisija) of the State Language
+# Centre (Valsts valodas centrs, an institution under the Ministry of Justice). Its decisions are recommendations,
+# but it is the list printed in Latvian calendars. The centre publishes the list as open data (CC0-1.0):
+# https://data.gov.lv/dati/eng/dataset/latviesu-tradicionalais-un-paplasinatais-kalendarvardu-saraksts
+# (see also https://www.vvc.gov.lv/lv/kalendarvardu-ekspertu-komisija).
+# Names here are the traditional list in force from 1 January 2026 (commission decision of 30 April 2025, which
+# added Francisks, Grēta, Dominika, Mīla, Vestards, Madlēna, Eliass, Vanesa and Aleksa). The data was not
+# downloaded from data.gov.lv directly; it was taken from three independent transcriptions of those files, which
+# agree name for name. All names of the traditional list are kept (1-5 per day), in the list's order.
+# Omissions: 02-29 has no names; on 05-22 the sentence "Visu neparasto un kalendāros neierakstīto vārdu diena"
+# (day of all unusual names not in the calendar) is a feast, not a name, so only Emīlija is kept.
+# The commission also keeps an extended list ("paplašinātais vārdadienu saraksts", about 5,600 names incl. rare,
+# borrowed and Latgalian forms); it is not included here.
+# Sex follows Latvian grammar (masculine names end in -s, -š or -o; Uga is masculine; all others are feminine).
+namedays:
+  LV:
+    countrie:
+      sk: Latvija
+      en: Latvia
+    days:
+      01-01:
+        - name: Laimnesis
+          sex: M
+        - name: Solvita
+          sex: F
+        - name: Solvija
+          sex: F
+      01-02:
+        - name: Indulis
+          sex: M
+        - name: Ivo
+          sex: M
+        - name: Iva
+          sex: F
+        - name: Ivis
+          sex: M
+      01-03:
+        - name: Miervaldis
+          sex: M
+        - name: Miervalda
+          sex: F
+        - name: Ringolds
+          sex: M
+      01-04:
+        - name: Spodra
+          sex: F
+        - name: Ilva
+          sex: F
+        - name: Ilvita
+          sex: F
+      01-05:
+        - name: Sīmanis
+          sex: M
+        - name: Zintis
+          sex: M
+      01-06:
+        - name: Spulga
+          sex: F
+        - name: Arnita
+          sex: F
+      01-07:
+        - name: Rota
+          sex: F
+        - name: Zigmārs
+          sex: M
+        - name: Juliāns
+          sex: M
+        - name: Digmārs
+          sex: M
+      01-08:
+        - name: Gatis
+          sex: M
+        - name: Ivanda
+          sex: F
+      01-09:
+        - name: Kaspars
+          sex: M
+        - name: Aksels
+          sex: M
+        - name: Alta
+          sex: F
+      01-10:
+        - name: Tatjana
+          sex: F
+        - name: Dorisa
+          sex: F
+      01-11:
+        - name: Smaida
+          sex: F
+        - name: Franciska
+          sex: F
+        - name: Francisks
+          sex: M
+      01-12:
+        - name: Reinis
+          sex: M
+        - name: Reina
+          sex: F
+        - name: Reinholds
+          sex: M
+        - name: Renāts
+          sex: M
+      01-13:
+        - name: Harijs
+          sex: M
+        - name: Ārijs
+          sex: M
+        - name: Āris
+          sex: M
+        - name: Aira
+          sex: F
+      01-14:
+        - name: Roberts
+          sex: M
+        - name: Roberta
+          sex: F
+        - name: Raitis
+          sex: M
+        - name: Raits
+          sex: M
+      01-15:
+        - name: Fēlikss
+          sex: M
+        - name: Felicita
+          sex: F
+      01-16:
+        - name: Lidija
+          sex: F
+        - name: Lida
+          sex: F
+      01-17:
+        - name: Tenis
+          sex: M
+        - name: Dravis
+          sex: M
+      01-18:
+        - name: Antons
+          sex: M
+        - name: Antis
+          sex: M
+        - name: Antonijs
+          sex: M
+      01-19:
+        - name: Andulis
+          sex: M
+        - name: Alnis
+          sex: M
+      01-20:
+        - name: Oļģerts
+          sex: M
+        - name: Orests
+          sex: M
+        - name: Aļģirds
+          sex: M
+        - name: Aļģis
+          sex: M
+      01-21:
+        - name: Agnese
+          sex: F
+        - name: Agnija
+          sex: F
+        - name: Agne
+          sex: F
+      01-22:
+        - name: Austris
+          sex: M
+      01-23:
+        - name: Grieta
+          sex: F
+        - name: Strauta
+          sex: F
+        - name: Rebeka
+          sex: F
+        - name: Grēta
+          sex: F
+      01-24:
+        - name: Krišs
+          sex: M
+        - name: Ksenija
+          sex: F
+        - name: Eglons
+          sex: M
+        - name: Egle
+          sex: F
+      01-25:
+        - name: Zigurds
+          sex: M
+        - name: Sigurds
+          sex: M
+        - name: Sigvards
+          sex: M
+      01-26:
+        - name: Ansis
+          sex: M
+        - name: Agnis
+          sex: M
+        - name: Agneta
+          sex: F
+      01-27:
+        - name: Ilze
+          sex: F
+        - name: Ildze
+          sex: F
+        - name: Izolde
+          sex: F
+      01-28:
+        - name: Kārlis
+          sex: M
+        - name: Spodris
+          sex: M
+      01-29:
+        - name: Aivars
+          sex: M
+        - name: Valērijs
+          sex: M
+        - name: Bille
+          sex: F
+      01-30:
+        - name: Tīna
+          sex: F
+        - name: Valentīna
+          sex: F
+        - name: Pārsla
+          sex: F
+      01-31:
+        - name: Tekla
+          sex: F
+        - name: Violeta
+          sex: F
+      02-01:
+        - name: Brigita
+          sex: F
+        - name: Indra
+          sex: F
+        - name: Indars
+          sex: M
+        - name: Indris
+          sex: M
+      02-02:
+        - name: Spīdola
+          sex: F
+        - name: Sonora
+          sex: F
+      02-03:
+        - name: Aīda
+          sex: F
+        - name: Ida
+          sex: F
+        - name: Vida
+          sex: F
+      02-04:
+        - name: Daila
+          sex: F
+        - name: Veronika
+          sex: F
+        - name: Dominiks
+          sex: M
+        - name: Dominika
+          sex: F
+      02-05:
+        - name: Agate
+          sex: F
+        - name: Selga
+          sex: F
+        - name: Silga
+          sex: F
+        - name: Sinilga
+          sex: F
+      02-06:
+        - name: Dace
+          sex: F
+        - name: Dārta
+          sex: F
+        - name: Dora
+          sex: F
+        - name: Daris
+          sex: M
+      02-07:
+        - name: Nelda
+          sex: F
+        - name: Rihards
+          sex: M
+        - name: Ričards
+          sex: M
+        - name: Rišards
+          sex: M
+      02-08:
+        - name: Aldona
+          sex: F
+        - name: Česlavs
+          sex: M
+      02-09:
+        - name: Simona
+          sex: F
+        - name: Apolonija
+          sex: F
+      02-10:
+        - name: Paulīne
+          sex: F
+        - name: Paula
+          sex: F
+        - name: Jasmīna
+          sex: F
+      02-11:
+        - name: Laima
+          sex: F
+        - name: Laimdota
+          sex: F
+      02-12:
+        - name: Karlīna
+          sex: F
+        - name: Līna
+          sex: F
+      02-13:
+        - name: Malda
+          sex: F
+        - name: Melita
+          sex: F
+      02-14:
+        - name: Valentīns
+          sex: M
+      02-15:
+        - name: Alvils
+          sex: M
+        - name: Olafs
+          sex: M
+        - name: Aloizs
+          sex: M
+        - name: Olavs
+          sex: M
+      02-16:
+        - name: Jūlija
+          sex: F
+        - name: Džuljeta
+          sex: F
+      02-17:
+        - name: Donats
+          sex: M
+        - name: Konstance
+          sex: F
+      02-18:
+        - name: Kora
+          sex: F
+        - name: Kintija
+          sex: F
+      02-19:
+        - name: Zane
+          sex: F
+        - name: Zuzanna
+          sex: F
+      02-20:
+        - name: Vitauts
+          sex: M
+        - name: Smuidra
+          sex: F
+        - name: Smuidris
+          sex: M
+      02-21:
+        - name: Eleonora
+          sex: F
+        - name: Ariadne
+          sex: F
+      02-22:
+        - name: Ārija
+          sex: F
+        - name: Rigonda
+          sex: F
+        - name: Adrians
+          sex: M
+        - name: Adriāna
+          sex: F
+        - name: Adrija
+          sex: F
+      02-23:
+        - name: Haralds
+          sex: M
+        - name: Almants
+          sex: M
+      02-24:
+        - name: Diāna
+          sex: F
+        - name: Dina
+          sex: F
+        - name: Dins
+          sex: M
+      02-25:
+        - name: Alma
+          sex: F
+        - name: Annemarija
+          sex: F
+      02-26:
+        - name: Evelīna
+          sex: F
+        - name: Aurēlija
+          sex: F
+        - name: Mētra
+          sex: F
+      02-27:
+        - name: Līvija
+          sex: F
+        - name: Līva
+          sex: F
+        - name: Andra
+          sex: F
+      02-28:
+        - name: Skaidrīte
+          sex: F
+        - name: Justs
+          sex: M
+        - name: Skaidra
+          sex: F
+      03-01:
+        - name: Ivars
+          sex: M
+        - name: Ilgvars
+          sex: M
+      03-02:
+        - name: Lavīze
+          sex: F
+        - name: Luīze
+          sex: F
+        - name: Laila
+          sex: F
+      03-03:
+        - name: Tālis
+          sex: M
+        - name: Tālavs
+          sex: M
+        - name: Marts
+          sex: M
+      03-04:
+        - name: Alise
+          sex: F
+        - name: Auce
+          sex: F
+        - name: Enija
+          sex: F
+      03-05:
+        - name: Austra
+          sex: F
+        - name: Aurora
+          sex: F
+        - name: Aurika
+          sex: F
+      03-06:
+        - name: Vents
+          sex: M
+        - name: Centis
+          sex: M
+        - name: Gotfrīds
+          sex: M
+      03-07:
+        - name: Ella
+          sex: F
+        - name: Elmīra
+          sex: F
+      03-08:
+        - name: Dagmāra
+          sex: F
+        - name: Marga
+          sex: F
+        - name: Margita
+          sex: F
+      03-09:
+        - name: Ēvalds
+          sex: M
+      03-10:
+        - name: Silvija
+          sex: F
+        - name: Laimrota
+          sex: F
+        - name: Liliāna
+          sex: F
+      03-11:
+        - name: Konstantīns
+          sex: M
+        - name: Agita
+          sex: F
+      03-12:
+        - name: Aija
+          sex: F
+        - name: Aiva
+          sex: F
+        - name: Aivis
+          sex: M
+      03-13:
+        - name: Ernests
+          sex: M
+        - name: Balvis
+          sex: M
+      03-14:
+        - name: Matilde
+          sex: F
+        - name: Ulrika
+          sex: F
+      03-15:
+        - name: Amilda
+          sex: F
+        - name: Amalda
+          sex: F
+        - name: Imalda
+          sex: F
+      03-16:
+        - name: Guntis
+          sex: M
+        - name: Guntars
+          sex: M
+        - name: Guntris
+          sex: M
+      03-17:
+        - name: Ģertrūde
+          sex: F
+        - name: Gerda
+          sex: F
+        - name: Gerhards
+          sex: M
+      03-18:
+        - name: Ilona
+          sex: F
+        - name: Adelīna
+          sex: F
+      03-19:
+        - name: Jāzeps
+          sex: M
+        - name: Juzefa
+          sex: F
+      03-20:
+        - name: Made
+          sex: F
+        - name: Irbe
+          sex: F
+      03-21:
+        - name: Una
+          sex: F
+        - name: Unigunde
+          sex: F
+        - name: Dzelme
+          sex: F
+        - name: Benedikts
+          sex: M
+        - name: Benedikta
+          sex: F
+      03-22:
+        - name: Tamāra
+          sex: F
+        - name: Dziedra
+          sex: F
+        - name: Gabriels
+          sex: M
+        - name: Gabriela
+          sex: F
+      03-23:
+        - name: Mirdza
+          sex: F
+        - name: Žanete
+          sex: F
+        - name: Žanna
+          sex: F
+      03-24:
+        - name: Kazimirs
+          sex: M
+        - name: Izidors
+          sex: M
+      03-25:
+        - name: Māra
+          sex: F
+        - name: Mārīte
+          sex: F
+        - name: Marita
+          sex: F
+        - name: Mare
+          sex: F
+        - name: Ģedimins
+          sex: M
+      03-26:
+        - name: Eiženija
+          sex: F
+        - name: Ženija
+          sex: F
+      03-27:
+        - name: Gustavs
+          sex: M
+        - name: Gusts
+          sex: M
+        - name: Tālrīts
+          sex: M
+        - name: Saulis
+          sex: M
+      03-28:
+        - name: Gunta
+          sex: F
+        - name: Ginta
+          sex: F
+        - name: Gunda
+          sex: F
+      03-29:
+        - name: Aldonis
+          sex: M
+        - name: Agija
+          sex: F
+      03-30:
+        - name: Nanija
+          sex: F
+        - name: Ilgmārs
+          sex: M
+      03-31:
+        - name: Gvido
+          sex: M
+        - name: Atvars
+          sex: M
+      04-01:
+        - name: Dagnis
+          sex: M
+        - name: Dagne
+          sex: F
+      04-02:
+        - name: Irmgarde
+          sex: F
+      04-03:
+        - name: Daira
+          sex: F
+        - name: Dairis
+          sex: M
+        - name: Daiva
+          sex: F
+        - name: Daivis
+          sex: M
+      04-04:
+        - name: Valda
+          sex: F
+        - name: Herta
+          sex: F
+        - name: Ārvalda
+          sex: F
+        - name: Ārvalds
+          sex: M
+        - name: Ārvaldis
+          sex: M
+      04-05:
+        - name: Vija
+          sex: F
+        - name: Vidaga
+          sex: F
+        - name: Aivija
+          sex: F
+      04-06:
+        - name: Zinta
+          sex: F
+        - name: Vīlips
+          sex: M
+        - name: Filips
+          sex: M
+        - name: Dzinta
+          sex: F
+        - name: Dzintis
+          sex: M
+      04-07:
+        - name: Zina
+          sex: F
+        - name: Zinaīda
+          sex: F
+        - name: Helmuts
+          sex: M
+      04-08:
+        - name: Edgars
+          sex: M
+        - name: Danute
+          sex: F
+        - name: Dana
+          sex: F
+        - name: Dans
+          sex: M
+      04-09:
+        - name: Valērija
+          sex: F
+        - name: Žubīte
+          sex: F
+        - name: Alla
+          sex: F
+      04-10:
+        - name: Anita
+          sex: F
+        - name: Anitra
+          sex: F
+        - name: Zīle
+          sex: F
+        - name: Annika
+          sex: F
+      04-11:
+        - name: Hermanis
+          sex: M
+        - name: Vilmārs
+          sex: M
+      04-12:
+        - name: Jūlijs
+          sex: M
+        - name: Ainis
+          sex: M
+      04-13:
+        - name: Egils
+          sex: M
+        - name: Egīls
+          sex: M
+        - name: Nauris
+          sex: M
+      04-14:
+        - name: Strauja
+          sex: F
+        - name: Gudrīte
+          sex: F
+      04-15:
+        - name: Aelita
+          sex: F
+        - name: Gastons
+          sex: M
+      04-16:
+        - name: Mintauts
+          sex: M
+        - name: Alfs
+          sex: M
+        - name: Bernadeta
+          sex: F
+      04-17:
+        - name: Rūdolfs
+          sex: M
+        - name: Viviāna
+          sex: F
+        - name: Rūdis
+          sex: M
+      04-18:
+        - name: Laura
+          sex: F
+        - name: Jadviga
+          sex: F
+      04-19:
+        - name: Vēsma
+          sex: F
+        - name: Fanija
+          sex: F
+      04-20:
+        - name: Mirta
+          sex: F
+        - name: Ziedīte
+          sex: F
+        - name: Meija
+          sex: F
+      04-21:
+        - name: Marģers
+          sex: M
+        - name: Anastasija
+          sex: F
+      04-22:
+        - name: Armands
+          sex: M
+        - name: Armanda
+          sex: F
+      04-23:
+        - name: Jurģis
+          sex: M
+        - name: Juris
+          sex: M
+        - name: Georgs
+          sex: M
+        - name: Jurgita
+          sex: F
+      04-24:
+        - name: Visvaldis
+          sex: M
+        - name: Nameda
+          sex: F
+        - name: Ritvaldis
+          sex: M
+        - name: Ritums
+          sex: M
+      04-25:
+        - name: Līksma
+          sex: F
+        - name: Bārbala
+          sex: F
+      04-26:
+        - name: Alīna
+          sex: F
+        - name: Sandris
+          sex: M
+        - name: Rūsiņš
+          sex: M
+      04-27:
+        - name: Tāle
+          sex: F
+        - name: Raimonda
+          sex: F
+        - name: Raina
+          sex: F
+        - name: Klementīne
+          sex: F
+      04-28:
+        - name: Gundega
+          sex: F
+        - name: Terēze
+          sex: F
+      04-29:
+        - name: Vilnis
+          sex: M
+        - name: Raimonds
+          sex: M
+        - name: Laine
+          sex: F
+      04-30:
+        - name: Lilija
+          sex: F
+        - name: Liāna
+          sex: F
+      05-01:
+        - name: Ziedonis
+          sex: M
+      05-02:
+        - name: Zigmunds
+          sex: M
+        - name: Sigmunds
+          sex: M
+        - name: Zigismunds
+          sex: M
+      05-03:
+        - name: Gints
+          sex: M
+        - name: Uvis
+          sex: M
+      05-04:
+        - name: Vizbulīte
+          sex: F
+        - name: Viola
+          sex: F
+        - name: Vijolīte
+          sex: F
+      05-05:
+        - name: Ģirts
+          sex: M
+        - name: Ģederts
+          sex: M
+      05-06:
+        - name: Gaidis
+          sex: M
+        - name: Didzis
+          sex: M
+      05-07:
+        - name: Henriete
+          sex: F
+        - name: Henrijs
+          sex: M
+        - name: Jete
+          sex: F
+        - name: Enriko
+          sex: M
+      05-08:
+        - name: Staņislavs
+          sex: M
+        - name: Staņislava
+          sex: F
+        - name: Stefānija
+          sex: F
+      05-09:
+        - name: Klāvs
+          sex: M
+        - name: Einārs
+          sex: M
+        - name: Ervīns
+          sex: M
+      05-10:
+        - name: Maija
+          sex: F
+        - name: Paija
+          sex: F
+      05-11:
+        - name: Milda
+          sex: F
+        - name: Karmena
+          sex: F
+        - name: Manfreds
+          sex: M
+      05-12:
+        - name: Valija
+          sex: F
+        - name: Ināra
+          sex: F
+        - name: Ina
+          sex: F
+        - name: Inārs
+          sex: M
+      05-13:
+        - name: Irēna
+          sex: F
+        - name: Irīna
+          sex: F
+        - name: Ira
+          sex: F
+        - name: Iraīda
+          sex: F
+      05-14:
+        - name: Krišjānis
+          sex: M
+        - name: Elfa
+          sex: F
+        - name: Aivita
+          sex: F
+        - name: Elvita
+          sex: F
+      05-15:
+        - name: Sofija
+          sex: F
+        - name: Taiga
+          sex: F
+        - name: Airita
+          sex: F
+        - name: Arita
+          sex: F
+      05-16:
+        - name: Edvīns
+          sex: M
+        - name: Edijs
+          sex: M
+      05-17:
+        - name: Herberts
+          sex: M
+        - name: Dailis
+          sex: M
+        - name: Umberts
+          sex: M
+      05-18:
+        - name: Inese
+          sex: F
+        - name: Inesis
+          sex: M
+        - name: Ēriks
+          sex: M
+      05-19:
+        - name: Lita
+          sex: F
+        - name: Sibilla
+          sex: F
+        - name: Teika
+          sex: F
+      05-20:
+        - name: Venta
+          sex: F
+        - name: Salvis
+          sex: M
+        - name: Selva
+          sex: F
+      05-21:
+        - name: Ernestīne
+          sex: F
+        - name: Ingmārs
+          sex: M
+        - name: Akvelīna
+          sex: F
+      05-22:
+        - name: Emīlija
+          sex: F
+      05-23:
+        - name: Leontīne
+          sex: F
+        - name: Leokādija
+          sex: F
+        - name: Lonija
+          sex: F
+        - name: Ligija
+          sex: F
+      05-24:
+        - name: Ilvija
+          sex: F
+        - name: Marlēna
+          sex: F
+        - name: Ziedone
+          sex: F
+      05-25:
+        - name: Anšlavs
+          sex: M
+        - name: Junora
+          sex: F
+      05-26:
+        - name: Edvards
+          sex: M
+        - name: Edvarts
+          sex: M
+        - name: Eduards
+          sex: M
+        - name: Varis
+          sex: M
+      05-27:
+        - name: Dzidra
+          sex: F
+        - name: Gunita
+          sex: F
+        - name: Loreta
+          sex: F
+        - name: Dzidris
+          sex: M
+      05-28:
+        - name: Vilis
+          sex: M
+        - name: Vilhelms
+          sex: M
+      05-29:
+        - name: Maksis
+          sex: M
+        - name: Maksims
+          sex: M
+        - name: Raivis
+          sex: M
+        - name: Raivo
+          sex: M
+      05-30:
+        - name: Vitolds
+          sex: M
+        - name: Lolita
+          sex: F
+        - name: Letīcija
+          sex: F
+      05-31:
+        - name: Alīda
+          sex: F
+        - name: Jūsma
+          sex: F
+      06-01:
+        - name: Biruta
+          sex: F
+        - name: Mairita
+          sex: F
+        - name: Bernedīne
+          sex: F
+      06-02:
+        - name: Lība
+          sex: F
+        - name: Emma
+          sex: F
+      06-03:
+        - name: Inta
+          sex: F
+        - name: Ineta
+          sex: F
+        - name: Intra
+          sex: F
+      06-04:
+        - name: Elfrīda
+          sex: F
+        - name: Sintija
+          sex: F
+        - name: Sindija
+          sex: F
+      06-05:
+        - name: Igors
+          sex: M
+        - name: Margots
+          sex: M
+        - name: Ingvars
+          sex: M
+      06-06:
+        - name: Ingrīda
+          sex: F
+        - name: Ardis
+          sex: M
+      06-07:
+        - name: Gaida
+          sex: F
+        - name: Arnis
+          sex: M
+        - name: Arno
+          sex: M
+      06-08:
+        - name: Frīdis
+          sex: M
+        - name: Frīda
+          sex: F
+        - name: Mundra
+          sex: F
+      06-09:
+        - name: Ligita
+          sex: F
+        - name: Gita
+          sex: F
+      06-10:
+        - name: Malva
+          sex: F
+        - name: Anatols
+          sex: M
+        - name: Anatolijs
+          sex: M
+      06-11:
+        - name: Ingus
+          sex: M
+        - name: Mairis
+          sex: M
+        - name: Vidvuds
+          sex: M
+      06-12:
+        - name: Nora
+          sex: F
+        - name: Lenora
+          sex: F
+        - name: Ija
+          sex: F
+      06-13:
+        - name: Zigfrīds
+          sex: M
+        - name: Ainārs
+          sex: M
+        - name: Uva
+          sex: F
+      06-14:
+        - name: Tija
+          sex: F
+        - name: Saiva
+          sex: F
+        - name: Sentis
+          sex: M
+        - name: Santis
+          sex: M
+        - name: Saivis
+          sex: M
+      06-15:
+        - name: Baņuta
+          sex: F
+        - name: Žermēna
+          sex: F
+        - name: Vilija
+          sex: F
+        - name: Vits
+          sex: M
+      06-16:
+        - name: Justīne
+          sex: F
+        - name: Juta
+          sex: F
+      06-17:
+        - name: Artūrs
+          sex: M
+        - name: Artis
+          sex: M
+      06-18:
+        - name: Alberts
+          sex: M
+        - name: Madis
+          sex: M
+      06-19:
+        - name: Viktors
+          sex: M
+        - name: Nils
+          sex: M
+        - name: Mīla
+          sex: F
+      06-20:
+        - name: Rasma
+          sex: F
+        - name: Rasa
+          sex: F
+        - name: Maira
+          sex: F
+      06-21:
+        - name: Emīls
+          sex: M
+        - name: Egita
+          sex: F
+        - name: Monvīds
+          sex: M
+      06-22:
+        - name: Ludmila
+          sex: F
+        - name: Laimdots
+          sex: M
+        - name: Laimiņš
+          sex: M
+      06-23:
+        - name: Līga
+          sex: F
+      06-24:
+        - name: Jānis
+          sex: M
+      06-25:
+        - name: Milija
+          sex: F
+        - name: Maiga
+          sex: F
+      06-26:
+        - name: Ausma
+          sex: F
+        - name: Inguna
+          sex: F
+        - name: Ingūna
+          sex: F
+        - name: Inguns
+          sex: M
+        - name: Ausmis
+          sex: M
+      06-27:
+        - name: Malvīne
+          sex: F
+        - name: Malvis
+          sex: M
+      06-28:
+        - name: Viesturs
+          sex: M
+        - name: Kitija
+          sex: F
+        - name: Viestards
+          sex: M
+        - name: Vestards
+          sex: M
+      06-29:
+        - name: Pēteris
+          sex: M
+        - name: Pāvils
+          sex: M
+        - name: Pauls
+          sex: M
+        - name: Paulis
+          sex: M
+      06-30:
+        - name: Tālivaldis
+          sex: M
+        - name: Mareks
+          sex: M
+      07-01:
+        - name: Imants
+          sex: M
+        - name: Rimants
+          sex: M
+        - name: Ingars
+          sex: M
+        - name: Intars
+          sex: M
+      07-02:
+        - name: Lauma
+          sex: F
+        - name: Ilvars
+          sex: M
+        - name: Halina
+          sex: F
+      07-03:
+        - name: Benita
+          sex: F
+        - name: Everita
+          sex: F
+        - name: Verita
+          sex: F
+        - name: Emerita
+          sex: F
+      07-04:
+        - name: Ulvis
+          sex: M
+        - name: Uldis
+          sex: M
+        - name: Sandis
+          sex: M
+        - name: Sandijs
+          sex: M
+      07-05:
+        - name: Andžs
+          sex: M
+        - name: Andžejs
+          sex: M
+        - name: Edīte
+          sex: F
+        - name: Esmeralda
+          sex: F
+      07-06:
+        - name: Anrijs
+          sex: M
+        - name: Arkādijs
+          sex: M
+      07-07:
+        - name: Alda
+          sex: F
+        - name: Maruta
+          sex: F
+      07-08:
+        - name: Antra
+          sex: F
+        - name: Adele
+          sex: F
+        - name: Ada
+          sex: F
+      07-09:
+        - name: Zaiga
+          sex: F
+        - name: Asne
+          sex: F
+        - name: Asna
+          sex: F
+      07-10:
+        - name: Lija
+          sex: F
+        - name: Olīvija
+          sex: F
+        - name: Olivers
+          sex: M
+        - name: Odrija
+          sex: F
+      07-11:
+        - name: Leonora
+          sex: F
+        - name: Svens
+          sex: M
+      07-12:
+        - name: Indriķis
+          sex: M
+        - name: Ints
+          sex: M
+        - name: Namejs
+          sex: M
+      07-13:
+        - name: Margrieta
+          sex: F
+        - name: Margarita
+          sex: F
+      07-14:
+        - name: Oskars
+          sex: M
+        - name: Ritvars
+          sex: M
+        - name: Anvars
+          sex: M
+      07-15:
+        - name: Egons
+          sex: M
+        - name: Egmonts
+          sex: M
+        - name: Egija
+          sex: F
+        - name: Henriks
+          sex: M
+        - name: Heinrihs
+          sex: M
+      07-16:
+        - name: Hermīne
+          sex: F
+        - name: Estere
+          sex: F
+        - name: Liepa
+          sex: F
+      07-17:
+        - name: Aleksis
+          sex: M
+        - name: Aleksejs
+          sex: M
+        - name: Alekss
+          sex: M
+      07-18:
+        - name: Rozālija
+          sex: F
+        - name: Roze
+          sex: F
+      07-19:
+        - name: Jautrīte
+          sex: F
+        - name: Kamila
+          sex: F
+        - name: Digna
+          sex: F
+        - name: Sāra
+          sex: F
+      07-20:
+        - name: Ritma
+          sex: F
+        - name: Ramona
+          sex: F
+      07-21:
+        - name: Meldra
+          sex: F
+        - name: Meldris
+          sex: M
+        - name: Melisa
+          sex: F
+      07-22:
+        - name: Marija
+          sex: F
+        - name: Marika
+          sex: F
+        - name: Marina
+          sex: F
+      07-23:
+        - name: Magda
+          sex: F
+        - name: Magone
+          sex: F
+        - name: Mērija
+          sex: F
+        - name: Magdalēna
+          sex: F
+        - name: Madlēna
+          sex: F
+      07-24:
+        - name: Kristīne
+          sex: F
+        - name: Kristīna
+          sex: F
+        - name: Krista
+          sex: F
+        - name: Kristiāna
+          sex: F
+        - name: Kristiāns
+          sex: M
+      07-25:
+        - name: Jēkabs
+          sex: M
+        - name: Žaklīna
+          sex: F
+      07-26:
+        - name: Anna
+          sex: F
+        - name: Ance
+          sex: F
+        - name: Annija
+          sex: F
+      07-27:
+        - name: Marta
+          sex: F
+        - name: Dita
+          sex: F
+        - name: Dite
+          sex: F
+      07-28:
+        - name: Cecīlija
+          sex: F
+        - name: Cilda
+          sex: F
+      07-29:
+        - name: Edmunds
+          sex: M
+        - name: Edžus
+          sex: M
+        - name: Vidmants
+          sex: M
+      07-30:
+        - name: Valters
+          sex: M
+        - name: Renārs
+          sex: M
+        - name: Regnārs
+          sex: M
+      07-31:
+        - name: Rūta
+          sex: F
+        - name: Ruta
+          sex: F
+        - name: Angelika
+          sex: F
+        - name: Sigita
+          sex: F
+      08-01:
+        - name: Albīns
+          sex: M
+        - name: Albīna
+          sex: F
+      08-02:
+        - name: Normunds
+          sex: M
+        - name: Stefans
+          sex: M
+        - name: Eliass
+          sex: M
+      08-03:
+        - name: Augusts
+          sex: M
+      08-04:
+        - name: Romāns
+          sex: M
+        - name: Romualds
+          sex: M
+        - name: Romualda
+          sex: F
+      08-05:
+        - name: Osvalds
+          sex: M
+        - name: Arvils
+          sex: M
+      08-06:
+        - name: Askolds
+          sex: M
+        - name: Aisma
+          sex: F
+      08-07:
+        - name: Alfrēds
+          sex: M
+        - name: Madars
+          sex: M
+        - name: Fredis
+          sex: M
+      08-08:
+        - name: Mudīte
+          sex: F
+        - name: Vladislavs
+          sex: M
+        - name: Vladislava
+          sex: F
+      08-09:
+        - name: Madara
+          sex: F
+        - name: Genoveva
+          sex: F
+        - name: Genovefa
+          sex: F
+      08-10:
+        - name: Brencis
+          sex: M
+        - name: Audris
+          sex: M
+        - name: Inuta
+          sex: F
+        - name: Audra
+          sex: F
+      08-11:
+        - name: Olga
+          sex: F
+        - name: Zita
+          sex: F
+        - name: Liega
+          sex: F
+        - name: Zigita
+          sex: F
+      08-12:
+        - name: Vizma
+          sex: F
+        - name: Klāra
+          sex: F
+      08-13:
+        - name: Elvīra
+          sex: F
+        - name: Velga
+          sex: F
+        - name: Rēzija
+          sex: F
+      08-14:
+        - name: Zelma
+          sex: F
+        - name: Zemgus
+          sex: M
+        - name: Virma
+          sex: F
+      08-15:
+        - name: Zenta
+          sex: F
+        - name: Dzelde
+          sex: F
+        - name: Zelda
+          sex: F
+      08-16:
+        - name: Astra
+          sex: F
+        - name: Astrīda
+          sex: F
+      08-17:
+        - name: Vineta
+          sex: F
+        - name: Oļegs
+          sex: M
+      08-18:
+        - name: Liene
+          sex: F
+        - name: Helēna
+          sex: F
+        - name: Elena
+          sex: F
+        - name: Ellena
+          sex: F
+        - name: Liena
+          sex: F
+      08-19:
+        - name: Melānija
+          sex: F
+        - name: Imanta
+          sex: F
+      08-20:
+        - name: Bernhards
+          sex: M
+        - name: Boriss
+          sex: M
+        - name: Rojs
+          sex: M
+      08-21:
+        - name: Janīna
+          sex: F
+        - name: Linda
+          sex: F
+      08-22:
+        - name: Rudīte
+          sex: F
+        - name: Everts
+          sex: M
+      08-23:
+        - name: Vitālijs
+          sex: M
+        - name: Ralfs
+          sex: M
+        - name: Valgudis
+          sex: M
+      08-24:
+        - name: Bērtulis
+          sex: M
+        - name: Boļeslavs
+          sex: M
+      08-25:
+        - name: Ludvigs
+          sex: M
+        - name: Ludis
+          sex: M
+        - name: Ivonna
+          sex: F
+        - name: Patrīcija
+          sex: F
+        - name: Patriks
+          sex: M
+      08-26:
+        - name: Natālija
+          sex: F
+        - name: Tālija
+          sex: F
+        - name: Broņislavs
+          sex: M
+        - name: Broņislava
+          sex: F
+      08-27:
+        - name: Žanis
+          sex: M
+        - name: Jorens
+          sex: M
+        - name: Alens
+          sex: M
+      08-28:
+        - name: Auguste
+          sex: F
+        - name: Guste
+          sex: F
+      08-29:
+        - name: Armīns
+          sex: M
+        - name: Vismants
+          sex: M
+        - name: Aiga
+          sex: F
+      08-30:
+        - name: Alvis
+          sex: M
+        - name: Jolanta
+          sex: F
+        - name: Samanta
+          sex: F
+      08-31:
+        - name: Vilma
+          sex: F
+        - name: Aigars
+          sex: M
+      09-01:
+        - name: Ilmārs
+          sex: M
+        - name: Iluta
+          sex: F
+        - name: Austrums
+          sex: M
+      09-02:
+        - name: Elīza
+          sex: F
+        - name: Lizete
+          sex: F
+        - name: Zete
+          sex: F
+      09-03:
+        - name: Berta
+          sex: F
+        - name: Bella
+          sex: F
+      09-04:
+        - name: Dzintra
+          sex: F
+        - name: Dzintara
+          sex: F
+        - name: Dzintars
+          sex: M
+      09-05:
+        - name: Klaudija
+          sex: F
+        - name: Persijs
+          sex: M
+        - name: Vaida
+          sex: F
+      09-06:
+        - name: Maigonis
+          sex: M
+        - name: Magnuss
+          sex: M
+        - name: Mariuss
+          sex: M
+      09-07:
+        - name: Regīna
+          sex: F
+        - name: Ermīns
+          sex: M
+      09-08:
+        - name: Ilga
+          sex: F
+      09-09:
+        - name: Bruno
+          sex: M
+        - name: Telma
+          sex: F
+      09-10:
+        - name: Jausma
+          sex: F
+        - name: Albertīne
+          sex: F
+      09-11:
+        - name: Signe
+          sex: F
+        - name: Signija
+          sex: F
+      09-12:
+        - name: Erna
+          sex: F
+        - name: Evita
+          sex: F
+        - name: Eva
+          sex: F
+      09-13:
+        - name: Iza
+          sex: F
+        - name: Izabella
+          sex: F
+      09-14:
+        - name: Sanita
+          sex: F
+        - name: Santa
+          sex: F
+        - name: Sanda
+          sex: F
+        - name: Sanija
+          sex: F
+        - name: Sandija
+          sex: F
+      09-15:
+        - name: Sandra
+          sex: F
+        - name: Gunvaldis
+          sex: M
+        - name: Gunvaris
+          sex: M
+        - name: Sondra
+          sex: F
+      09-16:
+        - name: Asja
+          sex: F
+        - name: Asnate
+          sex: F
+        - name: Dāgs
+          sex: M
+      09-17:
+        - name: Vera
+          sex: F
+        - name: Vaira
+          sex: F
+        - name: Vairis
+          sex: M
+        - name: Vaiva
+          sex: F
+      09-18:
+        - name: Liesma
+          sex: F
+        - name: Elita
+          sex: F
+        - name: Alita
+          sex: F
+      09-19:
+        - name: Verners
+          sex: M
+        - name: Muntis
+          sex: M
+      09-20:
+        - name: Guntra
+          sex: F
+        - name: Ginters
+          sex: M
+        - name: Marianna
+          sex: F
+      09-21:
+        - name: Modris
+          sex: M
+        - name: Matīss
+          sex: M
+        - name: Mariss
+          sex: M
+      09-22:
+        - name: Māris
+          sex: M
+        - name: Mārica
+          sex: F
+        - name: Maigurs
+          sex: M
+      09-23:
+        - name: Vanda
+          sex: F
+        - name: Veneranda
+          sex: F
+        - name: Venija
+          sex: F
+        - name: Vanesa
+          sex: F
+      09-24:
+        - name: Agris
+          sex: M
+        - name: Agrita
+          sex: F
+      09-25:
+        - name: Rodrigo
+          sex: M
+        - name: Rauls
+          sex: M
+      09-26:
+        - name: Gundars
+          sex: M
+        - name: Kurts
+          sex: M
+        - name: Knuts
+          sex: M
+      09-27:
+        - name: Ādolfs
+          sex: M
+        - name: Ilgonis
+          sex: M
+      09-28:
+        - name: Sergejs
+          sex: M
+        - name: Svetlana
+          sex: F
+        - name: Lana
+          sex: F
+      09-29:
+        - name: Miķelis
+          sex: M
+        - name: Mikus
+          sex: M
+        - name: Miks
+          sex: M
+        - name: Mihails
+          sex: M
+        - name: Jumis
+          sex: M
+      09-30:
+        - name: Elma
+          sex: F
+        - name: Menarda
+          sex: F
+        - name: Elna
+          sex: F
+      10-01:
+        - name: Zanda
+          sex: F
+        - name: Lāsma
+          sex: F
+        - name: Zandis
+          sex: M
+      10-02:
+        - name: Ilma
+          sex: F
+        - name: Skaidris
+          sex: M
+      10-03:
+        - name: Elza
+          sex: F
+        - name: Ilizana
+          sex: F
+      10-04:
+        - name: Modra
+          sex: F
+        - name: Francis
+          sex: M
+        - name: Dmitrijs
+          sex: M
+      10-05:
+        - name: Amālija
+          sex: F
+        - name: Amēlija
+          sex: F
+      10-06:
+        - name: Monika
+          sex: F
+        - name: Zilgma
+          sex: F
+        - name: Zilga
+          sex: F
+      10-07:
+        - name: Daumants
+          sex: M
+        - name: Druvvaldis
+          sex: M
+      10-08:
+        - name: Aina
+          sex: F
+        - name: Anete
+          sex: F
+      10-09:
+        - name: Elga
+          sex: F
+        - name: Helga
+          sex: F
+        - name: Elgars
+          sex: M
+      10-10:
+        - name: Arvīds
+          sex: M
+        - name: Arvis
+          sex: M
+        - name: Druvis
+          sex: M
+      10-11:
+        - name: Monta
+          sex: F
+        - name: Tince
+          sex: F
+        - name: Silva
+          sex: F
+      10-12:
+        - name: Valfrīds
+          sex: M
+        - name: Kira
+          sex: F
+      10-13:
+        - name: Irma
+          sex: F
+        - name: Mirga
+          sex: F
+      10-14:
+        - name: Vilhelmīne
+          sex: F
+        - name: Minna
+          sex: F
+      10-15:
+        - name: Eda
+          sex: F
+        - name: Hedviga
+          sex: F
+        - name: Helvijs
+          sex: M
+      10-16:
+        - name: Daiga
+          sex: F
+        - name: Dinija
+          sex: F
+        - name: Dinārs
+          sex: M
+      10-17:
+        - name: Gaits
+          sex: M
+        - name: Karīna
+          sex: F
+        - name: Gaitis
+          sex: M
+      10-18:
+        - name: Rolands
+          sex: M
+        - name: Rolanda
+          sex: F
+        - name: Ronalds
+          sex: M
+        - name: Erlends
+          sex: M
+        - name: Lūkass
+          sex: M
+      10-19:
+        - name: Elīna
+          sex: F
+        - name: Drosma
+          sex: F
+        - name: Drosmis
+          sex: M
+      10-20:
+        - name: Leonīds
+          sex: M
+        - name: Leonīda
+          sex: F
+      10-21:
+        - name: Urzula
+          sex: F
+        - name: Severīns
+          sex: M
+      10-22:
+        - name: Īrisa
+          sex: F
+        - name: Irīda
+          sex: F
+        - name: Airisa
+          sex: F
+      10-23:
+        - name: Daina
+          sex: F
+        - name: Dainis
+          sex: M
+        - name: Dainida
+          sex: F
+      10-24:
+        - name: Renāte
+          sex: F
+        - name: Modrīte
+          sex: F
+        - name: Mudrīte
+          sex: F
+      10-25:
+        - name: Beāte
+          sex: F
+        - name: Beatrise
+          sex: F
+      10-26:
+        - name: Amanda
+          sex: F
+        - name: Kaiva
+          sex: F
+        - name: Amanta
+          sex: F
+      10-27:
+        - name: Lilita
+          sex: F
+        - name: Irita
+          sex: F
+        - name: Ita
+          sex: F
+      10-28:
+        - name: Ņina
+          sex: F
+        - name: Ninona
+          sex: F
+        - name: Antoņina
+          sex: F
+        - name: Oksana
+          sex: F
+      10-29:
+        - name: Laimonis
+          sex: M
+        - name: Elvijs
+          sex: M
+        - name: Elva
+          sex: F
+        - name: Elvis
+          sex: M
+        - name: Laimis
+          sex: M
+      10-30:
+        - name: Nadīna
+          sex: F
+        - name: Ulla
+          sex: F
+        - name: Adīna
+          sex: F
+      10-31:
+        - name: Valts
+          sex: M
+        - name: Rinalds
+          sex: M
+        - name: Rinalda
+          sex: F
+      11-01:
+        - name: Ikars
+          sex: M
+      11-02:
+        - name: Vivita
+          sex: F
+        - name: Dzīle
+          sex: F
+        - name: Viva
+          sex: F
+      11-03:
+        - name: Ērika
+          sex: F
+        - name: Dagnija
+          sex: F
+      11-04:
+        - name: Atis
+          sex: M
+        - name: Otomārs
+          sex: M
+        - name: Oto
+          sex: M
+      11-05:
+        - name: Šarlote
+          sex: F
+        - name: Lote
+          sex: F
+      11-06:
+        - name: Linards
+          sex: M
+        - name: Leons
+          sex: M
+        - name: Leo
+          sex: M
+        - name: Leonards
+          sex: M
+        - name: Leonarda
+          sex: F
+      11-07:
+        - name: Helma
+          sex: F
+        - name: Lotārs
+          sex: M
+        - name: Pērle
+          sex: F
+      11-08:
+        - name: Aleksandra
+          sex: F
+        - name: Agra
+          sex: F
+        - name: Aleksa
+          sex: F
+      11-09:
+        - name: Teodors
+          sex: M
+      11-10:
+        - name: Mārtiņš
+          sex: M
+        - name: Mārcis
+          sex: M
+        - name: Markuss
+          sex: M
+        - name: Marks
+          sex: M
+      11-11:
+        - name: Ojārs
+          sex: M
+        - name: Rainers
+          sex: M
+        - name: Nellija
+          sex: F
+      11-12:
+        - name: Kaija
+          sex: F
+        - name: Kornēlija
+          sex: F
+      11-13:
+        - name: Eižens
+          sex: M
+        - name: Jevgeņijs
+          sex: M
+        - name: Jevgeņija
+          sex: F
+      11-14:
+        - name: Fricis
+          sex: M
+        - name: Vikentijs
+          sex: M
+        - name: Vincents
+          sex: M
+      11-15:
+        - name: Leopolds
+          sex: M
+        - name: Undīne
+          sex: F
+        - name: Unda
+          sex: F
+      11-16:
+        - name: Banga
+          sex: F
+        - name: Glorija
+          sex: F
+      11-17:
+        - name: Hugo
+          sex: M
+        - name: Uga
+          sex: M
+        - name: Uģis
+          sex: M
+      11-18:
+        - name: Aleksandrs
+          sex: M
+        - name: Doloresa
+          sex: F
+        - name: Brīve
+          sex: F
+      11-19:
+        - name: Elizabete
+          sex: F
+        - name: Liza
+          sex: F
+        - name: Līze
+          sex: F
+        - name: Betija
+          sex: F
+      11-20:
+        - name: Anda
+          sex: F
+        - name: Andīna
+          sex: F
+        - name: Vigo
+          sex: M
+      11-21:
+        - name: Zeltīte
+          sex: F
+        - name: Andis
+          sex: M
+      11-22:
+        - name: Aldis
+          sex: M
+        - name: Alfons
+          sex: M
+        - name: Aldris
+          sex: M
+      11-23:
+        - name: Zigrīda
+          sex: F
+        - name: Zigfrīda
+          sex: F
+        - name: Zigrīds
+          sex: M
+      11-24:
+        - name: Velta
+          sex: F
+        - name: Velda
+          sex: F
+      11-25:
+        - name: Katrīna
+          sex: F
+        - name: Kate
+          sex: F
+        - name: Kadrija
+          sex: F
+        - name: Trīne
+          sex: F
+        - name: Katrīne
+          sex: F
+      11-26:
+        - name: Konrāds
+          sex: M
+        - name: Sebastians
+          sex: M
+      11-27:
+        - name: Lauris
+          sex: M
+        - name: Norberts
+          sex: M
+      11-28:
+        - name: Rita
+          sex: F
+        - name: Vita
+          sex: F
+        - name: Olita
+          sex: F
+      11-29:
+        - name: Ignats
+          sex: M
+        - name: Virgīnija
+          sex: F
+      11-30:
+        - name: Andrievs
+          sex: M
+        - name: Andrejs
+          sex: M
+        - name: Andris
+          sex: M
+      12-01:
+        - name: Arnolds
+          sex: M
+        - name: Emanuels
+          sex: M
+      12-02:
+        - name: Meta
+          sex: F
+        - name: Sniedze
+          sex: F
+      12-03:
+        - name: Evija
+          sex: F
+        - name: Raita
+          sex: F
+        - name: Jogita
+          sex: F
+        - name: Ako
+          sex: M
+      12-04:
+        - name: Baiba
+          sex: F
+        - name: Barbara
+          sex: F
+        - name: Barba
+          sex: F
+      12-05:
+        - name: Sabīne
+          sex: F
+        - name: Sarma
+          sex: F
+        - name: Klaudijs
+          sex: M
+      12-06:
+        - name: Nikolajs
+          sex: M
+        - name: Niklāvs
+          sex: M
+        - name: Niks
+          sex: M
+        - name: Nikola
+          sex: F
+      12-07:
+        - name: Antonija
+          sex: F
+        - name: Anta
+          sex: F
+        - name: Dzirkstīte
+          sex: F
+      12-08:
+        - name: Gunārs
+          sex: M
+        - name: Vladimirs
+          sex: M
+        - name: Gunis
+          sex: M
+      12-09:
+        - name: Tabita
+          sex: F
+        - name: Sarmīte
+          sex: F
+      12-10:
+        - name: Guna
+          sex: F
+        - name: Judīte
+          sex: F
+      12-11:
+        - name: Voldemārs
+          sex: M
+        - name: Valdemārs
+          sex: M
+        - name: Valdis
+          sex: M
+      12-12:
+        - name: Otīlija
+          sex: F
+        - name: Iveta
+          sex: F
+      12-13:
+        - name: Lūcija
+          sex: F
+        - name: Veldze
+          sex: F
+      12-14:
+        - name: Auseklis
+          sex: M
+        - name: Gaisma
+          sex: F
+      12-15:
+        - name: Johanna
+          sex: F
+        - name: Hanna
+          sex: F
+        - name: Jana
+          sex: F
+      12-16:
+        - name: Alvīne
+          sex: F
+      12-17:
+        - name: Hilda
+          sex: F
+        - name: Teiksma
+          sex: F
+      12-18:
+        - name: Kristaps
+          sex: M
+        - name: Kristofers
+          sex: M
+        - name: Krists
+          sex: M
+        - name: Klinta
+          sex: F
+        - name: Kristers
+          sex: M
+      12-19:
+        - name: Lelde
+          sex: F
+        - name: Sarmis
+          sex: M
+      12-20:
+        - name: Arta
+          sex: F
+        - name: Minjona
+          sex: F
+      12-21:
+        - name: Toms
+          sex: M
+        - name: Tomass
+          sex: M
+        - name: Saulcerīte
+          sex: F
+      12-22:
+        - name: Saulvedis
+          sex: M
+        - name: Saule
+          sex: F
+      12-23:
+        - name: Viktorija
+          sex: F
+        - name: Balva
+          sex: F
+      12-24:
+        - name: Ādams
+          sex: M
+        - name: Ieva
+          sex: F
+      12-25:
+        - name: Stella
+          sex: F
+        - name: Larisa
+          sex: F
+      12-26:
+        - name: Dainuvīte
+          sex: F
+        - name: Gija
+          sex: F
+        - name: Megija
+          sex: F
+      12-27:
+        - name: Elmārs
+          sex: M
+        - name: Inita
+          sex: F
+        - name: Helmārs
+          sex: M
+      12-28:
+        - name: Inga
+          sex: F
+        - name: Ivita
+          sex: F
+        - name: Irvita
+          sex: F
+        - name: Ingeborga
+          sex: F
+      12-29:
+        - name: Solveiga
+          sex: F
+        - name: Ilgona
+          sex: F
+      12-30:
+        - name: Dāvids
+          sex: M
+        - name: Dāvis
+          sex: M
+        - name: Dāniels
+          sex: M
+        - name: Daniela
+          sex: F
+        - name: Daniels
+          sex: M
+      12-31:
+        - name: Silvestrs
+          sex: M
+        - name: Silvis
+          sex: M
+        - name: Kalvis
+          sex: M
