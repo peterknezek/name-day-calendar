@@ -20,7 +20,7 @@ If you are missing name days from your country please consider [CONTRIBUTING](ht
 
 - **AT**: Österreich (495 names)
 
-- **BE**: België / Belgique (not yet)
+- **BE**: België / Belgique (702 names)
 
 - **BG**: България (not yet)
 
