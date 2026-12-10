@@ -22,7 +22,7 @@ If you are missing name days from your country please consider [CONTRIBUTING](ht
 
 - **BE**: België / Belgique (702 names)
 
-- **BG**: България (not yet)
+- **BG**: България (142 names)
 
 - **CY**: Κύπρος (392 names)
 
