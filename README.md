@@ -24,7 +24,7 @@ If you are missing name days from your country please consider [CONTRIBUTING](ht
 
 - **BG**: България (not yet)
 
-- **CY**: Κύπρος (not yet)
+- **CY**: Κύπρος (392 names)
 
 - **CZ**: Česká republika (445 names)
 
