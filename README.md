@@ -52,7 +52,7 @@ If you are missing name days from your country please consider [CONTRIBUTING](ht
 
 - **LT**: Lietuva (1551 names)
 
-- **LU**: Lëtzebuerg (not yet)
+- **LU**: Lëtzebuerg (277 names)
 
 - **LV**: Latvija (1032 names)
 
