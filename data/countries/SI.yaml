@@ -1,0 +1,1355 @@
+# Slovenia (SI) name days ("god").
+# There is no official (state-issued or legally binding) name-day calendar in Slovenia. A person celebrates their
+# god on the feast of the saint they are named after, so the accepted reference is the Catholic calendar of saints:
+# the Roman Martyrology (Martyrologium Romanum, 2004) together with the proper calendar of the Slovenian Bishops'
+# Conference (Slovenska škofovska konferenca), as printed in Slovenian Church calendars (e.g. Družina, Mohorjeva
+# družba). Names are given in their usual Slovene form (e.g. Janez, Jožef, Neža, Tilen, Bolfenk, Ožbalt) with 1–3
+# commonly printed names per day; saint titles are left out. Because many names have several saints, published
+# calendars can differ in a few names.
+# Marija is listed on the main Marian feasts only. Days that carry only a feast and no personal name are left out:
+# 02-02, 02-11, 08-06, 08-22, 09-14, 10-02, 11-01, 11-02, 11-21, 12-25, 12-28.
+namedays:
+  SI:
+    countrie:
+      sk: Slovenija
+      en: Slovenia
+    days:
+      01-01:
+        - name: Marija
+          sex: F
+      01-02:
+        - name: Bazilij
+          sex: M
+        - name: Gregor
+          sex: M
+      01-03:
+        - name: Genovefa
+          sex: F
+      01-04:
+        - name: Angela
+          sex: F
+      01-05:
+        - name: Simeon
+          sex: M
+        - name: Emilijana
+          sex: F
+      01-06:
+        - name: Gašper
+          sex: M
+        - name: Miha
+          sex: M
+        - name: Boltežar
+          sex: M
+      01-07:
+        - name: Rajmund
+          sex: M
+      01-08:
+        - name: Severin
+          sex: M
+      01-09:
+        - name: Julijan
+          sex: M
+        - name: Hadrijan
+          sex: M
+      01-10:
+        - name: Agaton
+          sex: M
+      01-11:
+        - name: Pavlin
+          sex: M
+        - name: Higin
+          sex: M
+      01-12:
+        - name: Tatjana
+          sex: F
+        - name: Ernest
+          sex: M
+      01-13:
+        - name: Hilarij
+          sex: M
+      01-14:
+        - name: Feliks
+          sex: M
+      01-15:
+        - name: Pavel
+          sex: M
+        - name: Maver
+          sex: M
+      01-16:
+        - name: Marcel
+          sex: M
+      01-17:
+        - name: Anton
+          sex: M
+      01-18:
+        - name: Marjeta
+          sex: F
+        - name: Priska
+          sex: F
+      01-19:
+        - name: Makarij
+          sex: M
+        - name: Marij
+          sex: M
+      01-20:
+        - name: Fabijan
+          sex: M
+        - name: Sebastijan
+          sex: M
+      01-21:
+        - name: Neža
+          sex: F
+      01-22:
+        - name: Vincencij
+          sex: M
+      01-23:
+        - name: Henrik
+          sex: M
+        - name: Emerencijana
+          sex: F
+      01-24:
+        - name: Frančišek
+          sex: M
+      01-25:
+        - name: Pavel
+          sex: M
+      01-26:
+        - name: Timotej
+          sex: M
+        - name: Tit
+          sex: M
+      01-27:
+        - name: Angela
+          sex: F
+      01-28:
+        - name: Tomaž
+          sex: M
+      01-29:
+        - name: Valerij
+          sex: M
+      01-30:
+        - name: Martina
+          sex: F
+      01-31:
+        - name: Janez
+          sex: M
+        - name: Marcela
+          sex: F
+      02-01:
+        - name: Brigita
+          sex: F
+      02-03:
+        - name: Blaž
+          sex: M
+        - name: Oskar
+          sex: M
+      02-04:
+        - name: Gilbert
+          sex: M
+        - name: Andrej
+          sex: M
+      02-05:
+        - name: Agata
+          sex: F
+      02-06:
+        - name: Doroteja
+          sex: F
+        - name: Pavel
+          sex: M
+      02-07:
+        - name: Rihard
+          sex: M
+      02-08:
+        - name: Hieronim
+          sex: M
+      02-09:
+        - name: Apolonija
+          sex: F
+      02-10:
+        - name: Sholastika
+          sex: F
+      02-12:
+        - name: Evlalija
+          sex: F
+      02-13:
+        - name: Jordan
+          sex: M
+      02-14:
+        - name: Valentin
+          sex: M
+      02-15:
+        - name: Klavdij
+          sex: M
+      02-16:
+        - name: Julijana
+          sex: F
+      02-17:
+        - name: Aleš
+          sex: M
+      02-18:
+        - name: Flavijan
+          sex: M
+      02-19:
+        - name: Konrad
+          sex: M
+      02-20:
+        - name: Leon
+          sex: M
+      02-21:
+        - name: Peter
+          sex: M
+        - name: Eleonora
+          sex: F
+      02-22:
+        - name: Peter
+          sex: M
+        - name: Marjeta
+          sex: F
+      02-23:
+        - name: Polikarp
+          sex: M
+      02-24:
+        - name: Matija
+          sex: M
+      02-25:
+        - name: Valburga
+          sex: F
+      02-26:
+        - name: Aleksander
+          sex: M
+      02-27:
+        - name: Gabrijel
+          sex: M
+      02-28:
+        - name: Roman
+          sex: M
+      02-29:
+        - name: Osvald
+          sex: M
+      03-01:
+        - name: Albin
+          sex: M
+      03-02:
+        - name: Neža
+          sex: F
+      03-03:
+        - name: Kunigunda
+          sex: F
+      03-04:
+        - name: Kazimir
+          sex: M
+      03-05:
+        - name: Hadrijan
+          sex: M
+      03-06:
+        - name: Fridolin
+          sex: M
+      03-07:
+        - name: Perpetua
+          sex: F
+        - name: Felicita
+          sex: F
+      03-08:
+        - name: Janez
+          sex: M
+      03-09:
+        - name: Frančiška
+          sex: F
+      03-10:
+        - name: Makarij
+          sex: M
+      03-11:
+        - name: Konštantin
+          sex: M
+      03-12:
+        - name: Gregor
+          sex: M
+      03-13:
+        - name: Patricija
+          sex: F
+      03-14:
+        - name: Matilda
+          sex: F
+      03-15:
+        - name: Klemen
+          sex: M
+        - name: Ludovika
+          sex: F
+      03-16:
+        - name: Hilarij
+          sex: M
+        - name: Herbert
+          sex: M
+      03-17:
+        - name: Patrik
+          sex: M
+        - name: Jedrt
+          sex: F
+      03-18:
+        - name: Ciril
+          sex: M
+      03-19:
+        - name: Jožef
+          sex: M
+      03-20:
+        - name: Klavdija
+          sex: F
+      03-21:
+        - name: Serapion
+          sex: M
+        - name: Nikolaj
+          sex: M
+      03-22:
+        - name: Lea
+          sex: F
+      03-23:
+        - name: Turibij
+          sex: M
+        - name: Rebeka
+          sex: F
+      03-24:
+        - name: Katarina
+          sex: F
+      03-25:
+        - name: Marija
+          sex: F
+      03-26:
+        - name: Larisa
+          sex: F
+        - name: Emanuel
+          sex: M
+      03-27:
+        - name: Rupert
+          sex: M
+      03-28:
+        - name: Bojan
+          sex: M
+      03-29:
+        - name: Bertold
+          sex: M
+      03-30:
+        - name: Amadej
+          sex: M
+      03-31:
+        - name: Benjamin
+          sex: M
+        - name: Kornelija
+          sex: F
+      04-01:
+        - name: Hugo
+          sex: M
+      04-02:
+        - name: Frančišek
+          sex: M
+      04-03:
+        - name: Sikst
+          sex: M
+      04-04:
+        - name: Izidor
+          sex: M
+      04-05:
+        - name: Vincencij
+          sex: M
+      04-06:
+        - name: Viljem
+          sex: M
+      04-07:
+        - name: Janez
+          sex: M
+        - name: Herman
+          sex: M
+      04-08:
+        - name: Valter
+          sex: M
+      04-09:
+        - name: Valtruda
+          sex: F
+      04-10:
+        - name: Ezekiel
+          sex: M
+      04-11:
+        - name: Stanislav
+          sex: M
+      04-12:
+        - name: Julij
+          sex: M
+        - name: Zenon
+          sex: M
+      04-13:
+        - name: Martin
+          sex: M
+        - name: Ida
+          sex: F
+      04-14:
+        - name: Valerijan
+          sex: M
+        - name: Lidvina
+          sex: F
+      04-15:
+        - name: Helena
+          sex: F
+      04-16:
+        - name: Bernardka
+          sex: F
+      04-17:
+        - name: Rudolf
+          sex: M
+        - name: Inocenc
+          sex: M
+      04-18:
+        - name: Apolonij
+          sex: M
+      04-19:
+        - name: Leon
+          sex: M
+        - name: Ema
+          sex: F
+      04-20:
+        - name: Teotim
+          sex: M
+        - name: Neža
+          sex: F
+      04-21:
+        - name: Anzelm
+          sex: M
+      04-22:
+        - name: Gaj
+          sex: M
+        - name: Leonid
+          sex: M
+      04-23:
+        - name: Jurij
+          sex: M
+        - name: Vojteh
+          sex: M
+      04-24:
+        - name: Fidelis
+          sex: M
+      04-25:
+        - name: Marko
+          sex: M
+      04-26:
+        - name: Klet
+          sex: M
+      04-27:
+        - name: Cita
+          sex: F
+        - name: Hozana
+          sex: F
+      04-28:
+        - name: Peter
+          sex: M
+        - name: Vital
+          sex: M
+      04-29:
+        - name: Katarina
+          sex: F
+      04-30:
+        - name: Pij
+          sex: M
+      05-01:
+        - name: Jožef
+          sex: M
+      05-02:
+        - name: Atanazij
+          sex: M
+      05-03:
+        - name: Filip
+          sex: M
+        - name: Jakob
+          sex: M
+      05-04:
+        - name: Florjan
+          sex: M
+      05-05:
+        - name: Gotard
+          sex: M
+        - name: Angel
+          sex: M
+      05-06:
+        - name: Dominik
+          sex: M
+      05-07:
+        - name: Gizela
+          sex: F
+      05-08:
+        - name: Bonifacij
+          sex: M
+      05-09:
+        - name: Pahomij
+          sex: M
+      05-10:
+        - name: Job
+          sex: M
+        - name: Antonin
+          sex: M
+      05-11:
+        - name: Mamert
+          sex: M
+        - name: Estela
+          sex: F
+      05-12:
+        - name: Pankracij
+          sex: M
+        - name: Leopold
+          sex: M
+      05-13:
+        - name: Servacij
+          sex: M
+      05-14:
+        - name: Bonifacij
+          sex: M
+        - name: Matija
+          sex: M
+      05-15:
+        - name: Zofija
+          sex: F
+        - name: Izidor
+          sex: M
+      05-16:
+        - name: Janez
+          sex: M
+      05-17:
+        - name: Jošt
+          sex: M
+        - name: Pashal
+          sex: M
+      05-18:
+        - name: Janez
+          sex: M
+        - name: Erik
+          sex: M
+      05-19:
+        - name: Celestin
+          sex: M
+        - name: Ivo
+          sex: M
+      05-20:
+        - name: Bernardin
+          sex: M
+      05-21:
+        - name: Krištof
+          sex: M
+      05-22:
+        - name: Rita
+          sex: F
+        - name: Julija
+          sex: F
+        - name: Renata
+          sex: F
+      05-23:
+        - name: Dezider
+          sex: M
+      05-24:
+        - name: Marija
+          sex: F
+      05-25:
+        - name: Urban
+          sex: M
+        - name: Beda
+          sex: M
+        - name: Gregor
+          sex: M
+      05-26:
+        - name: Filip
+          sex: M
+      05-27:
+        - name: Avguštin
+          sex: M
+      05-28:
+        - name: German
+          sex: M
+      05-29:
+        - name: Maksim
+          sex: M
+      05-30:
+        - name: Ivana
+          sex: F
+        - name: Ferdinand
+          sex: M
+      05-31:
+        - name: Kancijan
+          sex: M
+        - name: Petronila
+          sex: F
+      06-01:
+        - name: Justin
+          sex: M
+      06-02:
+        - name: Marcelin
+          sex: M
+        - name: Peter
+          sex: M
+        - name: Erazem
+          sex: M
+      06-03:
+        - name: Karel
+          sex: M
+        - name: Klotilda
+          sex: F
+      06-04:
+        - name: Kvirin
+          sex: M
+        - name: Frančišek
+          sex: M
+      06-05:
+        - name: Bonifacij
+          sex: M
+      06-06:
+        - name: Norbert
+          sex: M
+      06-07:
+        - name: Robert
+          sex: M
+      06-08:
+        - name: Medard
+          sex: M
+      06-09:
+        - name: Primož
+          sex: M
+        - name: Felicijan
+          sex: M
+        - name: Efrem
+          sex: M
+      06-10:
+        - name: Diana
+          sex: F
+        - name: Bogumil
+          sex: M
+      06-11:
+        - name: Barnaba
+          sex: M
+      06-12:
+        - name: Eskil
+          sex: M
+      06-13:
+        - name: Anton
+          sex: M
+      06-14:
+        - name: Elizej
+          sex: M
+      06-15:
+        - name: Vid
+          sex: M
+      06-16:
+        - name: Beno
+          sex: M
+      06-17:
+        - name: Rajner
+          sex: M
+      06-18:
+        - name: Marcelijan
+          sex: M
+      06-19:
+        - name: Romuald
+          sex: M
+        - name: Gervazij
+          sex: M
+        - name: Protazij
+          sex: M
+      06-20:
+        - name: Silverij
+          sex: M
+        - name: Florentina
+          sex: F
+      06-21:
+        - name: Alojzij
+          sex: M
+      06-22:
+        - name: Ahac
+          sex: M
+        - name: Tomaž
+          sex: M
+      06-23:
+        - name: Edeltruda
+          sex: F
+      06-24:
+        - name: Janez
+          sex: M
+      06-25:
+        - name: Viljem
+          sex: M
+      06-26:
+        - name: Vigilij
+          sex: M
+      06-27:
+        - name: Ema
+          sex: F
+        - name: Ladislav
+          sex: M
+      06-28:
+        - name: Irenej
+          sex: M
+      06-29:
+        - name: Peter
+          sex: M
+        - name: Pavel
+          sex: M
+      06-30:
+        - name: Adolf
+          sex: M
+      07-01:
+        - name: Estera
+          sex: F
+        - name: Oliver
+          sex: M
+      07-02:
+        - name: Oton
+          sex: M
+      07-03:
+        - name: Tomaž
+          sex: M
+      07-04:
+        - name: Urh
+          sex: M
+        - name: Elizabeta
+          sex: F
+      07-05:
+        - name: Ciril
+          sex: M
+        - name: Metod
+          sex: M
+      07-06:
+        - name: Marija
+          sex: F
+      07-07:
+        - name: Vilibald
+          sex: M
+      07-08:
+        - name: Kilijan
+          sex: M
+      07-09:
+        - name: Veronika
+          sex: F
+      07-10:
+        - name: Amalija
+          sex: F
+      07-11:
+        - name: Benedikt
+          sex: M
+        - name: Olga
+          sex: F
+      07-12:
+        - name: Mohor
+          sex: M
+        - name: Fortunat
+          sex: M
+      07-13:
+        - name: Henrik
+          sex: M
+      07-14:
+        - name: Kamil
+          sex: M
+      07-15:
+        - name: Bonaventura
+          sex: M
+        - name: Vladimir
+          sex: M
+      07-16:
+        - name: Karmen
+          sex: F
+      07-17:
+        - name: Aleš
+          sex: M
+      07-18:
+        - name: Friderik
+          sex: M
+      07-19:
+        - name: Arsen
+          sex: M
+      07-20:
+        - name: Marjeta
+          sex: F
+        - name: Elija
+          sex: M
+      07-21:
+        - name: Lovrenc
+          sex: M
+        - name: Danijel
+          sex: M
+      07-22:
+        - name: Magdalena
+          sex: F
+      07-23:
+        - name: Brigita
+          sex: F
+      07-24:
+        - name: Kristina
+          sex: F
+      07-25:
+        - name: Jakob
+          sex: M
+        - name: Krištof
+          sex: M
+      07-26:
+        - name: Ana
+          sex: F
+        - name: Joahim
+          sex: M
+      07-27:
+        - name: Gorazd
+          sex: M
+        - name: Kliment
+          sex: M
+      07-28:
+        - name: Viktor
+          sex: M
+        - name: Nazarij
+          sex: M
+      07-29:
+        - name: Marta
+          sex: F
+      07-30:
+        - name: Peter
+          sex: M
+      07-31:
+        - name: Ignacij
+          sex: M
+      08-01:
+        - name: Alfonz
+          sex: M
+      08-02:
+        - name: Evzebij
+          sex: M
+      08-03:
+        - name: Lidija
+          sex: F
+      08-04:
+        - name: Janez
+          sex: M
+      08-05:
+        - name: Ožbalt
+          sex: M
+        - name: Marija
+          sex: F
+      08-07:
+        - name: Kajetan
+          sex: M
+        - name: Sikst
+          sex: M
+      08-08:
+        - name: Dominik
+          sex: M
+      08-09:
+        - name: Terezija
+          sex: F
+      08-10:
+        - name: Lovrenc
+          sex: M
+      08-11:
+        - name: Klara
+          sex: F
+        - name: Suzana
+          sex: F
+      08-12:
+        - name: Ivana
+          sex: F
+      08-13:
+        - name: Hipolit
+          sex: M
+        - name: Poncijan
+          sex: M
+      08-14:
+        - name: Maksimilijan
+          sex: M
+      08-15:
+        - name: Marija
+          sex: F
+      08-16:
+        - name: Rok
+          sex: M
+        - name: Štefan
+          sex: M
+      08-17:
+        - name: Hijacint
+          sex: M
+      08-18:
+        - name: Helena
+          sex: F
+      08-19:
+        - name: Janez
+          sex: M
+      08-20:
+        - name: Bernard
+          sex: M
+      08-21:
+        - name: Pij
+          sex: M
+      08-23:
+        - name: Roza
+          sex: F
+        - name: Filip
+          sex: M
+      08-24:
+        - name: Jernej
+          sex: M
+      08-25:
+        - name: Ludvik
+          sex: M
+        - name: Jožef
+          sex: M
+      08-26:
+        - name: Tarzicij
+          sex: M
+        - name: Zefirin
+          sex: M
+      08-27:
+        - name: Monika
+          sex: F
+      08-28:
+        - name: Avguštin
+          sex: M
+      08-29:
+        - name: Janez
+          sex: M
+        - name: Sabina
+          sex: F
+      08-30:
+        - name: Feliks
+          sex: M
+        - name: Bronislava
+          sex: F
+      08-31:
+        - name: Rajmund
+          sex: M
+        - name: Aristid
+          sex: M
+      09-01:
+        - name: Tilen
+          sex: M
+        - name: Egidij
+          sex: M
+      09-02:
+        - name: Ingrid
+          sex: F
+      09-03:
+        - name: Gregor
+          sex: M
+      09-04:
+        - name: Rozalija
+          sex: F
+        - name: Mojzes
+          sex: M
+      09-05:
+        - name: Terezija
+          sex: F
+      09-06:
+        - name: Zaharija
+          sex: M
+      09-07:
+        - name: Regina
+          sex: F
+      09-08:
+        - name: Marija
+          sex: F
+      09-09:
+        - name: Peter
+          sex: M
+      09-10:
+        - name: Nikolaj
+          sex: M
+      09-11:
+        - name: Prot
+          sex: M
+      09-12:
+        - name: Marija
+          sex: F
+        - name: Gvido
+          sex: M
+      09-13:
+        - name: Janez
+          sex: M
+      09-15:
+        - name: Dolores
+          sex: F
+      09-16:
+        - name: Kornelij
+          sex: M
+        - name: Ciprijan
+          sex: M
+        - name: Ljudmila
+          sex: F
+      09-17:
+        - name: Robert
+          sex: M
+        - name: Hildegarda
+          sex: F
+        - name: Lambert
+          sex: M
+      09-18:
+        - name: Jožef
+          sex: M
+      09-19:
+        - name: Januarij
+          sex: M
+      09-20:
+        - name: Evstahij
+          sex: M
+        - name: Andrej
+          sex: M
+      09-21:
+        - name: Matej
+          sex: M
+      09-22:
+        - name: Mavricij
+          sex: M
+      09-23:
+        - name: Pij
+          sex: M
+        - name: Tekla
+          sex: F
+        - name: Lin
+          sex: M
+      09-24:
+        - name: Anton
+          sex: M
+        - name: Gerard
+          sex: M
+      09-25:
+        - name: Sergij
+          sex: M
+        - name: Kleofa
+          sex: M
+      09-26:
+        - name: Kozma
+          sex: M
+        - name: Damijan
+          sex: M
+      09-27:
+        - name: Vincencij
+          sex: M
+      09-28:
+        - name: Venčeslav
+          sex: M
+      09-29:
+        - name: Mihael
+          sex: M
+        - name: Gabrijel
+          sex: M
+        - name: Rafael
+          sex: M
+      09-30:
+        - name: Hieronim
+          sex: M
+      10-01:
+        - name: Terezija
+          sex: F
+      10-03:
+        - name: Kandid
+          sex: M
+        - name: Evald
+          sex: M
+      10-04:
+        - name: Frančišek
+          sex: M
+      10-05:
+        - name: Favstina
+          sex: F
+        - name: Placid
+          sex: M
+      10-06:
+        - name: Bruno
+          sex: M
+      10-07:
+        - name: Justina
+          sex: F
+      10-08:
+        - name: Pelagija
+          sex: F
+      10-09:
+        - name: Dionizij
+          sex: M
+        - name: Abraham
+          sex: M
+      10-10:
+        - name: Florencij
+          sex: M
+      10-11:
+        - name: Janez
+          sex: M
+      10-12:
+        - name: Maksimilijan
+          sex: M
+        - name: Serafin
+          sex: M
+      10-13:
+        - name: Edvard
+          sex: M
+        - name: Koloman
+          sex: M
+      10-14:
+        - name: Kalist
+          sex: M
+      10-15:
+        - name: Terezija
+          sex: F
+      10-16:
+        - name: Hedvika
+          sex: F
+        - name: Marjeta
+          sex: F
+        - name: Gal
+          sex: M
+      10-17:
+        - name: Ignacij
+          sex: M
+      10-18:
+        - name: Luka
+          sex: M
+      10-19:
+        - name: Pavel
+          sex: M
+        - name: Izak
+          sex: M
+      10-20:
+        - name: Irena
+          sex: F
+        - name: Vendelin
+          sex: M
+      10-21:
+        - name: Uršula
+          sex: F
+      10-22:
+        - name: Janez
+          sex: M
+        - name: Saloma
+          sex: F
+      10-23:
+        - name: Janez
+          sex: M
+      10-24:
+        - name: Anton
+          sex: M
+      10-25:
+        - name: Darija
+          sex: F
+        - name: Krizant
+          sex: M
+      10-26:
+        - name: Lucijan
+          sex: M
+        - name: Demetrij
+          sex: M
+      10-27:
+        - name: Frumencij
+          sex: M
+      10-28:
+        - name: Simon
+          sex: M
+        - name: Tadej
+          sex: M
+      10-29:
+        - name: Narcis
+          sex: M
+      10-30:
+        - name: Marcel
+          sex: M
+      10-31:
+        - name: Bolfenk
+          sex: M
+      11-03:
+        - name: Viktorin
+          sex: M
+        - name: Hubert
+          sex: M
+        - name: Martin
+          sex: M
+      11-04:
+        - name: Karel
+          sex: M
+      11-05:
+        - name: Zaharija
+          sex: M
+        - name: Elizabeta
+          sex: F
+        - name: Emerik
+          sex: M
+      11-06:
+        - name: Lenart
+          sex: M
+      11-07:
+        - name: Ernest
+          sex: M
+        - name: Engelbert
+          sex: M
+      11-08:
+        - name: Bogomir
+          sex: M
+      11-09:
+        - name: Teodor
+          sex: M
+      11-10:
+        - name: Leon
+          sex: M
+      11-11:
+        - name: Martin
+          sex: M
+      11-12:
+        - name: Jozafat
+          sex: M
+      11-13:
+        - name: Stanislav
+          sex: M
+        - name: Brikcij
+          sex: M
+      11-14:
+        - name: Nikolaj
+          sex: M
+      11-15:
+        - name: Albert
+          sex: M
+        - name: Leopold
+          sex: M
+      11-16:
+        - name: Marjeta
+          sex: F
+        - name: Otmar
+          sex: M
+      11-17:
+        - name: Elizabeta
+          sex: F
+      11-18:
+        - name: Odon
+          sex: M
+      11-19:
+        - name: Mehtilda
+          sex: F
+      11-20:
+        - name: Edmund
+          sex: M
+      11-22:
+        - name: Cecilija
+          sex: F
+      11-23:
+        - name: Klemen
+          sex: M
+        - name: Kolumban
+          sex: M
+      11-24:
+        - name: Andrej
+          sex: M
+        - name: Flora
+          sex: F
+      11-25:
+        - name: Katarina
+          sex: F
+      11-26:
+        - name: Konrad
+          sex: M
+      11-27:
+        - name: Virgil
+          sex: M
+      11-28:
+        - name: Jakob
+          sex: M
+      11-29:
+        - name: Saturnin
+          sex: M
+      11-30:
+        - name: Andrej
+          sex: M
+      12-01:
+        - name: Natalija
+          sex: F
+        - name: Eligij
+          sex: M
+      12-02:
+        - name: Blanka
+          sex: F
+        - name: Bibijana
+          sex: F
+      12-03:
+        - name: Frančišek
+          sex: M
+      12-04:
+        - name: Barbara
+          sex: F
+        - name: Janez
+          sex: M
+      12-05:
+        - name: Saba
+          sex: M
+      12-06:
+        - name: Nikolaj
+          sex: M
+      12-07:
+        - name: Ambrož
+          sex: M
+      12-08:
+        - name: Marija
+          sex: F
+      12-09:
+        - name: Valerija
+          sex: F
+        - name: Peter
+          sex: M
+      12-10:
+        - name: Loreta
+          sex: F
+      12-11:
+        - name: Damaz
+          sex: M
+      12-12:
+        - name: Ivana
+          sex: F
+      12-13:
+        - name: Lucija
+          sex: F
+        - name: Otilija
+          sex: F
+      12-14:
+        - name: Janez
+          sex: M
+      12-15:
+        - name: Kristina
+          sex: F
+      12-16:
+        - name: Albina
+          sex: F
+        - name: Adelajda
+          sex: F
+      12-17:
+        - name: Lazar
+          sex: M
+      12-18:
+        - name: Gacijan
+          sex: M
+      12-19:
+        - name: Urban
+          sex: M
+      12-20:
+        - name: Evgen
+          sex: M
+      12-21:
+        - name: Peter
+          sex: M
+      12-22:
+        - name: Frančiška
+          sex: F
+      12-23:
+        - name: Viktorija
+          sex: F
+        - name: Janez
+          sex: M
+      12-24:
+        - name: Adam
+          sex: M
+        - name: Eva
+          sex: F
+      12-26:
+        - name: Štefan
+          sex: M
+      12-27:
+        - name: Janez
+          sex: M
+      12-29:
+        - name: Tomaž
+          sex: M
+        - name: David
+          sex: M
+      12-30:
+        - name: Liberij
+          sex: M
+      12-31:
+        - name: Silvester
+          sex: M
