@@ -1,0 +1,1632 @@
+# Sweden (SE) name days ("namnsdagar").
+# The name-day list (namnlängden) in Sweden is issued by the Swedish Academy (Svenska Akademien), which holds the
+# rights to the almanac (Almanacksförlaget publishes it under licence). It is not set by law, but it is the official,
+# academy-issued list printed in Swedish calendars. The current list dates from the 2001 revision; nine names were
+# added in later revisions (announced in 2020): Henry 01-19, Maja 02-28, Saga 03-08, Regina 03-12, Noa 03-31,
+# Olle 07-29, Ronja 09-14, Tim 11-02, Cornelia 12-03.
+# Names here follow the Swedish Academy's list (https://www.svenskaakademien.se/svenska-akademien/almanackan),
+# cross-checked against the list on Swedish Wikipedia
+# (https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_namnsdagar_i_Sverige_i_datumordning).
+# Only the main names printed in the almanac are included (not the supplementary names of the full name list).
+# Feast days that take the place of a name were left out: Nyårsdagen 01-01, Kyndelsmässodagen 02-02,
+# Skottdagen 02-29, Marie bebådelsedag 03-25, Johannes Döparens dag 06-24, Allhelgonadagen 11-01, Juldagen 12-25.
+# 11-06 is "Gustav Adolf", kept as one double name.
+namedays:
+  SE:
+    countrie:
+      sk: Sverige
+      en: Sweden
+    days:
+      01-02:
+        - name: Svea
+          sex: F
+      01-03:
+        - name: Alfred
+          sex: M
+        - name: Alfrida
+          sex: F
+      01-04:
+        - name: Rut
+          sex: F
+      01-05:
+        - name: Hanna
+          sex: F
+        - name: Hannele
+          sex: F
+      01-06:
+        - name: Baltsar
+          sex: M
+        - name: Kasper
+          sex: M
+        - name: Melker
+          sex: M
+      01-07:
+        - name: August
+          sex: M
+        - name: Augusta
+          sex: F
+      01-08:
+        - name: Erland
+          sex: M
+      01-09:
+        - name: Gunder
+          sex: M
+        - name: Gunnar
+          sex: M
+      01-10:
+        - name: Sigbritt
+          sex: F
+        - name: Sigurd
+          sex: M
+      01-11:
+        - name: Jan
+          sex: M
+        - name: Jannike
+          sex: F
+      01-12:
+        - name: Frideborg
+          sex: F
+        - name: Fridolf
+          sex: M
+      01-13:
+        - name: Knut
+          sex: M
+      01-14:
+        - name: Felicia
+          sex: F
+        - name: Felix
+          sex: M
+      01-15:
+        - name: Laura
+          sex: F
+        - name: Lorentz
+          sex: M
+      01-16:
+        - name: Helmer
+          sex: M
+        - name: Hjalmar
+          sex: M
+      01-17:
+        - name: Anton
+          sex: M
+        - name: Tony
+          sex: M
+      01-18:
+        - name: Hilda
+          sex: F
+        - name: Hildur
+          sex: F
+      01-19:
+        - name: Henrik
+          sex: M
+        - name: Henry
+          sex: M
+      01-20:
+        - name: Fabian
+          sex: M
+        - name: Sebastian
+          sex: M
+      01-21:
+        - name: Agnes
+          sex: F
+        - name: Agneta
+          sex: F
+      01-22:
+        - name: Viktor
+          sex: M
+        - name: Vincent
+          sex: M
+      01-23:
+        - name: Frej
+          sex: M
+        - name: Freja
+          sex: F
+      01-24:
+        - name: Erika
+          sex: F
+      01-25:
+        - name: Paul
+          sex: M
+        - name: Pål
+          sex: M
+      01-26:
+        - name: Bodil
+          sex: F
+        - name: Boel
+          sex: F
+      01-27:
+        - name: Göta
+          sex: F
+        - name: Göte
+          sex: M
+      01-28:
+        - name: Karl
+          sex: M
+        - name: Karla
+          sex: F
+      01-29:
+        - name: Diana
+          sex: F
+      01-30:
+        - name: Gunhild
+          sex: F
+        - name: Gunilla
+          sex: F
+      01-31:
+        - name: Ivar
+          sex: M
+        - name: Joar
+          sex: M
+      02-01:
+        - name: Max
+          sex: M
+        - name: Maximilian
+          sex: M
+      02-03:
+        - name: Disa
+          sex: F
+        - name: Hjördis
+          sex: F
+      02-04:
+        - name: Anselm
+          sex: M
+        - name: Ansgar
+          sex: M
+      02-05:
+        - name: Agata
+          sex: F
+        - name: Agda
+          sex: F
+      02-06:
+        - name: Doris
+          sex: F
+        - name: Dorotea
+          sex: F
+      02-07:
+        - name: Dick
+          sex: M
+        - name: Rikard
+          sex: M
+      02-08:
+        - name: Bert
+          sex: M
+        - name: Berta
+          sex: F
+      02-09:
+        - name: Fanny
+          sex: F
+        - name: Franciska
+          sex: F
+      02-10:
+        - name: Iris
+          sex: F
+      02-11:
+        - name: Inge
+          sex: M
+        - name: Yngve
+          sex: M
+      02-12:
+        - name: Evelina
+          sex: F
+        - name: Evy
+          sex: F
+      02-13:
+        - name: Agne
+          sex: M
+        - name: Ove
+          sex: M
+      02-14:
+        - name: Valentin
+          sex: M
+      02-15:
+        - name: Sigfrid
+          sex: M
+      02-16:
+        - name: Julia
+          sex: F
+        - name: Julius
+          sex: M
+      02-17:
+        - name: Alexandra
+          sex: F
+        - name: Sandra
+          sex: F
+      02-18:
+        - name: Frida
+          sex: F
+        - name: Fritiof
+          sex: M
+      02-19:
+        - name: Ella
+          sex: F
+        - name: Gabriella
+          sex: F
+      02-20:
+        - name: Vivianne
+          sex: F
+      02-21:
+        - name: Hilding
+          sex: M
+      02-22:
+        - name: Pia
+          sex: F
+      02-23:
+        - name: Torsten
+          sex: M
+        - name: Torun
+          sex: F
+      02-24:
+        - name: Mats
+          sex: M
+        - name: Mattias
+          sex: M
+      02-25:
+        - name: Sigvard
+          sex: M
+        - name: Sivert
+          sex: M
+      02-26:
+        - name: Torgny
+          sex: M
+        - name: Torkel
+          sex: M
+      02-27:
+        - name: Lage
+          sex: M
+      02-28:
+        - name: Maria
+          sex: F
+        - name: Maja
+          sex: F
+      03-01:
+        - name: Albin
+          sex: M
+        - name: Elvira
+          sex: F
+      03-02:
+        - name: Erna
+          sex: F
+        - name: Ernst
+          sex: M
+      03-03:
+        - name: Gunborg
+          sex: F
+        - name: Gunvor
+          sex: F
+      03-04:
+        - name: Adrian
+          sex: M
+        - name: Adriana
+          sex: F
+      03-05:
+        - name: Tora
+          sex: F
+        - name: Tove
+          sex: F
+      03-06:
+        - name: Ebba
+          sex: F
+        - name: Ebbe
+          sex: M
+      03-07:
+        - name: Camilla
+          sex: F
+      03-08:
+        - name: Siv
+          sex: F
+        - name: Saga
+          sex: F
+      03-09:
+        - name: Torbjörn
+          sex: M
+        - name: Torleif
+          sex: M
+      03-10:
+        - name: Ada
+          sex: F
+        - name: Edla
+          sex: F
+      03-11:
+        - name: Edvin
+          sex: M
+        - name: Egon
+          sex: M
+      03-12:
+        - name: Viktoria
+          sex: F
+        - name: Regina
+          sex: F
+      03-13:
+        - name: Greger
+          sex: M
+      03-14:
+        - name: Matilda
+          sex: F
+        - name: Maud
+          sex: F
+      03-15:
+        - name: Christel
+          sex: F
+        - name: Kristoffer
+          sex: M
+      03-16:
+        - name: Gilbert
+          sex: M
+        - name: Herbert
+          sex: M
+      03-17:
+        - name: Gertrud
+          sex: F
+      03-18:
+        - name: Edmund
+          sex: M
+        - name: Edvard
+          sex: M
+      03-19:
+        - name: Josef
+          sex: M
+        - name: Josefina
+          sex: F
+      03-20:
+        - name: Joakim
+          sex: M
+        - name: Kim
+          sex: B
+      03-21:
+        - name: Bengt
+          sex: M
+      03-22:
+        - name: Kennet
+          sex: M
+        - name: Kent
+          sex: M
+      03-23:
+        - name: Gerd
+          sex: F
+        - name: Gerda
+          sex: F
+      03-24:
+        - name: Gabriel
+          sex: M
+        - name: Rafael
+          sex: M
+      03-26:
+        - name: Emanuel
+          sex: M
+      03-27:
+        - name: Ralf
+          sex: M
+        - name: Rudolf
+          sex: M
+      03-28:
+        - name: Malkolm
+          sex: M
+        - name: Morgan
+          sex: M
+      03-29:
+        - name: Jens
+          sex: M
+        - name: Jonas
+          sex: M
+      03-30:
+        - name: Holger
+          sex: M
+        - name: Holmfrid
+          sex: M
+      03-31:
+        - name: Ester
+          sex: F
+        - name: Noa
+          sex: M
+      04-01:
+        - name: Harald
+          sex: M
+        - name: Hervor
+          sex: F
+      04-02:
+        - name: Gudmund
+          sex: M
+        - name: Ingemund
+          sex: M
+      04-03:
+        - name: Ferdinand
+          sex: M
+        - name: Nanna
+          sex: F
+      04-04:
+        - name: Marianne
+          sex: F
+        - name: Marlene
+          sex: F
+      04-05:
+        - name: Irene
+          sex: F
+        - name: Irja
+          sex: F
+      04-06:
+        - name: Vilhelm
+          sex: M
+        - name: William
+          sex: M
+      04-07:
+        - name: Irma
+          sex: F
+        - name: Irmelin
+          sex: F
+      04-08:
+        - name: Nadja
+          sex: F
+        - name: Tanja
+          sex: F
+      04-09:
+        - name: Ottilia
+          sex: F
+        - name: Otto
+          sex: M
+      04-10:
+        - name: Ingvar
+          sex: M
+        - name: Ingvor
+          sex: F
+      04-11:
+        - name: Ulf
+          sex: M
+        - name: Ylva
+          sex: F
+      04-12:
+        - name: Liv
+          sex: F
+      04-13:
+        - name: Artur
+          sex: M
+        - name: Douglas
+          sex: M
+      04-14:
+        - name: Tiburtius
+          sex: M
+      04-15:
+        - name: Oliver
+          sex: M
+        - name: Olivia
+          sex: F
+      04-16:
+        - name: Patricia
+          sex: F
+        - name: Patrik
+          sex: M
+      04-17:
+        - name: Elias
+          sex: M
+        - name: Elis
+          sex: M
+      04-18:
+        - name: Valdemar
+          sex: M
+        - name: Volmar
+          sex: M
+      04-19:
+        - name: Ola
+          sex: M
+        - name: Olaus
+          sex: M
+      04-20:
+        - name: Amalia
+          sex: F
+        - name: Amelie
+          sex: F
+      04-21:
+        - name: Anneli
+          sex: F
+        - name: Annika
+          sex: F
+      04-22:
+        - name: Allan
+          sex: M
+        - name: Glenn
+          sex: M
+      04-23:
+        - name: Georg
+          sex: M
+        - name: Göran
+          sex: M
+      04-24:
+        - name: Vega
+          sex: F
+      04-25:
+        - name: Markus
+          sex: M
+      04-26:
+        - name: Terese
+          sex: F
+        - name: Teresia
+          sex: F
+      04-27:
+        - name: Engelbrekt
+          sex: M
+      04-28:
+        - name: Ture
+          sex: M
+        - name: Tyra
+          sex: F
+      04-29:
+        - name: Tyko
+          sex: M
+      04-30:
+        - name: Mariana
+          sex: F
+      05-01:
+        - name: Valborg
+          sex: F
+      05-02:
+        - name: Filip
+          sex: M
+        - name: Filippa
+          sex: F
+      05-03:
+        - name: Jane
+          sex: F
+        - name: John
+          sex: M
+      05-04:
+        - name: Mona
+          sex: F
+        - name: Monika
+          sex: F
+      05-05:
+        - name: Erhard
+          sex: M
+        - name: Gotthard
+          sex: M
+      05-06:
+        - name: Marit
+          sex: F
+        - name: Rita
+          sex: F
+      05-07:
+        - name: Carina
+          sex: F
+        - name: Carita
+          sex: F
+      05-08:
+        - name: Åke
+          sex: M
+      05-09:
+        - name: Reidar
+          sex: M
+        - name: Reidun
+          sex: F
+      05-10:
+        - name: Esbjörn
+          sex: M
+        - name: Styrbjörn
+          sex: M
+      05-11:
+        - name: Märit
+          sex: F
+        - name: Märta
+          sex: F
+      05-12:
+        - name: Charlotta
+          sex: F
+        - name: Lotta
+          sex: F
+      05-13:
+        - name: Linn
+          sex: F
+        - name: Linnea
+          sex: F
+      05-14:
+        - name: Halvar
+          sex: M
+        - name: Halvard
+          sex: M
+      05-15:
+        - name: Sofia
+          sex: F
+        - name: Sonja
+          sex: F
+      05-16:
+        - name: Ronald
+          sex: M
+        - name: Ronny
+          sex: M
+      05-17:
+        - name: Rebecka
+          sex: F
+        - name: Ruben
+          sex: M
+      05-18:
+        - name: Erik
+          sex: M
+      05-19:
+        - name: Maj
+          sex: F
+        - name: Majken
+          sex: F
+      05-20:
+        - name: Carola
+          sex: F
+        - name: Karolina
+          sex: F
+      05-21:
+        - name: Conny
+          sex: B
+        - name: Konstantin
+          sex: M
+      05-22:
+        - name: Hemming
+          sex: M
+        - name: Henning
+          sex: M
+      05-23:
+        - name: Desideria
+          sex: F
+        - name: Desirée
+          sex: F
+      05-24:
+        - name: Ivan
+          sex: M
+        - name: Vanja
+          sex: F
+      05-25:
+        - name: Urban
+          sex: M
+      05-26:
+        - name: Vilhelmina
+          sex: F
+        - name: Vilma
+          sex: F
+      05-27:
+        - name: Beda
+          sex: F
+        - name: Blenda
+          sex: F
+      05-28:
+        - name: Borghild
+          sex: F
+        - name: Ingeborg
+          sex: F
+      05-29:
+        - name: Jeanette
+          sex: F
+        - name: Yvonne
+          sex: F
+      05-30:
+        - name: Vera
+          sex: F
+        - name: Veronika
+          sex: F
+      05-31:
+        - name: Pernilla
+          sex: F
+        - name: Petronella
+          sex: F
+      06-01:
+        - name: Gun
+          sex: F
+        - name: Gunnel
+          sex: F
+      06-02:
+        - name: Roger
+          sex: M
+        - name: Rutger
+          sex: M
+      06-03:
+        - name: Gudmar
+          sex: M
+        - name: Ingemar
+          sex: M
+      06-04:
+        - name: Solbritt
+          sex: F
+        - name: Solveig
+          sex: F
+      06-05:
+        - name: Bo
+          sex: M
+      06-06:
+        - name: Gustav
+          sex: M
+        - name: Gösta
+          sex: M
+      06-07:
+        - name: Robert
+          sex: M
+        - name: Robin
+          sex: M
+      06-08:
+        - name: Eivor
+          sex: F
+        - name: Majvor
+          sex: F
+      06-09:
+        - name: Birger
+          sex: M
+        - name: Börje
+          sex: M
+      06-10:
+        - name: Boris
+          sex: M
+        - name: Svante
+          sex: M
+      06-11:
+        - name: Berthold
+          sex: M
+        - name: Bertil
+          sex: M
+      06-12:
+        - name: Eskil
+          sex: M
+      06-13:
+        - name: Aina
+          sex: F
+        - name: Aino
+          sex: F
+      06-14:
+        - name: Hakon
+          sex: M
+        - name: Håkan
+          sex: M
+      06-15:
+        - name: Margit
+          sex: F
+        - name: Margot
+          sex: F
+      06-16:
+        - name: Axel
+          sex: M
+        - name: Axelina
+          sex: F
+      06-17:
+        - name: Torborg
+          sex: F
+        - name: Torvald
+          sex: M
+      06-18:
+        - name: Bjarne
+          sex: M
+        - name: Björn
+          sex: M
+      06-19:
+        - name: Germund
+          sex: M
+        - name: Görel
+          sex: F
+      06-20:
+        - name: Linda
+          sex: F
+      06-21:
+        - name: Alf
+          sex: M
+        - name: Alvar
+          sex: M
+      06-22:
+        - name: Paula
+          sex: F
+        - name: Paulina
+          sex: F
+      06-23:
+        - name: Adolf
+          sex: M
+        - name: Alice
+          sex: F
+      06-25:
+        - name: David
+          sex: M
+        - name: Salomon
+          sex: M
+      06-26:
+        - name: Lea
+          sex: F
+        - name: Rakel
+          sex: F
+      06-27:
+        - name: Fingal
+          sex: M
+        - name: Selma
+          sex: F
+      06-28:
+        - name: Leo
+          sex: M
+      06-29:
+        - name: Peter
+          sex: M
+        - name: Petra
+          sex: F
+      06-30:
+        - name: Elof
+          sex: M
+        - name: Leif
+          sex: M
+      07-01:
+        - name: Aron
+          sex: M
+        - name: Mirjam
+          sex: F
+      07-02:
+        - name: Rosa
+          sex: F
+        - name: Rosita
+          sex: F
+      07-03:
+        - name: Aurora
+          sex: F
+      07-04:
+        - name: Ulla
+          sex: F
+        - name: Ulrika
+          sex: F
+      07-05:
+        - name: Laila
+          sex: F
+        - name: Ritva
+          sex: F
+      07-06:
+        - name: Esaias
+          sex: M
+        - name: Jessika
+          sex: F
+      07-07:
+        - name: Klas
+          sex: M
+      07-08:
+        - name: Kjell
+          sex: M
+      07-09:
+        - name: Jörgen
+          sex: M
+        - name: Örjan
+          sex: M
+      07-10:
+        - name: André
+          sex: M
+        - name: Andrea
+          sex: F
+      07-11:
+        - name: Eleonora
+          sex: F
+        - name: Ellinor
+          sex: F
+      07-12:
+        - name: Herman
+          sex: M
+        - name: Hermine
+          sex: F
+      07-13:
+        - name: Joel
+          sex: M
+        - name: Judit
+          sex: F
+      07-14:
+        - name: Folke
+          sex: M
+      07-15:
+        - name: Ragnhild
+          sex: F
+        - name: Ragnvald
+          sex: M
+      07-16:
+        - name: Reine
+          sex: M
+        - name: Reinhold
+          sex: M
+      07-17:
+        - name: Bruno
+          sex: M
+      07-18:
+        - name: Fredrik
+          sex: M
+        - name: Fritz
+          sex: M
+      07-19:
+        - name: Sara
+          sex: F
+      07-20:
+        - name: Greta
+          sex: F
+        - name: Margareta
+          sex: F
+      07-21:
+        - name: Johanna
+          sex: F
+      07-22:
+        - name: Madeleine
+          sex: F
+        - name: Magdalena
+          sex: F
+      07-23:
+        - name: Emma
+          sex: F
+        - name: Emmy
+          sex: F
+      07-24:
+        - name: Kerstin
+          sex: F
+        - name: Kristina
+          sex: F
+      07-25:
+        - name: Jakob
+          sex: M
+      07-26:
+        - name: Jesper
+          sex: M
+        - name: Jasmine
+          sex: F
+      07-27:
+        - name: Marta
+          sex: F
+      07-28:
+        - name: Botvid
+          sex: M
+        - name: Seved
+          sex: M
+      07-29:
+        - name: Olof
+          sex: M
+        - name: Olle
+          sex: M
+      07-30:
+        - name: Algot
+          sex: M
+      07-31:
+        - name: Elin
+          sex: F
+        - name: Helena
+          sex: F
+      08-01:
+        - name: Per
+          sex: M
+      08-02:
+        - name: Kajsa
+          sex: F
+        - name: Karin
+          sex: F
+      08-03:
+        - name: Tage
+          sex: M
+      08-04:
+        - name: Arne
+          sex: M
+        - name: Arnold
+          sex: M
+      08-05:
+        - name: Alrik
+          sex: M
+        - name: Ulrik
+          sex: M
+      08-06:
+        - name: Alfons
+          sex: M
+        - name: Inez
+          sex: F
+      08-07:
+        - name: Denise
+          sex: F
+        - name: Dennis
+          sex: M
+      08-08:
+        - name: Silvia
+          sex: F
+        - name: Sylvia
+          sex: F
+      08-09:
+        - name: Roland
+          sex: M
+      08-10:
+        - name: Lars
+          sex: M
+      08-11:
+        - name: Susanna
+          sex: F
+      08-12:
+        - name: Klara
+          sex: F
+      08-13:
+        - name: Kaj
+          sex: M
+      08-14:
+        - name: Uno
+          sex: M
+      08-15:
+        - name: Estelle
+          sex: F
+        - name: Stella
+          sex: F
+      08-16:
+        - name: Brynolf
+          sex: M
+      08-17:
+        - name: Valter
+          sex: M
+        - name: Verner
+          sex: M
+      08-18:
+        - name: Ellen
+          sex: F
+        - name: Lena
+          sex: F
+      08-19:
+        - name: Magnus
+          sex: M
+        - name: Måns
+          sex: M
+      08-20:
+        - name: Bernhard
+          sex: M
+        - name: Bernt
+          sex: M
+      08-21:
+        - name: Jon
+          sex: M
+        - name: Jonna
+          sex: F
+      08-22:
+        - name: Henrietta
+          sex: F
+        - name: Henrika
+          sex: F
+      08-23:
+        - name: Signe
+          sex: F
+        - name: Signhild
+          sex: F
+      08-24:
+        - name: Bartolomeus
+          sex: M
+      08-25:
+        - name: Louise
+          sex: F
+        - name: Lovisa
+          sex: F
+      08-26:
+        - name: Östen
+          sex: M
+      08-27:
+        - name: Raoul
+          sex: M
+        - name: Rolf
+          sex: M
+      08-28:
+        - name: Leila
+          sex: F
+        - name: Fatima
+          sex: F
+      08-29:
+        - name: Hampus
+          sex: M
+        - name: Hans
+          sex: M
+      08-30:
+        - name: Albert
+          sex: M
+        - name: Albertina
+          sex: F
+      08-31:
+        - name: Arvid
+          sex: M
+        - name: Vidar
+          sex: M
+      09-01:
+        - name: Samuel
+          sex: M
+        - name: Sam
+          sex: M
+      09-02:
+        - name: Justina
+          sex: F
+        - name: Justus
+          sex: M
+      09-03:
+        - name: Alfhild
+          sex: F
+        - name: Alva
+          sex: F
+      09-04:
+        - name: Gisela
+          sex: F
+      09-05:
+        - name: Adela
+          sex: F
+        - name: Heidi
+          sex: F
+      09-06:
+        - name: Lilian
+          sex: F
+        - name: Lilly
+          sex: F
+      09-07:
+        - name: Roy
+          sex: M
+        - name: Kevin
+          sex: M
+      09-08:
+        - name: Alma
+          sex: F
+        - name: Hulda
+          sex: F
+      09-09:
+        - name: Anita
+          sex: F
+        - name: Annette
+          sex: F
+      09-10:
+        - name: Tord
+          sex: M
+        - name: Turid
+          sex: F
+      09-11:
+        - name: Dagny
+          sex: F
+        - name: Helny
+          sex: F
+      09-12:
+        - name: Åsa
+          sex: F
+        - name: Åslög
+          sex: F
+      09-13:
+        - name: Sture
+          sex: M
+      09-14:
+        - name: Ida
+          sex: F
+        - name: Ronja
+          sex: F
+      09-15:
+        - name: Sigrid
+          sex: F
+        - name: Siri
+          sex: F
+      09-16:
+        - name: Dag
+          sex: M
+        - name: Daga
+          sex: F
+      09-17:
+        - name: Hildegard
+          sex: F
+        - name: Magnhild
+          sex: F
+      09-18:
+        - name: Orvar
+          sex: M
+      09-19:
+        - name: Fredrika
+          sex: F
+      09-20:
+        - name: Elise
+          sex: F
+        - name: Lisa
+          sex: F
+      09-21:
+        - name: Matteus
+          sex: M
+      09-22:
+        - name: Maurits
+          sex: M
+        - name: Moritz
+          sex: M
+      09-23:
+        - name: Tea
+          sex: F
+        - name: Tekla
+          sex: F
+      09-24:
+        - name: Gerhard
+          sex: M
+        - name: Gert
+          sex: M
+      09-25:
+        - name: Tryggve
+          sex: M
+      09-26:
+        - name: Einar
+          sex: M
+        - name: Enar
+          sex: M
+      09-27:
+        - name: Dagmar
+          sex: F
+        - name: Rigmor
+          sex: F
+      09-28:
+        - name: Lennart
+          sex: M
+        - name: Leonard
+          sex: M
+      09-29:
+        - name: Mikael
+          sex: M
+        - name: Mikaela
+          sex: F
+      09-30:
+        - name: Helge
+          sex: M
+      10-01:
+        - name: Ragna
+          sex: F
+        - name: Ragnar
+          sex: M
+      10-02:
+        - name: Love
+          sex: M
+        - name: Ludvig
+          sex: M
+      10-03:
+        - name: Evald
+          sex: M
+        - name: Osvald
+          sex: M
+      10-04:
+        - name: Frank
+          sex: M
+        - name: Frans
+          sex: M
+      10-05:
+        - name: Bror
+          sex: M
+      10-06:
+        - name: Jennifer
+          sex: F
+        - name: Jenny
+          sex: F
+      10-07:
+        - name: Birgitta
+          sex: F
+        - name: Britta
+          sex: F
+      10-08:
+        - name: Nils
+          sex: M
+      10-09:
+        - name: Inger
+          sex: F
+        - name: Ingrid
+          sex: F
+      10-10:
+        - name: Harriet
+          sex: F
+        - name: Harry
+          sex: M
+      10-11:
+        - name: Erling
+          sex: M
+        - name: Jarl
+          sex: M
+      10-12:
+        - name: Manfred
+          sex: M
+        - name: Valfrid
+          sex: M
+      10-13:
+        - name: Berit
+          sex: F
+        - name: Birgit
+          sex: F
+      10-14:
+        - name: Stellan
+          sex: M
+      10-15:
+        - name: Hedvig
+          sex: F
+        - name: Hillevi
+          sex: F
+      10-16:
+        - name: Finn
+          sex: M
+      10-17:
+        - name: Antonia
+          sex: F
+        - name: Toini
+          sex: F
+      10-18:
+        - name: Lukas
+          sex: M
+      10-19:
+        - name: Tor
+          sex: M
+        - name: Tore
+          sex: M
+      10-20:
+        - name: Sibylla
+          sex: F
+      10-21:
+        - name: Ursula
+          sex: F
+        - name: Yrsa
+          sex: F
+      10-22:
+        - name: Marika
+          sex: F
+        - name: Marita
+          sex: F
+      10-23:
+        - name: Severin
+          sex: M
+        - name: Sören
+          sex: M
+      10-24:
+        - name: Eilert
+          sex: M
+        - name: Evert
+          sex: M
+      10-25:
+        - name: Inga
+          sex: F
+        - name: Ingalill
+          sex: F
+      10-26:
+        - name: Amanda
+          sex: F
+        - name: Rasmus
+          sex: M
+      10-27:
+        - name: Sabina
+          sex: F
+      10-28:
+        - name: Simon
+          sex: M
+        - name: Simone
+          sex: F
+      10-29:
+        - name: Viola
+          sex: F
+      10-30:
+        - name: Elsa
+          sex: F
+        - name: Isabella
+          sex: F
+      10-31:
+        - name: Edgar
+          sex: M
+        - name: Edit
+          sex: F
+      11-02:
+        - name: Tobias
+          sex: M
+        - name: Tim
+          sex: M
+      11-03:
+        - name: Hubert
+          sex: M
+        - name: Hugo
+          sex: M
+      11-04:
+        - name: Sverker
+          sex: M
+      11-05:
+        - name: Eugen
+          sex: M
+        - name: Eugenia
+          sex: F
+      11-06:
+        - name: Gustav Adolf
+          sex: M
+      11-07:
+        - name: Ingegerd
+          sex: F
+        - name: Ingela
+          sex: F
+      11-08:
+        - name: Vendela
+          sex: F
+      11-09:
+        - name: Teodor
+          sex: M
+        - name: Teodora
+          sex: F
+      11-10:
+        - name: Martin
+          sex: M
+        - name: Martina
+          sex: F
+      11-11:
+        - name: Mårten
+          sex: M
+      11-12:
+        - name: Konrad
+          sex: M
+        - name: Kurt
+          sex: M
+      11-13:
+        - name: Krister
+          sex: M
+        - name: Kristian
+          sex: M
+      11-14:
+        - name: Emil
+          sex: M
+        - name: Emilia
+          sex: F
+      11-15:
+        - name: Leopold
+          sex: M
+      11-16:
+        - name: Vibeke
+          sex: F
+        - name: Viveka
+          sex: F
+      11-17:
+        - name: Naemi
+          sex: F
+        - name: Naima
+          sex: F
+      11-18:
+        - name: Lillemor
+          sex: F
+        - name: Moa
+          sex: F
+      11-19:
+        - name: Elisabet
+          sex: F
+        - name: Lisbet
+          sex: F
+      11-20:
+        - name: Marina
+          sex: F
+        - name: Pontus
+          sex: M
+      11-21:
+        - name: Helga
+          sex: F
+        - name: Olga
+          sex: F
+      11-22:
+        - name: Cecilia
+          sex: F
+        - name: Sissela
+          sex: F
+      11-23:
+        - name: Klemens
+          sex: M
+      11-24:
+        - name: Gudrun
+          sex: F
+        - name: Rune
+          sex: M
+      11-25:
+        - name: Katarina
+          sex: F
+        - name: Katja
+          sex: F
+      11-26:
+        - name: Linus
+          sex: M
+      11-27:
+        - name: Asta
+          sex: F
+        - name: Astrid
+          sex: F
+      11-28:
+        - name: Malte
+          sex: M
+      11-29:
+        - name: Sune
+          sex: M
+      11-30:
+        - name: Anders
+          sex: M
+        - name: Andreas
+          sex: M
+      12-01:
+        - name: Oskar
+          sex: M
+        - name: Ossian
+          sex: M
+      12-02:
+        - name: Beata
+          sex: F
+        - name: Beatrice
+          sex: F
+      12-03:
+        - name: Lydia
+          sex: F
+        - name: Cornelia
+          sex: F
+      12-04:
+        - name: Barbara
+          sex: F
+        - name: Barbro
+          sex: F
+      12-05:
+        - name: Sven
+          sex: M
+      12-06:
+        - name: Niklas
+          sex: M
+        - name: Nikolaus
+          sex: M
+      12-07:
+        - name: Angela
+          sex: F
+        - name: Angelika
+          sex: F
+      12-08:
+        - name: Virginia
+          sex: F
+      12-09:
+        - name: Anna
+          sex: F
+      12-10:
+        - name: Malena
+          sex: F
+        - name: Malin
+          sex: F
+      12-11:
+        - name: Daniel
+          sex: M
+        - name: Daniela
+          sex: F
+      12-12:
+        - name: Alexander
+          sex: M
+        - name: Alexis
+          sex: M
+      12-13:
+        - name: Lucia
+          sex: F
+      12-14:
+        - name: Sixten
+          sex: M
+        - name: Sten
+          sex: M
+      12-15:
+        - name: Gottfrid
+          sex: M
+      12-16:
+        - name: Assar
+          sex: M
+      12-17:
+        - name: Stig
+          sex: M
+      12-18:
+        - name: Abraham
+          sex: M
+      12-19:
+        - name: Isak
+          sex: M
+      12-20:
+        - name: Israel
+          sex: M
+        - name: Moses
+          sex: M
+      12-21:
+        - name: Tomas
+          sex: M
+      12-22:
+        - name: Jonatan
+          sex: M
+        - name: Natanael
+          sex: M
+      12-23:
+        - name: Adam
+          sex: M
+      12-24:
+        - name: Eva
+          sex: F
+      12-26:
+        - name: Staffan
+          sex: M
+        - name: Stefan
+          sex: M
+      12-27:
+        - name: Johan
+          sex: M
+        - name: Johannes
+          sex: M
+      12-28:
+        - name: Benjamin
+          sex: M
+      12-29:
+        - name: Natalia
+          sex: F
+        - name: Natalie
+          sex: F
+      12-30:
+        - name: Abel
+          sex: M
+        - name: Set
+          sex: M
+      12-31:
+        - name: Sylvester
+          sex: M

@@ -1,67 +1,39 @@
+import fs from 'fs';
 import mergeWith from 'lodash.mergewith';
+import path from 'path';
 import { describe, expect, test } from 'vitest';
 
-import namedays_at_f from '../../data/6/f/AT.json';
-import namedays_cz_f from '../../data/6/f/CZ.json';
-import namedays_es_f from '../../data/6/f/ES.json';
-import namedays_hu_f from '../../data/6/f/HU.json';
-import namedays_pl_f from '../../data/6/f/PL.json';
-import namedays_f from '../../data/6/f/SK.json';
-import namedays_at_m from '../../data/6/m/AT.json';
-import namedays_cz_m from '../../data/6/m/CZ.json';
-import namedays_es_m from '../../data/6/m/ES.json';
-import namedays_hu_m from '../../data/6/m/HU.json';
-import namedays_pl_m from '../../data/6/m/PL.json';
-import namedays_m from '../../data/6/m/SK.json';
+import { ECountryCode, type TFileContent } from '../../types';
 import { customizerMergeOfCalendars } from '../../utils';
 import { getNamesByMonth } from './getNamesByMonth';
 
+const MONTH = 6;
+const countries = Object.values(ECountryCode);
+
 /**
- * Merge calendars without mutating the imported JSON modules (they are shared with the data loader).
+ * Read a generated data file directly, independently of the data loader.
  */
-const merge = (...calendars: object[]) =>
+const load = (code: ECountryCode, sex: 'f' | 'm'): TFileContent =>
+  JSON.parse(fs.readFileSync(path.resolve(__dirname, '../../data', `${MONTH}`, sex, `${code}.json`), 'utf8'));
+
+/**
+ * Merge calendars without mutating the inputs.
+ */
+const merge = (...calendars: TFileContent[]) =>
   calendars.reduce((acc, curr) => mergeWith(acc, structuredClone(curr), customizerMergeOfCalendars), {});
 
 describe('Feature getNamesByMonth()', () => {
   describe('Should return names', () => {
-    test('with all options', async () => {
-      expect(await getNamesByMonth({ lang: 'SK', month: 6, sex: 'male' })).toEqual(namedays_m);
-      expect(await getNamesByMonth({ lang: 'SK', month: 6, sex: 'female' })).toEqual(namedays_f);
-      expect(await getNamesByMonth({ lang: 'CZ', month: 6, sex: 'male' })).toEqual(namedays_cz_m);
-      expect(await getNamesByMonth({ lang: 'CZ', month: 6, sex: 'female' })).toEqual(namedays_cz_f);
-      expect(await getNamesByMonth({ lang: 'ES', month: 6, sex: 'male' })).toEqual(namedays_es_m);
-      expect(await getNamesByMonth({ lang: 'ES', month: 6, sex: 'female' })).toEqual(namedays_es_f);
-      expect(await getNamesByMonth({ lang: 'HU', month: 6, sex: 'male' })).toEqual(namedays_hu_m);
-      expect(await getNamesByMonth({ lang: 'HU', month: 6, sex: 'female' })).toEqual(namedays_hu_f);
-      expect(await getNamesByMonth({ lang: 'AT', month: 6, sex: 'male' })).toEqual(namedays_at_m);
-      expect(await getNamesByMonth({ lang: 'AT', month: 6, sex: 'female' })).toEqual(namedays_at_f);
-      expect(await getNamesByMonth({ lang: 'PL', month: 6, sex: 'male' })).toEqual(namedays_pl_m);
-      expect(await getNamesByMonth({ lang: 'PL', month: 6, sex: 'female' })).toEqual(namedays_pl_f);
+    test.each(countries)('with all options (%s)', async (lang) => {
+      expect(await getNamesByMonth({ lang, month: MONTH, sex: 'male' })).toEqual(load(lang, 'm'));
+      expect(await getNamesByMonth({ lang, month: MONTH, sex: 'female' })).toEqual(load(lang, 'f'));
     });
-    test('without a gender', async () => {
-      expect(await getNamesByMonth({ lang: 'SK', month: 6 })).toEqual(merge(namedays_f, namedays_m));
-      expect(await getNamesByMonth({ lang: 'CZ', month: 6 })).toEqual(merge(namedays_cz_f, namedays_cz_m));
-      expect(await getNamesByMonth({ lang: 'ES', month: 6 })).toEqual(merge(namedays_es_f, namedays_es_m));
-      expect(await getNamesByMonth({ lang: 'HU', month: 6 })).toEqual(merge(namedays_hu_f, namedays_hu_m));
-      expect(await getNamesByMonth({ lang: 'AT', month: 6 })).toEqual(merge(namedays_at_f, namedays_at_m));
-      expect(await getNamesByMonth({ lang: 'PL', month: 6 })).toEqual(merge(namedays_pl_f, namedays_pl_m));
+    test.each(countries)('without a gender (%s)', async (lang) => {
+      expect(await getNamesByMonth({ lang, month: MONTH })).toEqual(merge(load(lang, 'f'), load(lang, 'm')));
     });
     test('without a gender and language', async () => {
-      expect(await getNamesByMonth({ month: 6 })).toEqual(
-        merge(
-          namedays_at_f,
-          namedays_at_m,
-          namedays_cz_f,
-          namedays_cz_m,
-          namedays_es_f,
-          namedays_es_m,
-          namedays_hu_f,
-          namedays_hu_m,
-          namedays_pl_f,
-          namedays_pl_m,
-          namedays_f,
-          namedays_m,
-        ),
+      expect(await getNamesByMonth({ month: MONTH })).toEqual(
+        merge(...countries.flatMap((code) => [load(code, 'f'), load(code, 'm')])),
       );
     });
   });
