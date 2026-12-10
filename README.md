@@ -46,7 +46,7 @@ If you are missing name days from your country please consider [CONTRIBUTING](ht
 
 - **HU**: Magyarország (487 names)
 
-- **IE**: Éire / Ireland (not yet)
+- **IE**: Éire / Ireland (299 names)
 
 - **IT**: Italia (not yet)
 

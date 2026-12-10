@@ -1,0 +1,828 @@
+# Ireland (IE) name days.
+# There is no official (state-issued or legally binding) name-day calendar in Ireland, and the custom of celebrating
+# a name day is weak. Where it is kept, a person celebrates the feast of the saint they are named after, so the
+# accepted reference is the Catholic liturgical calendar used in Ireland: the General Roman Calendar together with
+# the National Proper Calendar for Ireland approved for the Irish Catholic Bishops' Conference (Irish saints such as
+# Brigid 02-01, Patrick 03-17, Kevin 06-03, Columba 06-09, Laurence O'Toole 11-14). Names are taken from the saints'
+# days of that calendar (Irish Liturgical Calendar / Ordo, Irish Catholic Bishops' Conference). Valentine (02-14) is
+# added from the Roman Martyrology because his feast is widely kept in Ireland (relics at Whitefriar Street, Dublin).
+# Conventions:
+# - The commonly used English form is listed first; for Irish saints and a few very common names the Irish (Gaelic)
+#   form is added as a second name (e.g. Patrick / Pádraig, Brigid / Bríd, John / Seán, Laurence / Lorcán).
+# - Saints of the Irish proper calendar take precedence; at most one or two other saints of the day are added.
+# - A name may appear on more than one day (different saints of the same name, e.g. John, Peter, Colman).
+# - First names only. Feasts that are not names were left out (e.g. Presentation of the Lord 02-02, Annunciation 03-25,
+#   Assumption 08-15, Our Lady of Knock 08-17, All Saints 11-01, All Saints of Ireland 11-06, Immaculate Conception
+#   12-08, Holy Innocents 12-28), as were group commemorations (Irish Martyrs 06-20, First Martyrs of Rome 06-30) and
+#   saints whose name is not used as a first name (Mac Nissi 09-04, Juan Diego 12-09). Carmel (07-16) is kept because
+#   the name is given after Our Lady of Mount Carmel. Days without a saint's memorial in the calendar have no names.
+namedays:
+  IE:
+    countrie:
+      sk: Éire / Ireland
+      en: Ireland
+    days:
+      01-02:
+        - name: Basil
+          sex: M
+        - name: Gregory
+          sex: M
+      01-03:
+        - name: Munchin
+          sex: M
+        - name: Mainchín
+          sex: M
+      01-07:
+        - name: Raymond
+          sex: M
+      01-13:
+        - name: Hilary
+          sex: B
+      01-15:
+        - name: Ita
+          sex: F
+        - name: Íde
+          sex: F
+      01-16:
+        - name: Fursa
+          sex: M
+      01-17:
+        - name: Anthony
+          sex: M
+      01-20:
+        - name: Sebastian
+          sex: M
+        - name: Fabian
+          sex: M
+      01-21:
+        - name: Agnes
+          sex: F
+      01-22:
+        - name: Vincent
+          sex: M
+      01-24:
+        - name: Francis
+          sex: M
+      01-26:
+        - name: Timothy
+          sex: M
+        - name: Titus
+          sex: M
+      01-27:
+        - name: Angela
+          sex: F
+      01-28:
+        - name: Thomas
+          sex: M
+      01-30:
+        - name: Aidan
+          sex: M
+        - name: Aodhán
+          sex: M
+      01-31:
+        - name: John
+          sex: M
+      02-01:
+        - name: Brigid
+          sex: F
+        - name: Bríd
+          sex: F
+      02-03:
+        - name: Blaise
+          sex: M
+        - name: Ansgar
+          sex: M
+      02-05:
+        - name: Agatha
+          sex: F
+      02-06:
+        - name: Paul
+          sex: M
+      02-07:
+        - name: Mel
+          sex: M
+      02-08:
+        - name: Josephine
+          sex: F
+        - name: Jerome
+          sex: M
+      02-10:
+        - name: Scholastica
+          sex: F
+      02-11:
+        - name: Gobnait
+          sex: F
+      02-14:
+        - name: Valentine
+          sex: M
+        - name: Cyril
+          sex: M
+        - name: Methodius
+          sex: M
+      02-17:
+        - name: Fintan
+          sex: M
+        - name: Fionntán
+          sex: M
+      02-21:
+        - name: Peter
+          sex: M
+      02-23:
+        - name: Polycarp
+          sex: M
+      02-27:
+        - name: Gregory
+          sex: M
+      03-01:
+        - name: David
+          sex: M
+      03-04:
+        - name: Casimir
+          sex: M
+      03-05:
+        - name: Kieran
+          sex: M
+        - name: Ciarán
+          sex: M
+      03-07:
+        - name: Perpetua
+          sex: F
+        - name: Felicity
+          sex: F
+      03-08:
+        - name: Senan
+          sex: M
+        - name: Seanán
+          sex: M
+      03-09:
+        - name: Frances
+          sex: F
+      03-11:
+        - name: Aengus
+          sex: M
+        - name: Aonghus
+          sex: M
+      03-17:
+        - name: Patrick
+          sex: M
+        - name: Pádraig
+          sex: M
+      03-18:
+        - name: Cyril
+          sex: M
+      03-19:
+        - name: Joseph
+          sex: M
+        - name: Seosamh
+          sex: M
+      03-21:
+        - name: Enda
+          sex: M
+        - name: Éanna
+          sex: M
+      03-23:
+        - name: Turibius
+          sex: M
+      03-24:
+        - name: Macartan
+          sex: M
+      04-01:
+        - name: Ceallach
+          sex: M
+        - name: Celsus
+          sex: M
+      04-02:
+        - name: Francis
+          sex: M
+      04-04:
+        - name: Isidore
+          sex: M
+      04-05:
+        - name: Vincent
+          sex: M
+      04-07:
+        - name: John
+          sex: M
+      04-11:
+        - name: Stanislaus
+          sex: M
+      04-13:
+        - name: Martin
+          sex: M
+      04-18:
+        - name: Laserian
+          sex: M
+        - name: Molaise
+          sex: M
+      04-21:
+        - name: Anselm
+          sex: M
+      04-23:
+        - name: George
+          sex: M
+        - name: Adalbert
+          sex: M
+      04-24:
+        - name: Fidelis
+          sex: M
+      04-25:
+        - name: Mark
+          sex: M
+      04-27:
+        - name: Asicus
+          sex: M
+      04-28:
+        - name: Peter
+          sex: M
+        - name: Louis
+          sex: M
+      04-29:
+        - name: Catherine
+          sex: F
+        - name: Caitríona
+          sex: F
+      04-30:
+        - name: Pius
+          sex: M
+      05-01:
+        - name: Joseph
+          sex: M
+      05-02:
+        - name: Athanasius
+          sex: M
+      05-03:
+        - name: Philip
+          sex: M
+        - name: James
+          sex: M
+      05-04:
+        - name: Conleth
+          sex: M
+      05-05:
+        - name: Edmund
+          sex: M
+        - name: Éamonn
+          sex: M
+      05-10:
+        - name: Comgall
+          sex: M
+        - name: John
+          sex: M
+      05-12:
+        - name: Pancras
+          sex: M
+        - name: Nereus
+          sex: M
+      05-14:
+        - name: Matthias
+          sex: M
+      05-15:
+        - name: Carthage
+          sex: M
+      05-16:
+        - name: Brendan
+          sex: M
+        - name: Breandán
+          sex: M
+      05-18:
+        - name: John
+          sex: M
+      05-20:
+        - name: Bernardine
+          sex: M
+      05-21:
+        - name: Christopher
+          sex: M
+      05-22:
+        - name: Rita
+          sex: F
+      05-25:
+        - name: Bede
+          sex: M
+        - name: Gregory
+          sex: M
+      05-26:
+        - name: Philip
+          sex: M
+      05-27:
+        - name: Augustine
+          sex: M
+      05-29:
+        - name: Paul
+          sex: M
+      06-01:
+        - name: Justin
+          sex: M
+      06-02:
+        - name: Marcellinus
+          sex: M
+        - name: Peter
+          sex: M
+      06-03:
+        - name: Kevin
+          sex: M
+        - name: Caoimhín
+          sex: M
+        - name: Charles
+          sex: M
+      06-05:
+        - name: Boniface
+          sex: M
+      06-06:
+        - name: Jarlath
+          sex: M
+        - name: Iarlaith
+          sex: M
+        - name: Norbert
+          sex: M
+      06-07:
+        - name: Colman
+          sex: M
+        - name: Colmán
+          sex: M
+      06-09:
+        - name: Columba
+          sex: M
+        - name: Colm
+          sex: M
+        - name: Ephrem
+          sex: M
+      06-11:
+        - name: Barnabas
+          sex: M
+      06-13:
+        - name: Anthony
+          sex: M
+      06-14:
+        - name: Davnet
+          sex: F
+        - name: Damhnait
+          sex: F
+      06-19:
+        - name: Romuald
+          sex: M
+      06-21:
+        - name: Aloysius
+          sex: M
+      06-22:
+        - name: John
+          sex: M
+        - name: Thomas
+          sex: M
+      06-24:
+        - name: John
+          sex: M
+        - name: Seán
+          sex: M
+      06-27:
+        - name: Cyril
+          sex: M
+      06-28:
+        - name: Irenaeus
+          sex: M
+      06-29:
+        - name: Peter
+          sex: M
+        - name: Paul
+          sex: M
+      07-01:
+        - name: Oliver
+          sex: M
+      07-03:
+        - name: Thomas
+          sex: M
+        - name: Tomás
+          sex: M
+      07-04:
+        - name: Elizabeth
+          sex: F
+      07-05:
+        - name: Anthony
+          sex: M
+      07-06:
+        - name: Maria
+          sex: F
+        - name: Moninne
+          sex: F
+      07-07:
+        - name: Maelruain
+          sex: M
+      07-08:
+        - name: Kilian
+          sex: M
+        - name: Cillian
+          sex: M
+      07-09:
+        - name: Augustine
+          sex: M
+      07-11:
+        - name: Benedict
+          sex: M
+      07-13:
+        - name: Henry
+          sex: M
+      07-14:
+        - name: Camillus
+          sex: M
+      07-15:
+        - name: Bonaventure
+          sex: M
+      07-16:
+        - name: Carmel
+          sex: F
+      07-20:
+        - name: Apollinaris
+          sex: M
+      07-21:
+        - name: Lawrence
+          sex: M
+      07-22:
+        - name: Magdalene
+          sex: F
+      07-23:
+        - name: Bridget
+          sex: F
+      07-24:
+        - name: Declan
+          sex: M
+        - name: Déaglán
+          sex: M
+        - name: Sharbel
+          sex: M
+      07-25:
+        - name: James
+          sex: M
+        - name: Séamus
+          sex: M
+      07-26:
+        - name: Joachim
+          sex: M
+        - name: Anne
+          sex: F
+      07-29:
+        - name: Martha
+          sex: F
+        - name: Mary
+          sex: F
+        - name: Lazarus
+          sex: M
+      07-30:
+        - name: Peter
+          sex: M
+      07-31:
+        - name: Ignatius
+          sex: M
+      08-01:
+        - name: Alphonsus
+          sex: M
+      08-02:
+        - name: Eusebius
+          sex: M
+        - name: Peter
+          sex: M
+      08-04:
+        - name: John
+          sex: M
+      08-07:
+        - name: Cajetan
+          sex: M
+        - name: Sixtus
+          sex: M
+      08-08:
+        - name: Dominic
+          sex: M
+      08-09:
+        - name: Teresa
+          sex: F
+        - name: Edith
+          sex: F
+      08-10:
+        - name: Lawrence
+          sex: M
+      08-11:
+        - name: Clare
+          sex: F
+      08-12:
+        - name: Attracta
+          sex: F
+        - name: Muredach
+          sex: M
+        - name: Lelia
+          sex: F
+      08-13:
+        - name: Fachtna
+          sex: M
+        - name: Pontian
+          sex: M
+        - name: Hippolytus
+          sex: M
+      08-14:
+        - name: Maximilian
+          sex: M
+      08-16:
+        - name: Stephen
+          sex: M
+      08-19:
+        - name: John
+          sex: M
+      08-20:
+        - name: Bernard
+          sex: M
+      08-21:
+        - name: Pius
+          sex: M
+      08-23:
+        - name: Eugene
+          sex: M
+        - name: Eoghan
+          sex: M
+        - name: Rose
+          sex: F
+      08-24:
+        - name: Bartholomew
+          sex: M
+      08-25:
+        - name: Louis
+          sex: M
+        - name: Joseph
+          sex: M
+      08-27:
+        - name: Monica
+          sex: F
+      08-28:
+        - name: Augustine
+          sex: M
+      08-30:
+        - name: Fiacre
+          sex: M
+        - name: Fiachra
+          sex: M
+      08-31:
+        - name: Aidan
+          sex: M
+        - name: Aodhán
+          sex: M
+      09-03:
+        - name: Gregory
+          sex: M
+      09-05:
+        - name: Teresa
+          sex: F
+      09-09:
+        - name: Ciarán
+          sex: M
+        - name: Peter
+          sex: M
+      09-12:
+        - name: Ailbe
+          sex: M
+        - name: Mary
+          sex: F
+        - name: Máire
+          sex: F
+      09-13:
+        - name: John
+          sex: M
+      09-16:
+        - name: Cornelius
+          sex: M
+        - name: Cyprian
+          sex: M
+      09-17:
+        - name: Robert
+          sex: M
+        - name: Hildegard
+          sex: F
+      09-19:
+        - name: Januarius
+          sex: M
+      09-20:
+        - name: Andrew
+          sex: M
+        - name: Paul
+          sex: M
+      09-21:
+        - name: Matthew
+          sex: M
+      09-23:
+        - name: Pius
+          sex: M
+      09-25:
+        - name: Finbarr
+          sex: M
+        - name: Fionnbarra
+          sex: M
+      09-26:
+        - name: Cosmas
+          sex: M
+        - name: Damian
+          sex: M
+      09-27:
+        - name: Vincent
+          sex: M
+      09-28:
+        - name: Wenceslaus
+          sex: M
+        - name: Lawrence
+          sex: M
+      09-29:
+        - name: Michael
+          sex: M
+        - name: Gabriel
+          sex: M
+        - name: Raphael
+          sex: M
+      09-30:
+        - name: Jerome
+          sex: M
+      10-01:
+        - name: Thérèse
+          sex: F
+      10-03:
+        - name: Columba
+          sex: M
+      10-04:
+        - name: Francis
+          sex: M
+        - name: Proinsias
+          sex: M
+      10-05:
+        - name: Faustina
+          sex: F
+      10-06:
+        - name: Bruno
+          sex: M
+      10-09:
+        - name: Denis
+          sex: M
+        - name: John
+          sex: M
+      10-11:
+        - name: Canice
+          sex: M
+        - name: Coinneach
+          sex: M
+        - name: John
+          sex: M
+      10-14:
+        - name: Callistus
+          sex: M
+      10-15:
+        - name: Teresa
+          sex: F
+      10-16:
+        - name: Gall
+          sex: M
+        - name: Margaret
+          sex: F
+        - name: Hedwig
+          sex: F
+      10-17:
+        - name: Ignatius
+          sex: M
+      10-18:
+        - name: Luke
+          sex: M
+      10-19:
+        - name: Paul
+          sex: M
+        - name: Isaac
+          sex: M
+      10-22:
+        - name: John
+          sex: M
+      10-23:
+        - name: John
+          sex: M
+      10-24:
+        - name: Anthony
+          sex: M
+      10-27:
+        - name: Otteran
+          sex: M
+        - name: Odhrán
+          sex: M
+      10-28:
+        - name: Simon
+          sex: M
+        - name: Jude
+          sex: M
+      10-29:
+        - name: Colman
+          sex: M
+      11-03:
+        - name: Malachy
+          sex: M
+        - name: Martin
+          sex: M
+      11-04:
+        - name: Charles
+          sex: M
+      11-07:
+        - name: Willibrord
+          sex: M
+      11-10:
+        - name: Leo
+          sex: M
+      11-11:
+        - name: Martin
+          sex: M
+      11-12:
+        - name: Josaphat
+          sex: M
+      11-14:
+        - name: Laurence
+          sex: M
+        - name: Lorcán
+          sex: M
+      11-15:
+        - name: Albert
+          sex: M
+      11-16:
+        - name: Margaret
+          sex: F
+        - name: Gertrude
+          sex: F
+      11-17:
+        - name: Elizabeth
+          sex: F
+      11-22:
+        - name: Cecilia
+          sex: F
+        - name: Síle
+          sex: F
+      11-23:
+        - name: Columban
+          sex: M
+        - name: Clement
+          sex: M
+      11-24:
+        - name: Andrew
+          sex: M
+      11-25:
+        - name: Catherine
+          sex: F
+        - name: Colman
+          sex: M
+      11-27:
+        - name: Fergal
+          sex: M
+        - name: Virgil
+          sex: M
+      11-30:
+        - name: Andrew
+          sex: M
+      12-03:
+        - name: Francis
+          sex: M
+        - name: Xavier
+          sex: M
+      12-04:
+        - name: John
+          sex: M
+      12-06:
+        - name: Nicholas
+          sex: M
+        - name: Nioclás
+          sex: M
+      12-07:
+        - name: Ambrose
+          sex: M
+      12-11:
+        - name: Damasus
+          sex: M
+      12-12:
+        - name: Finnian
+          sex: M
+      12-13:
+        - name: Lucy
+          sex: F
+      12-14:
+        - name: John
+          sex: M
+      12-18:
+        - name: Flannan
+          sex: M
+      12-20:
+        - name: Fachanan
+          sex: M
+      12-21:
+        - name: Peter
+          sex: M
+      12-23:
+        - name: John
+          sex: M
+      12-26:
+        - name: Stephen
+          sex: M
+        - name: Stiofán
+          sex: M
+      12-27:
+        - name: John
+          sex: M
+      12-29:
+        - name: Thomas
+          sex: M
+      12-31:
+        - name: Sylvester
+          sex: M
