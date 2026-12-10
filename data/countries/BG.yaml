@@ -1,0 +1,376 @@
+# Bulgaria (BG) name days (имени дни, "имен ден").
+# There is no state-issued (legally binding) name-day calendar in Bulgaria. Name days follow the fixed-date feasts of
+# the calendar of saints of the Bulgarian Orthodox Church (Българска православна църква), which uses the Revised
+# Julian calendar for fixed feasts (so the dates match the Gregorian civil calendar), as published yearly by the Holy
+# Synod in the church calendar ("Църковен календар", bg-patriarshia.bg). Printed calendars take their names from the
+# great feasts of that calendar, so the reference is ecclesiastical/traditional. Names follow the lists commonly printed
+# in Bulgarian calendars and the Bulgarian Wikipedia article "Именни дни в България".
+# Data: the 1-4 names most commonly celebrated per feast, in Bulgarian Cyrillic, with the common female form where one
+# exists (e.g. Георги/Гергана 05-06, Константин/Елена 05-21, Петър/Павел 06-29, Мария 08-15, Димитър 10-26,
+# Никола 12-06). Saint titles and feasts that are not given names (e.g. Бабинден 01-08, Баба Марта 03-01,
+# Въведение Богородично 11-21) are left out. 02-14 Валентин/Валентина is a civil (Western) name day widely printed in
+# Bulgarian calendars. Days without commonly celebrated names are omitted.
+# Moveable name days tied to Orthodox Easter cannot be expressed as MM-DD and are omitted: Тодоровден (Тодор, Теодора;
+# Saturday after the first week of Lent), Лазаровден (Лазар; Saturday before Palm Sunday), Цветница (Цветан, Цветана,
+# Цветелина and other flower names, e.g. Лилия, Виолета, Росица, Явор; Palm Sunday), Великден (Възкресение/Easter) and
+# Спасовден (Спас, Спаска; Ascension).
+namedays:
+  BG:
+    countrie:
+      sk: България
+      en: Bulgaria
+    days:
+      01-01:
+        - name: Васил
+          sex: M
+        - name: Василка
+          sex: F
+      01-06:
+        - name: Йордан
+          sex: M
+        - name: Йорданка
+          sex: F
+        - name: Богдан
+          sex: M
+        - name: Божидар
+          sex: M
+      01-07:
+        - name: Иван
+          sex: M
+        - name: Иванка
+          sex: F
+        - name: Йоан
+          sex: M
+        - name: Ивайло
+          sex: M
+      01-12:
+        - name: Татяна
+          sex: F
+      01-14:
+        - name: Нина
+          sex: F
+      01-17:
+        - name: Антон
+          sex: M
+        - name: Антония
+          sex: F
+      01-18:
+        - name: Атанас
+          sex: M
+        - name: Атанаска
+          sex: F
+      01-20:
+        - name: Евтим
+          sex: M
+        - name: Евтимия
+          sex: F
+      01-21:
+        - name: Максим
+          sex: M
+      01-25:
+        - name: Григор
+          sex: M
+      02-01:
+        - name: Трифон
+          sex: M
+        - name: Трифонка
+          sex: F
+      02-03:
+        - name: Симеон
+          sex: M
+        - name: Симеонка
+          sex: F
+      02-10:
+        - name: Харалампи
+          sex: M
+      02-11:
+        - name: Влас
+          sex: M
+      02-14:
+        - name: Валентин
+          sex: M
+        - name: Валентина
+          sex: F
+      03-01:
+        - name: Евдокия
+          sex: F
+      03-09:
+        - name: Младен
+          sex: M
+        - name: Младена
+          sex: F
+      03-25:
+        - name: Благой
+          sex: M
+        - name: Блага
+          sex: F
+        - name: Благовест
+          sex: M
+        - name: Благовеста
+          sex: F
+      03-26:
+        - name: Гаврил
+          sex: M
+        - name: Габриела
+          sex: F
+      04-25:
+        - name: Марко
+          sex: M
+      04-30:
+        - name: Яков
+          sex: M
+      05-02:
+        - name: Борис
+          sex: M
+        - name: Борислав
+          sex: M
+        - name: Борислава
+          sex: F
+      05-05:
+        - name: Ирина
+          sex: F
+      05-06:
+        - name: Георги
+          sex: M
+        - name: Гергана
+          sex: F
+        - name: Георгина
+          sex: F
+      05-11:
+        - name: Кирил
+          sex: M
+        - name: Методий
+          sex: M
+      05-21:
+        - name: Константин
+          sex: M
+        - name: Костадин
+          sex: M
+        - name: Елена
+          sex: F
+        - name: Костадинка
+          sex: F
+      06-24:
+        - name: Еньо
+          sex: M
+        - name: Енчо
+          sex: M
+      06-29:
+        - name: Петър
+          sex: M
+        - name: Петра
+          sex: F
+        - name: Павел
+          sex: M
+        - name: Павлина
+          sex: F
+      06-30:
+        - name: Апостол
+          sex: M
+      07-01:
+        - name: Козма
+          sex: M
+        - name: Дамян
+          sex: M
+      07-07:
+        - name: Неделя
+          sex: F
+        - name: Неделчо
+          sex: M
+        - name: Недялко
+          sex: M
+        - name: Недялка
+          sex: F
+      07-11:
+        - name: Олга
+          sex: F
+      07-15:
+        - name: Владимир
+          sex: M
+        - name: Владимира
+          sex: F
+      07-17:
+        - name: Марина
+          sex: F
+        - name: Марин
+          sex: M
+      07-20:
+        - name: Илия
+          sex: M
+        - name: Илиян
+          sex: M
+        - name: Илияна
+          sex: F
+      07-22:
+        - name: Магдалена
+          sex: F
+      07-25:
+        - name: Анна
+          sex: F
+      07-27:
+        - name: Пантелей
+          sex: M
+      08-06:
+        - name: Преслав
+          sex: M
+        - name: Преслава
+          sex: F
+      08-15:
+        - name: Мария
+          sex: F
+        - name: Мариана
+          sex: F
+        - name: Мариан
+          sex: M
+        - name: Мариела
+          sex: F
+      08-26:
+        - name: Адриан
+          sex: M
+        - name: Адриана
+          sex: F
+        - name: Наталия
+          sex: F
+      08-30:
+        - name: Александър
+          sex: M
+        - name: Александра
+          sex: F
+      09-05:
+        - name: Захари
+          sex: M
+        - name: Елисавета
+          sex: F
+      09-14:
+        - name: Кръстьо
+          sex: M
+        - name: Кръстина
+          sex: F
+      09-16:
+        - name: Людмила
+          sex: F
+      09-17:
+        - name: Вяра
+          sex: F
+        - name: Надежда
+          sex: F
+        - name: Любов
+          sex: F
+        - name: София
+          sex: F
+      10-06:
+        - name: Тома
+          sex: M
+      10-14:
+        - name: Петко
+          sex: M
+        - name: Петка
+          sex: F
+        - name: Параскева
+          sex: F
+      10-18:
+        - name: Лука
+          sex: M
+      10-19:
+        - name: Иван
+          sex: M
+        - name: Йоан
+          sex: M
+      10-26:
+        - name: Димитър
+          sex: M
+        - name: Димитрина
+          sex: F
+      10-27:
+        - name: Нестор
+          sex: M
+      11-08:
+        - name: Михаил
+          sex: M
+        - name: Михаела
+          sex: F
+        - name: Ангел
+          sex: M
+        - name: Ангелина
+          sex: F
+      11-11:
+        - name: Мина
+          sex: F
+        - name: Минчо
+          sex: M
+      11-13:
+        - name: Златко
+          sex: M
+        - name: Златка
+          sex: F
+        - name: Злата
+          sex: F
+      11-14:
+        - name: Филип
+          sex: M
+      11-16:
+        - name: Матей
+          sex: M
+      11-24:
+        - name: Екатерина
+          sex: F
+      11-25:
+        - name: Климент
+          sex: M
+      11-30:
+        - name: Андрей
+          sex: M
+        - name: Андрея
+          sex: F
+        - name: Андон
+          sex: M
+      12-04:
+        - name: Варвара
+          sex: F
+      12-05:
+        - name: Сава
+          sex: M
+      12-06:
+        - name: Никола
+          sex: M
+        - name: Николай
+          sex: M
+        - name: Николина
+          sex: F
+      12-09:
+        - name: Анна
+          sex: F
+        - name: Ана
+          sex: F
+      12-12:
+        - name: Спиридон
+          sex: M
+      12-17:
+        - name: Данаил
+          sex: M
+        - name: Даниел
+          sex: M
+        - name: Даниела
+          sex: F
+      12-20:
+        - name: Игнат
+          sex: M
+      12-22:
+        - name: Анастасия
+          sex: F
+      12-25:
+        - name: Христо
+          sex: M
+        - name: Христина
+          sex: F
+        - name: Християн
+          sex: M
+      12-27:
+        - name: Стефан
+          sex: M
+        - name: Стефка
+          sex: F
+        - name: Стоян
+          sex: M
+        - name: Стоянка
+          sex: F
