@@ -64,7 +64,7 @@ If you are missing name days from your country please consider [CONTRIBUTING](ht
 
 - **PT**: Portugal (not yet)
 
-- **RO**: România (not yet)
+- **RO**: România (233 names)
 
 - **SE**: Sverige (627 names)
 

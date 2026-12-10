@@ -1,0 +1,655 @@
+# Romania (RO) name days ("zile onomastice").
+# There is no official (state- or academy-issued) name-day calendar in Romania. A person celebrates their
+# "ziua onomastică" on the feast of the saint they are named after, so the accepted reference is the calendar
+# of the Romanian Orthodox Church (Calendarul creștin-ortodox, Patriarhia Română, https://calendar.patriarhia.ro/;
+# new style / Gregorian dates, as used in Romania). Names here are the Romanian given-name forms of the saint
+# of each day (e.g. Lucian for Sf. Luchian, Sergiu for Sf. Serghie, Laurențiu for Sf. Lavrentie), plus the
+# names customarily linked to the great feasts (e.g. Ion/Ioana 01-07, Constantin/Elena 05-21, Maria 08-15,
+# Mihai/Gabriel 11-08, Andrei 11-30, Nicolae 12-06, Ștefan 12-27). Romanian calendars differ in which derived
+# names they print, so individual names can vary between publishers.
+# Left out:
+# - Name days tied to Easter (moveable, not expressible as MM-DD): Florii / Palm Sunday (Florin, Florina,
+#   Florentina, Viorel, Viorica, ...), Izvorul Tămăduirii, Rusalii.
+# - Feasts that are not names (Boboteaza, Buna Vestire, Schimbarea la Față, Înălțarea Sfintei Cruci,
+#   Crăciunul, ...), and days whose saints' names are not in use as Romanian given names.
+namedays:
+  RO:
+    countrie:
+      sk: România
+      en: Romania
+    days:
+      01-01:
+        - name: Vasile
+          sex: M
+        - name: Vasilica
+          sex: F
+      01-02:
+        - name: Serafim
+          sex: M
+        - name: Silvestru
+          sex: M
+      01-04:
+        - name: Teoctist
+          sex: M
+      01-06:
+        - name: Iordan
+          sex: M
+        - name: Iordana
+          sex: F
+      01-07:
+        - name: Ion
+          sex: M
+        - name: Ioan
+          sex: M
+        - name: Ioana
+          sex: F
+        - name: Ionuț
+          sex: M
+        - name: Ionela
+          sex: F
+      01-08:
+        - name: Domnica
+          sex: F
+      01-11:
+        - name: Teodosie
+          sex: M
+      01-12:
+        - name: Tatiana
+          sex: F
+      01-14:
+        - name: Nina
+          sex: F
+      01-17:
+        - name: Antonie
+          sex: M
+        - name: Anton
+          sex: M
+        - name: Antonia
+          sex: F
+      01-18:
+        - name: Atanasie
+          sex: M
+        - name: Chiril
+          sex: M
+      01-19:
+        - name: Macarie
+          sex: M
+      01-20:
+        - name: Eftimie
+          sex: M
+      01-21:
+        - name: Maxim
+          sex: M
+      01-22:
+        - name: Timotei
+          sex: M
+        - name: Anastasie
+          sex: M
+      01-23:
+        - name: Clement
+          sex: M
+      01-24:
+        - name: Xenia
+          sex: F
+      01-25:
+        - name: Grigore
+          sex: M
+      01-26:
+        - name: Iosif
+          sex: M
+      01-28:
+        - name: Efrem
+          sex: M
+      01-30:
+        - name: Vasile
+          sex: M
+        - name: Grigore
+          sex: M
+        - name: Ioan
+          sex: M
+      02-01:
+        - name: Trifon
+          sex: M
+      02-03:
+        - name: Simion
+          sex: M
+        - name: Simeon
+          sex: M
+      02-04:
+        - name: Isidor
+          sex: M
+      02-05:
+        - name: Agata
+          sex: F
+      02-07:
+        - name: Partenie
+          sex: M
+      02-08:
+        - name: Teodor
+          sex: M
+      02-09:
+        - name: Nichifor
+          sex: M
+      02-10:
+        - name: Haralambie
+          sex: M
+      02-11:
+        - name: Vlasie
+          sex: M
+        - name: Teodora
+          sex: F
+      02-12:
+        - name: Meletie
+          sex: M
+      02-13:
+        - name: Priscila
+          sex: F
+      02-15:
+        - name: Onisim
+          sex: M
+      02-16:
+        - name: Valentin
+          sex: M
+      02-17:
+        - name: Teodor
+          sex: M
+        - name: Tudor
+          sex: M
+      02-18:
+        - name: Leon
+          sex: M
+      02-19:
+        - name: Filimon
+          sex: M
+      02-21:
+        - name: Eustatie
+          sex: M
+      02-23:
+        - name: Policarp
+          sex: M
+      02-25:
+        - name: Tarasie
+          sex: M
+      02-26:
+        - name: Porfirie
+          sex: M
+      02-27:
+        - name: Procopie
+          sex: M
+      02-28:
+        - name: Casian
+          sex: M
+        - name: Gherman
+          sex: M
+      03-01:
+        - name: Evdochia
+          sex: F
+        - name: Dochia
+          sex: F
+      03-04:
+        - name: Gherasim
+          sex: M
+      03-07:
+        - name: Efrem
+          sex: M
+      03-08:
+        - name: Liviu
+          sex: M
+      03-11:
+        - name: Sofronie
+          sex: M
+      03-12:
+        - name: Teofan
+          sex: M
+      03-14:
+        - name: Benedict
+          sex: M
+      03-15:
+        - name: Agapie
+          sex: M
+      03-16:
+        - name: Sabin
+          sex: M
+      03-17:
+        - name: Alexie
+          sex: M
+      03-18:
+        - name: Chiril
+          sex: M
+      03-19:
+        - name: Daria
+          sex: F
+      03-21:
+        - name: Iacob
+          sex: M
+      03-24:
+        - name: Zaharia
+          sex: M
+      03-26:
+        - name: Gavril
+          sex: M
+        - name: Gabriel
+          sex: M
+      03-27:
+        - name: Matrona
+          sex: F
+      03-28:
+        - name: Ilarion
+          sex: M
+      03-31:
+        - name: Ipatie
+          sex: M
+      04-02:
+        - name: Tit
+          sex: M
+      04-03:
+        - name: Nichita
+          sex: M
+      04-11:
+        - name: Calinic
+          sex: M
+      04-23:
+        - name: Gheorghe
+          sex: M
+        - name: George
+          sex: M
+        - name: Georgeta
+          sex: F
+        - name: Georgiana
+          sex: F
+      04-25:
+        - name: Marcu
+          sex: M
+      04-28:
+        - name: Iason
+          sex: M
+      04-30:
+        - name: Iacob
+          sex: M
+      05-01:
+        - name: Ieremia
+          sex: M
+      05-05:
+        - name: Irina
+          sex: F
+      05-06:
+        - name: Iov
+          sex: M
+      05-09:
+        - name: Isaia
+          sex: M
+      05-10:
+        - name: Simon
+          sex: M
+      05-11:
+        - name: Metodiu
+          sex: M
+      05-13:
+        - name: Glicheria
+          sex: F
+      05-15:
+        - name: Pahomie
+          sex: M
+      05-17:
+        - name: Andronic
+          sex: M
+      05-19:
+        - name: Patrichie
+          sex: M
+      05-20:
+        - name: Lidia
+          sex: F
+      05-21:
+        - name: Constantin
+          sex: M
+        - name: Elena
+          sex: F
+        - name: Constanța
+          sex: F
+        - name: Ileana
+          sex: F
+      05-29:
+        - name: Teodosia
+          sex: F
+      06-01:
+        - name: Iustin
+          sex: M
+      06-05:
+        - name: Elisabeta
+          sex: F
+      06-11:
+        - name: Bartolomeu
+          sex: M
+      06-12:
+        - name: Onufrie
+          sex: M
+      06-14:
+        - name: Elisei
+          sex: M
+      06-15:
+        - name: Amos
+          sex: M
+      06-16:
+        - name: Tihon
+          sex: M
+      06-18:
+        - name: Leontie
+          sex: M
+      06-21:
+        - name: Iulian
+          sex: M
+      06-23:
+        - name: Agripina
+          sex: F
+      06-24:
+        - name: Sânziana
+          sex: F
+        - name: Ion
+          sex: M
+      06-25:
+        - name: Fevronia
+          sex: F
+      06-26:
+        - name: David
+          sex: M
+      06-27:
+        - name: Samson
+          sex: M
+      06-29:
+        - name: Petru
+          sex: M
+        - name: Pavel
+          sex: M
+        - name: Petre
+          sex: M
+        - name: Paul
+          sex: M
+      07-04:
+        - name: Olimpia
+          sex: F
+      07-11:
+        - name: Eufimia
+          sex: F
+      07-12:
+        - name: Veronica
+          sex: F
+      07-14:
+        - name: Nicodim
+          sex: M
+      07-17:
+        - name: Marina
+          sex: F
+      07-18:
+        - name: Emilian
+          sex: M
+        - name: Emil
+          sex: M
+      07-19:
+        - name: Macrina
+          sex: F
+      07-20:
+        - name: Ilie
+          sex: M
+        - name: Ilinca
+          sex: F
+      07-21:
+        - name: Rafael
+          sex: M
+      07-22:
+        - name: Magdalena
+          sex: F
+        - name: Mădălina
+          sex: F
+      07-24:
+        - name: Cristina
+          sex: F
+        - name: Hristina
+          sex: F
+        - name: Cristian
+          sex: M
+      07-25:
+        - name: Ana
+          sex: F
+        - name: Anca
+          sex: F
+      07-27:
+        - name: Pantelimon
+          sex: M
+      07-28:
+        - name: Nicanor
+          sex: M
+      08-10:
+        - name: Laurențiu
+          sex: M
+      08-11:
+        - name: Nifon
+          sex: M
+      08-15:
+        - name: Maria
+          sex: F
+        - name: Marian
+          sex: M
+        - name: Mariana
+          sex: F
+        - name: Marius
+          sex: M
+        - name: Marin
+          sex: M
+      08-16:
+        - name: Radu
+          sex: M
+      08-17:
+        - name: Miron
+          sex: M
+      08-20:
+        - name: Samuel
+          sex: M
+      08-26:
+        - name: Adrian
+          sex: M
+        - name: Adriana
+          sex: F
+        - name: Natalia
+          sex: F
+      08-27:
+        - name: Fanurie
+          sex: M
+      08-28:
+        - name: Moise
+          sex: M
+      08-30:
+        - name: Alexandru
+          sex: M
+        - name: Alexandra
+          sex: F
+      09-01:
+        - name: Simona
+          sex: F
+      09-05:
+        - name: Zaharia
+          sex: M
+      09-08:
+        - name: Maria
+          sex: F
+      09-09:
+        - name: Ioachim
+          sex: M
+      09-10:
+        - name: Minodora
+          sex: F
+      09-17:
+        - name: Sofia
+          sex: F
+      09-21:
+        - name: Iona
+          sex: M
+      09-24:
+        - name: Tecla
+          sex: F
+        - name: Siluan
+          sex: M
+      09-25:
+        - name: Eufrosina
+          sex: F
+      10-02:
+        - name: Ciprian
+          sex: M
+      10-03:
+        - name: Dionisie
+          sex: M
+      10-06:
+        - name: Toma
+          sex: M
+      10-07:
+        - name: Sergiu
+          sex: M
+        - name: Serghie
+          sex: M
+      10-08:
+        - name: Pelaghia
+          sex: F
+      10-14:
+        - name: Parascheva
+          sex: F
+        - name: Paraschiva
+          sex: F
+      10-15:
+        - name: Lucian
+          sex: M
+      10-18:
+        - name: Luca
+          sex: M
+      10-26:
+        - name: Dumitru
+          sex: M
+        - name: Dimitrie
+          sex: M
+        - name: Dumitrița
+          sex: F
+      10-29:
+        - name: Anastasia
+          sex: F
+      11-01:
+        - name: Cosma
+          sex: M
+        - name: Cosmin
+          sex: M
+        - name: Damian
+          sex: M
+      11-08:
+        - name: Mihai
+          sex: M
+        - name: Mihail
+          sex: M
+        - name: Mihaela
+          sex: F
+        - name: Gabriel
+          sex: M
+        - name: Gabriela
+          sex: F
+      11-09:
+        - name: Nectarie
+          sex: M
+      11-10:
+        - name: Visarion
+          sex: M
+      11-11:
+        - name: Mina
+          sex: M
+        - name: Victor
+          sex: M
+      11-14:
+        - name: Filip
+          sex: M
+      11-15:
+        - name: Paisie
+          sex: M
+      11-16:
+        - name: Matei
+          sex: M
+      11-17:
+        - name: Lazăr
+          sex: M
+      11-18:
+        - name: Platon
+          sex: M
+      11-25:
+        - name: Ecaterina
+          sex: F
+        - name: Cătălina
+          sex: F
+        - name: Cătălin
+          sex: M
+      11-26:
+        - name: Stelian
+          sex: M
+        - name: Stela
+          sex: F
+      11-28:
+        - name: Arsenie
+          sex: M
+      11-29:
+        - name: Valerian
+          sex: M
+      11-30:
+        - name: Andrei
+          sex: M
+        - name: Andreea
+          sex: F
+      12-01:
+        - name: Naum
+          sex: M
+      12-04:
+        - name: Varvara
+          sex: F
+        - name: Barbara
+          sex: F
+      12-05:
+        - name: Sava
+          sex: M
+      12-06:
+        - name: Nicolae
+          sex: M
+        - name: Nicoleta
+          sex: F
+        - name: Niculina
+          sex: F
+      12-07:
+        - name: Filofteia
+          sex: F
+      12-12:
+        - name: Spiridon
+          sex: M
+      12-15:
+        - name: Elefterie
+          sex: M
+        - name: Suzana
+          sex: F
+      12-17:
+        - name: Daniel
+          sex: M
+        - name: Daniela
+          sex: F
+      12-20:
+        - name: Ignat
+          sex: M
+      12-21:
+        - name: Iuliana
+          sex: F
+      12-24:
+        - name: Eugenia
+          sex: F
+      12-26:
+        - name: Nicodim
+          sex: M
+      12-27:
+        - name: Ștefan
+          sex: M
+        - name: Ștefania
+          sex: F
+      12-30:
+        - name: Anisia
+          sex: F
+      12-31:
+        - name: Melania
+          sex: F
