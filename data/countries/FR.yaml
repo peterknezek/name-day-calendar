@@ -1,0 +1,1078 @@
+# France (FR) name days ("fête du jour", "Bonne fête").
+# There is no official (state-issued or academy-issued) name-day calendar in France. The commonly accepted list is the
+# traditional calendar of saints printed on the Calendrier des Postes (La Poste's annual almanac) and repeated by French
+# media; it derives from the Roman Catholic calendar (General Roman Calendar and Roman Martyrology) with French saints.
+# Usually one main name per day; a second or third name is kept where the calendar celebrates several saints together
+# (e.g. 06-29 Pierre and Paul, 09-29 Michel, Gabriel and Raphaël). Names are given without the saint's epithet
+# (e.g. "François de Sales" -> François, "Thérèse d'Avila" -> Thérèse), so some names occur on several days.
+# Days whose calendar entry is a feast or holiday, not a first name, are left out: 01-01 (Jour de l'An),
+# 01-25 (Conversion de saint Paul), 02-02 (Présentation), 02-11 (Notre-Dame de Lourdes), 03-25 (Annonciation),
+# 05-01 (Fête du Travail), 05-08 (Victoire 1945), 07-14 (Fête nationale), 07-16 (Notre-Dame du Mont-Carmel),
+# 08-06 (Transfiguration), 08-15 (Assomption), 09-08 (Nativité de Marie), 09-14 (Croix glorieuse), 11-01 (Toussaint),
+# 11-02 (Défunts), 11-21 (Présentation de Marie), 12-08 (Immaculée Conception), 12-25 (Noël), 12-28 (Saints Innocents).
+# 11-11 keeps Martin (saint Martin de Tours, printed alongside the Armistice). 02-29 (Auguste) exists in leap years only.
+namedays:
+  FR:
+    countrie:
+      sk: France
+      en: France
+    days:
+      01-02:
+        - name: Basile
+          sex: M
+      01-03:
+        - name: Geneviève
+          sex: F
+      01-04:
+        - name: Odilon
+          sex: M
+      01-05:
+        - name: Édouard
+          sex: M
+      01-06:
+        - name: Mélaine
+          sex: M
+      01-07:
+        - name: Raymond
+          sex: M
+      01-08:
+        - name: Lucien
+          sex: M
+      01-09:
+        - name: Alix
+          sex: F
+      01-10:
+        - name: Guillaume
+          sex: M
+      01-11:
+        - name: Paulin
+          sex: M
+      01-12:
+        - name: Tatiana
+          sex: F
+      01-13:
+        - name: Yvette
+          sex: F
+      01-14:
+        - name: Nina
+          sex: F
+      01-15:
+        - name: Rémi
+          sex: M
+      01-16:
+        - name: Marcel
+          sex: M
+      01-17:
+        - name: Roseline
+          sex: F
+      01-18:
+        - name: Prisca
+          sex: F
+      01-19:
+        - name: Marius
+          sex: M
+      01-20:
+        - name: Sébastien
+          sex: M
+      01-21:
+        - name: Agnès
+          sex: F
+      01-22:
+        - name: Vincent
+          sex: M
+      01-23:
+        - name: Barnard
+          sex: M
+      01-24:
+        - name: François
+          sex: M
+      01-26:
+        - name: Paule
+          sex: F
+      01-27:
+        - name: Angèle
+          sex: F
+      01-28:
+        - name: Thomas
+          sex: M
+      01-29:
+        - name: Gildas
+          sex: M
+      01-30:
+        - name: Martine
+          sex: F
+      01-31:
+        - name: Marcelle
+          sex: F
+      02-01:
+        - name: Ella
+          sex: F
+      02-03:
+        - name: Blaise
+          sex: M
+      02-04:
+        - name: Véronique
+          sex: F
+      02-05:
+        - name: Agathe
+          sex: F
+      02-06:
+        - name: Gaston
+          sex: M
+      02-07:
+        - name: Eugénie
+          sex: F
+      02-08:
+        - name: Jacqueline
+          sex: F
+      02-09:
+        - name: Apolline
+          sex: F
+      02-10:
+        - name: Arnaud
+          sex: M
+      02-12:
+        - name: Félix
+          sex: M
+      02-13:
+        - name: Béatrice
+          sex: F
+      02-14:
+        - name: Valentin
+          sex: M
+      02-15:
+        - name: Claude
+          sex: B
+      02-16:
+        - name: Julienne
+          sex: F
+      02-17:
+        - name: Alexis
+          sex: M
+      02-18:
+        - name: Bernadette
+          sex: F
+      02-19:
+        - name: Gabin
+          sex: M
+      02-20:
+        - name: Aimée
+          sex: F
+      02-21:
+        - name: Pierre-Damien
+          sex: M
+      02-22:
+        - name: Isabelle
+          sex: F
+      02-23:
+        - name: Lazare
+          sex: M
+      02-24:
+        - name: Modeste
+          sex: M
+      02-25:
+        - name: Roméo
+          sex: M
+      02-26:
+        - name: Nestor
+          sex: M
+      02-27:
+        - name: Honorine
+          sex: F
+      02-28:
+        - name: Romain
+          sex: M
+      02-29:
+        - name: Auguste
+          sex: M
+      03-01:
+        - name: Aubin
+          sex: M
+      03-02:
+        - name: Charles
+          sex: M
+      03-03:
+        - name: Guénolé
+          sex: M
+      03-04:
+        - name: Casimir
+          sex: M
+      03-05:
+        - name: Olive
+          sex: F
+      03-06:
+        - name: Colette
+          sex: F
+      03-07:
+        - name: Félicité
+          sex: F
+      03-08:
+        - name: Jean
+          sex: M
+      03-09:
+        - name: Françoise
+          sex: F
+      03-10:
+        - name: Vivien
+          sex: M
+      03-11:
+        - name: Rosine
+          sex: F
+      03-12:
+        - name: Justine
+          sex: F
+      03-13:
+        - name: Rodrigue
+          sex: M
+      03-14:
+        - name: Mathilde
+          sex: F
+      03-15:
+        - name: Louise
+          sex: F
+      03-16:
+        - name: Bénédicte
+          sex: F
+      03-17:
+        - name: Patrice
+          sex: M
+      03-18:
+        - name: Cyrille
+          sex: M
+      03-19:
+        - name: Joseph
+          sex: M
+      03-20:
+        - name: Herbert
+          sex: M
+      03-21:
+        - name: Clémence
+          sex: F
+      03-22:
+        - name: Léa
+          sex: F
+      03-23:
+        - name: Victorien
+          sex: M
+      03-24:
+        - name: Catherine
+          sex: F
+        - name: Karine
+          sex: F
+      03-26:
+        - name: Larissa
+          sex: F
+      03-27:
+        - name: Habib
+          sex: M
+      03-28:
+        - name: Gontran
+          sex: M
+      03-29:
+        - name: Gwladys
+          sex: F
+      03-30:
+        - name: Amédée
+          sex: M
+      03-31:
+        - name: Benjamin
+          sex: M
+      04-01:
+        - name: Hugues
+          sex: M
+      04-02:
+        - name: Sandrine
+          sex: F
+      04-03:
+        - name: Richard
+          sex: M
+      04-04:
+        - name: Isidore
+          sex: M
+      04-05:
+        - name: Irène
+          sex: F
+      04-06:
+        - name: Marcellin
+          sex: M
+      04-07:
+        - name: Jean-Baptiste
+          sex: M
+      04-08:
+        - name: Julie
+          sex: F
+      04-09:
+        - name: Gautier
+          sex: M
+      04-10:
+        - name: Fulbert
+          sex: M
+      04-11:
+        - name: Stanislas
+          sex: M
+      04-12:
+        - name: Jules
+          sex: M
+      04-13:
+        - name: Ida
+          sex: F
+      04-14:
+        - name: Maxime
+          sex: M
+      04-15:
+        - name: Paterne
+          sex: M
+      04-16:
+        - name: Benoît-Joseph
+          sex: M
+      04-17:
+        - name: Anicet
+          sex: M
+      04-18:
+        - name: Parfait
+          sex: M
+      04-19:
+        - name: Emma
+          sex: F
+      04-20:
+        - name: Odette
+          sex: F
+      04-21:
+        - name: Anselme
+          sex: M
+      04-22:
+        - name: Alexandre
+          sex: M
+      04-23:
+        - name: Georges
+          sex: M
+      04-24:
+        - name: Fidèle
+          sex: M
+      04-25:
+        - name: Marc
+          sex: M
+      04-26:
+        - name: Alida
+          sex: F
+      04-27:
+        - name: Zita
+          sex: F
+      04-28:
+        - name: Valérie
+          sex: F
+      04-29:
+        - name: Catherine
+          sex: F
+      04-30:
+        - name: Robert
+          sex: M
+      05-02:
+        - name: Boris
+          sex: M
+      05-03:
+        - name: Philippe
+          sex: M
+        - name: Jacques
+          sex: M
+      05-04:
+        - name: Sylvain
+          sex: M
+      05-05:
+        - name: Judith
+          sex: F
+      05-06:
+        - name: Prudence
+          sex: F
+      05-07:
+        - name: Gisèle
+          sex: F
+      05-09:
+        - name: Pacôme
+          sex: M
+      05-10:
+        - name: Solange
+          sex: F
+      05-11:
+        - name: Estelle
+          sex: F
+      05-12:
+        - name: Achille
+          sex: M
+      05-13:
+        - name: Rolande
+          sex: F
+      05-14:
+        - name: Matthias
+          sex: M
+      05-15:
+        - name: Denise
+          sex: F
+      05-16:
+        - name: Honoré
+          sex: M
+      05-17:
+        - name: Pascal
+          sex: M
+      05-18:
+        - name: Éric
+          sex: M
+      05-19:
+        - name: Yves
+          sex: M
+      05-20:
+        - name: Bernardin
+          sex: M
+      05-21:
+        - name: Constantin
+          sex: M
+      05-22:
+        - name: Émile
+          sex: M
+      05-23:
+        - name: Didier
+          sex: M
+      05-24:
+        - name: Donatien
+          sex: M
+      05-25:
+        - name: Sophie
+          sex: F
+      05-26:
+        - name: Bérenger
+          sex: M
+      05-27:
+        - name: Augustin
+          sex: M
+      05-28:
+        - name: Germain
+          sex: M
+      05-29:
+        - name: Aymar
+          sex: M
+      05-30:
+        - name: Ferdinand
+          sex: M
+      05-31:
+        - name: Pétronille
+          sex: F
+      06-01:
+        - name: Justin
+          sex: M
+      06-02:
+        - name: Blandine
+          sex: F
+      06-03:
+        - name: Kévin
+          sex: M
+      06-04:
+        - name: Clotilde
+          sex: F
+      06-05:
+        - name: Igor
+          sex: M
+      06-06:
+        - name: Norbert
+          sex: M
+      06-07:
+        - name: Gilbert
+          sex: M
+      06-08:
+        - name: Médard
+          sex: M
+      06-09:
+        - name: Diane
+          sex: F
+      06-10:
+        - name: Landry
+          sex: M
+      06-11:
+        - name: Barnabé
+          sex: M
+      06-12:
+        - name: Guy
+          sex: M
+      06-13:
+        - name: Antoine
+          sex: M
+      06-14:
+        - name: Élisée
+          sex: M
+      06-15:
+        - name: Germaine
+          sex: F
+      06-16:
+        - name: Jean-François
+          sex: M
+      06-17:
+        - name: Hervé
+          sex: M
+      06-18:
+        - name: Léonce
+          sex: M
+      06-19:
+        - name: Romuald
+          sex: M
+      06-20:
+        - name: Silvère
+          sex: M
+      06-21:
+        - name: Rodolphe
+          sex: M
+      06-22:
+        - name: Alban
+          sex: M
+      06-23:
+        - name: Audrey
+          sex: F
+      06-24:
+        - name: Jean-Baptiste
+          sex: M
+      06-25:
+        - name: Prosper
+          sex: M
+      06-26:
+        - name: Anthelme
+          sex: M
+      06-27:
+        - name: Fernand
+          sex: M
+      06-28:
+        - name: Irénée
+          sex: M
+      06-29:
+        - name: Pierre
+          sex: M
+        - name: Paul
+          sex: M
+      06-30:
+        - name: Martial
+          sex: M
+      07-01:
+        - name: Thierry
+          sex: M
+      07-02:
+        - name: Martinien
+          sex: M
+      07-03:
+        - name: Thomas
+          sex: M
+      07-04:
+        - name: Florent
+          sex: M
+      07-05:
+        - name: Antoine
+          sex: M
+      07-06:
+        - name: Mariette
+          sex: F
+      07-07:
+        - name: Raoul
+          sex: M
+      07-08:
+        - name: Thibaut
+          sex: M
+      07-09:
+        - name: Amandine
+          sex: F
+      07-10:
+        - name: Ulrich
+          sex: M
+      07-11:
+        - name: Benoît
+          sex: M
+      07-12:
+        - name: Olivier
+          sex: M
+      07-13:
+        - name: Henri
+          sex: M
+        - name: Joël
+          sex: M
+      07-15:
+        - name: Donald
+          sex: M
+      07-17:
+        - name: Charlotte
+          sex: F
+      07-18:
+        - name: Frédéric
+          sex: M
+      07-19:
+        - name: Arsène
+          sex: M
+      07-20:
+        - name: Marina
+          sex: F
+      07-21:
+        - name: Victor
+          sex: M
+      07-22:
+        - name: Marie-Madeleine
+          sex: F
+      07-23:
+        - name: Brigitte
+          sex: F
+      07-24:
+        - name: Christine
+          sex: F
+      07-25:
+        - name: Jacques
+          sex: M
+      07-26:
+        - name: Anne
+          sex: F
+        - name: Joachim
+          sex: M
+      07-27:
+        - name: Nathalie
+          sex: F
+      07-28:
+        - name: Samson
+          sex: M
+      07-29:
+        - name: Marthe
+          sex: F
+      07-30:
+        - name: Juliette
+          sex: F
+      07-31:
+        - name: Ignace
+          sex: M
+      08-01:
+        - name: Alphonse
+          sex: M
+      08-02:
+        - name: Julien
+          sex: M
+      08-03:
+        - name: Lydie
+          sex: F
+      08-04:
+        - name: Jean-Marie
+          sex: M
+      08-05:
+        - name: Abel
+          sex: M
+      08-07:
+        - name: Gaëtan
+          sex: M
+      08-08:
+        - name: Dominique
+          sex: B
+      08-09:
+        - name: Amour
+          sex: M
+      08-10:
+        - name: Laurent
+          sex: M
+      08-11:
+        - name: Claire
+          sex: F
+      08-12:
+        - name: Clarisse
+          sex: F
+      08-13:
+        - name: Hippolyte
+          sex: M
+      08-14:
+        - name: Évrard
+          sex: M
+      08-16:
+        - name: Armel
+          sex: M
+      08-17:
+        - name: Hyacinthe
+          sex: M
+      08-18:
+        - name: Hélène
+          sex: F
+      08-19:
+        - name: Jean-Eudes
+          sex: M
+      08-20:
+        - name: Bernard
+          sex: M
+      08-21:
+        - name: Christophe
+          sex: M
+      08-22:
+        - name: Fabrice
+          sex: M
+      08-23:
+        - name: Rose
+          sex: F
+      08-24:
+        - name: Barthélemy
+          sex: M
+      08-25:
+        - name: Louis
+          sex: M
+      08-26:
+        - name: Natacha
+          sex: F
+      08-27:
+        - name: Monique
+          sex: F
+      08-28:
+        - name: Augustin
+          sex: M
+      08-29:
+        - name: Sabine
+          sex: F
+      08-30:
+        - name: Fiacre
+          sex: M
+      08-31:
+        - name: Aristide
+          sex: M
+      09-01:
+        - name: Gilles
+          sex: M
+      09-02:
+        - name: Ingrid
+          sex: F
+      09-03:
+        - name: Grégoire
+          sex: M
+      09-04:
+        - name: Rosalie
+          sex: F
+      09-05:
+        - name: Raïssa
+          sex: F
+      09-06:
+        - name: Bertrand
+          sex: M
+      09-07:
+        - name: Reine
+          sex: F
+      09-09:
+        - name: Alain
+          sex: M
+      09-10:
+        - name: Inès
+          sex: F
+      09-11:
+        - name: Adelphe
+          sex: M
+      09-12:
+        - name: Apollinaire
+          sex: M
+      09-13:
+        - name: Aimé
+          sex: M
+      09-15:
+        - name: Roland
+          sex: M
+      09-16:
+        - name: Édith
+          sex: F
+      09-17:
+        - name: Renaud
+          sex: M
+      09-18:
+        - name: Nadège
+          sex: F
+      09-19:
+        - name: Émilie
+          sex: F
+      09-20:
+        - name: Davy
+          sex: M
+      09-21:
+        - name: Matthieu
+          sex: M
+      09-22:
+        - name: Maurice
+          sex: M
+      09-23:
+        - name: Constant
+          sex: M
+      09-24:
+        - name: Thècle
+          sex: F
+      09-25:
+        - name: Hermann
+          sex: M
+      09-26:
+        - name: Côme
+          sex: M
+        - name: Damien
+          sex: M
+      09-27:
+        - name: Vincent
+          sex: M
+      09-28:
+        - name: Venceslas
+          sex: M
+      09-29:
+        - name: Michel
+          sex: M
+        - name: Gabriel
+          sex: M
+        - name: Raphaël
+          sex: M
+      09-30:
+        - name: Jérôme
+          sex: M
+      10-01:
+        - name: Thérèse
+          sex: F
+      10-02:
+        - name: Léger
+          sex: M
+      10-03:
+        - name: Gérard
+          sex: M
+      10-04:
+        - name: François
+          sex: M
+      10-05:
+        - name: Fleur
+          sex: F
+      10-06:
+        - name: Bruno
+          sex: M
+      10-07:
+        - name: Serge
+          sex: M
+      10-08:
+        - name: Pélagie
+          sex: F
+      10-09:
+        - name: Denis
+          sex: M
+      10-10:
+        - name: Ghislain
+          sex: M
+      10-11:
+        - name: Firmin
+          sex: M
+      10-12:
+        - name: Wilfried
+          sex: M
+      10-13:
+        - name: Géraud
+          sex: M
+      10-14:
+        - name: Juste
+          sex: M
+      10-15:
+        - name: Thérèse
+          sex: F
+      10-16:
+        - name: Edwige
+          sex: F
+      10-17:
+        - name: Baudouin
+          sex: M
+      10-18:
+        - name: Luc
+          sex: M
+      10-19:
+        - name: René
+          sex: M
+      10-20:
+        - name: Adeline
+          sex: F
+      10-21:
+        - name: Céline
+          sex: F
+      10-22:
+        - name: Élodie
+          sex: F
+      10-23:
+        - name: Jean
+          sex: M
+      10-24:
+        - name: Florentin
+          sex: M
+      10-25:
+        - name: Crépin
+          sex: M
+      10-26:
+        - name: Dimitri
+          sex: M
+      10-27:
+        - name: Émeline
+          sex: F
+      10-28:
+        - name: Simon
+          sex: M
+        - name: Jude
+          sex: M
+      10-29:
+        - name: Narcisse
+          sex: M
+      10-30:
+        - name: Bienvenue
+          sex: F
+      10-31:
+        - name: Quentin
+          sex: M
+      11-03:
+        - name: Hubert
+          sex: M
+      11-04:
+        - name: Charles
+          sex: M
+      11-05:
+        - name: Sylvie
+          sex: F
+      11-06:
+        - name: Bertille
+          sex: F
+      11-07:
+        - name: Carine
+          sex: F
+      11-08:
+        - name: Geoffroy
+          sex: M
+      11-09:
+        - name: Théodore
+          sex: M
+      11-10:
+        - name: Léon
+          sex: M
+      11-11:
+        - name: Martin
+          sex: M
+      11-12:
+        - name: Christian
+          sex: M
+      11-13:
+        - name: Brice
+          sex: M
+      11-14:
+        - name: Sidoine
+          sex: M
+      11-15:
+        - name: Albert
+          sex: M
+      11-16:
+        - name: Marguerite
+          sex: F
+      11-17:
+        - name: Élisabeth
+          sex: F
+      11-18:
+        - name: Aude
+          sex: F
+      11-19:
+        - name: Tanguy
+          sex: M
+      11-20:
+        - name: Edmond
+          sex: M
+      11-22:
+        - name: Cécile
+          sex: F
+      11-23:
+        - name: Clément
+          sex: M
+      11-24:
+        - name: Flora
+          sex: F
+      11-25:
+        - name: Catherine
+          sex: F
+      11-26:
+        - name: Delphine
+          sex: F
+      11-27:
+        - name: Séverin
+          sex: M
+      11-28:
+        - name: Jacques
+          sex: M
+      11-29:
+        - name: Saturnin
+          sex: M
+      11-30:
+        - name: André
+          sex: M
+      12-01:
+        - name: Florence
+          sex: F
+      12-02:
+        - name: Viviane
+          sex: F
+      12-03:
+        - name: François-Xavier
+          sex: M
+      12-04:
+        - name: Barbara
+          sex: F
+      12-05:
+        - name: Gérald
+          sex: M
+      12-06:
+        - name: Nicolas
+          sex: M
+      12-07:
+        - name: Ambroise
+          sex: M
+      12-09:
+        - name: Pierre
+          sex: M
+      12-10:
+        - name: Romaric
+          sex: M
+      12-11:
+        - name: Daniel
+          sex: M
+      12-12:
+        - name: Jeanne-Françoise
+          sex: F
+      12-13:
+        - name: Lucie
+          sex: F
+      12-14:
+        - name: Odile
+          sex: F
+      12-15:
+        - name: Ninon
+          sex: F
+      12-16:
+        - name: Alice
+          sex: F
+      12-17:
+        - name: Gaël
+          sex: M
+      12-18:
+        - name: Gatien
+          sex: M
+      12-19:
+        - name: Urbain
+          sex: M
+      12-20:
+        - name: Théophile
+          sex: M
+      12-21:
+        - name: Pierre
+          sex: M
+      12-22:
+        - name: Françoise-Xavière
+          sex: F
+      12-23:
+        - name: Armand
+          sex: M
+      12-24:
+        - name: Adèle
+          sex: F
+      12-26:
+        - name: Étienne
+          sex: M
+      12-27:
+        - name: Jean
+          sex: M
+      12-29:
+        - name: David
+          sex: M
+      12-30:
+        - name: Roger
+          sex: M
+      12-31:
+        - name: Sylvestre
+          sex: M
