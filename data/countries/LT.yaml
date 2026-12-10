@@ -1,0 +1,3487 @@
+# Lithuania (LT) name days ("vardadieniai").
+# There is no official (state-issued or legally binding) name-day calendar in Lithuania; no list issued by the State
+# Commission of the Lithuanian Language (VLKK) or another public body was found. The list is traditional:
+# Catholic saints' names (Lithuanian forms) together with Lithuanian/Baltic names added by calendar publishers
+# since the national revival, and printed calendars differ in the rarer names.
+# Names here follow Lithuanian Wikipedia (day articles, section "Vardadieniai", as of 2026-10-30) cross-checked with
+# the day.lt and tv3.lt calendars, as compiled in the open dataset
+# https://github.com/ello-lithuania/lietuviski-vardadieniai (CC BY-SA 4.0, source: Vikipedija / dovanasuvardu.lt).
+# Only the names that all checked calendars agree on are kept (usually 3-6 per day); the many rare variants that
+# only some calendars print are left out. On a few days (03-15, 04-22, 07-13, 07-28, 09-11, 10-19, 10-31, 11-04,
+# 12-07, 12-08) the commonly printed subset was chosen by hand. Lithuanian calendars print names only, no feasts.
+# 02-29 has names of its own (Gustis, Tolvaldas). Sex follows Lithuanian name endings (-as/-is/-ys/-us male,
+# -a/-ė female; Jogaila, Skirgaila, Švitrigaila and Gentvila are male).
+namedays:
+  LT:
+    countrie:
+      sk: Lietuva
+      en: Lithuania
+    days:
+      01-01:
+        - name: Arvaidas
+          sex: M
+        - name: Arvaidė
+          sex: F
+        - name: Eufrozija
+          sex: F
+        - name: Eufrozina
+          sex: F
+        - name: Mečislovas
+          sex: M
+        - name: Mečys
+          sex: M
+      01-02:
+        - name: Bazilijus
+          sex: M
+        - name: Fulgentas
+          sex: M
+        - name: Gailutė
+          sex: F
+        - name: Mažvydas
+          sex: M
+        - name: Stefanija
+          sex: F
+      01-03:
+        - name: Genovaitė
+          sex: F
+        - name: Vida
+          sex: F
+        - name: Viltautas
+          sex: M
+        - name: Vyda
+          sex: F
+      01-04:
+        - name: Andželika
+          sex: F
+        - name: Anželika
+          sex: F
+        - name: Arimantas
+          sex: M
+        - name: Arimantė
+          sex: F
+        - name: Benediktas
+          sex: M
+        - name: Titas
+          sex: M
+      01-05:
+        - name: Gaudentas
+          sex: M
+        - name: Simas
+          sex: M
+        - name: Simonas
+          sex: M
+        - name: Telesforas
+          sex: M
+        - name: Vytautas
+          sex: M
+        - name: Vytautė
+          sex: F
+      01-06:
+        - name: Arūnas
+          sex: M
+        - name: Arūnė
+          sex: F
+        - name: Baltazaras
+          sex: M
+        - name: Kasparas
+          sex: M
+        - name: Melchioras
+          sex: M
+        - name: Merkelis
+          sex: M
+      01-07:
+        - name: Liucijus
+          sex: M
+        - name: Rūtenis
+          sex: M
+      01-08:
+        - name: Apolinaras
+          sex: M
+        - name: Gintė
+          sex: F
+        - name: Vilintas
+          sex: M
+      01-09:
+        - name: Algis
+          sex: M
+        - name: Gabija
+          sex: F
+        - name: Marcijona
+          sex: F
+      01-10:
+        - name: Agatonas
+          sex: M
+        - name: Ginvilas
+          sex: M
+        - name: Ginvilė
+          sex: F
+        - name: Vilhelmas
+          sex: M
+        - name: Vilius
+          sex: M
+      01-11:
+        - name: Audrius
+          sex: M
+        - name: Marcijonas
+          sex: M
+        - name: Palemonas
+          sex: M
+        - name: Vilnė
+          sex: F
+      01-12:
+        - name: Cezarija
+          sex: F
+        - name: Ernestas
+          sex: M
+        - name: Lingailė
+          sex: F
+        - name: Vaigedas
+          sex: M
+      01-13:
+        - name: Dargaudas
+          sex: M
+        - name: Gilvydė
+          sex: F
+        - name: Iveta
+          sex: F
+        - name: Raimonda
+          sex: F
+        - name: Vera
+          sex: F
+        - name: Veronika
+          sex: F
+      01-14:
+        - name: Auksė
+          sex: F
+        - name: Feliksas
+          sex: M
+        - name: Hilarijus
+          sex: M
+        - name: Laimis
+          sex: M
+        - name: Lilija
+          sex: F
+        - name: Teodozijus
+          sex: M
+      01-15:
+        - name: Meda
+          sex: F
+        - name: Paulius
+          sex: M
+        - name: Skirgaila
+          sex: M
+        - name: Snieguolė
+          sex: F
+      01-16:
+        - name: Marcelis
+          sex: M
+        - name: Norgailas
+          sex: M
+        - name: Norgailė
+          sex: F
+      01-17:
+        - name: Dovainis
+          sex: M
+        - name: Leonilė
+          sex: F
+        - name: Vilda
+          sex: F
+      01-18:
+        - name: Gedgaudas
+          sex: M
+        - name: Jogailė
+          sex: F
+        - name: Jolita
+          sex: F
+        - name: Liberta
+          sex: F
+        - name: Priscilė
+          sex: F
+        - name: Radys
+          sex: M
+      01-19:
+        - name: Gedvilė
+          sex: F
+        - name: Kanutas
+          sex: M
+        - name: Marijus
+          sex: M
+        - name: Marius
+          sex: M
+        - name: Morta
+          sex: F
+        - name: Raivedys
+          sex: M
+      01-20:
+        - name: Daugvydas
+          sex: M
+        - name: Fabijonas
+          sex: M
+        - name: Nomeda
+          sex: F
+      01-21:
+        - name: Agnietė
+          sex: F
+        - name: Galiginas
+          sex: M
+        - name: Garsė
+          sex: F
+        - name: Inesa
+          sex: F
+        - name: Ineta
+          sex: F
+      01-22:
+        - name: Anastazas
+          sex: M
+        - name: Aušrius
+          sex: M
+        - name: Skaistė
+          sex: F
+        - name: Vincas
+          sex: M
+        - name: Vincentas
+          sex: M
+      01-23:
+        - name: Gailigedas
+          sex: M
+        - name: Gunda
+          sex: F
+        - name: Raimundas
+          sex: M
+      01-24:
+        - name: Artūras
+          sex: M
+        - name: Felicija
+          sex: F
+        - name: Gaivilė
+          sex: F
+        - name: Milena
+          sex: F
+        - name: Vilgaudas
+          sex: M
+      01-25:
+        - name: Povilas
+          sex: M
+        - name: Viltenis
+          sex: M
+        - name: Žiedė
+          sex: F
+      01-26:
+        - name: Eigilė
+          sex: F
+        - name: Justas
+          sex: M
+        - name: Paulė
+          sex: F
+        - name: Rimantas
+          sex: M
+        - name: Timotiejus
+          sex: M
+      01-27:
+        - name: Ilona
+          sex: F
+        - name: Jogundas
+          sex: M
+        - name: Jogundė
+          sex: F
+        - name: Natalis
+          sex: M
+      01-28:
+        - name: Gedautas
+          sex: M
+        - name: Leonidas
+          sex: M
+        - name: Manfredas
+          sex: M
+        - name: Nijolė
+          sex: F
+      01-29:
+        - name: Aivaras
+          sex: M
+        - name: Girkantas
+          sex: M
+        - name: Valerijus
+          sex: M
+        - name: Žibutė
+          sex: F
+      01-30:
+        - name: Banguolė
+          sex: F
+        - name: Hiacinta
+          sex: F
+        - name: Ipolitas
+          sex: M
+        - name: Jacinta
+          sex: F
+        - name: Liuda
+          sex: F
+        - name: Liudvika
+          sex: F
+        - name: Martė
+          sex: F
+        - name: Milgaudas
+          sex: M
+      01-31:
+        - name: Budvilė
+          sex: F
+        - name: Luiza
+          sex: F
+        - name: Marcelė
+          sex: F
+        - name: Skirmantas
+          sex: M
+      02-01:
+        - name: Brigita
+          sex: F
+        - name: Eidvilė
+          sex: F
+        - name: Gytautas
+          sex: M
+        - name: Ignotas
+          sex: M
+      02-02:
+        - name: Orinta
+          sex: F
+        - name: Rytys
+          sex: M
+        - name: Valdas
+          sex: M
+        - name: Valdemaras
+          sex: M
+        - name: Valdonė
+          sex: F
+        - name: Vandenė
+          sex: F
+      02-03:
+        - name: Asta
+          sex: F
+        - name: Blažiejus
+          sex: M
+        - name: Blažys
+          sex: M
+        - name: Oskaras
+          sex: M
+        - name: Radvilas
+          sex: M
+        - name: Radvilė
+          sex: F
+      02-04:
+        - name: Andriejus
+          sex: M
+        - name: Andrius
+          sex: M
+        - name: Arvilė
+          sex: F
+        - name: Joana
+          sex: F
+        - name: Vidmantas
+          sex: M
+      02-05:
+        - name: Agata
+          sex: F
+        - name: Agota
+          sex: F
+        - name: Birutė
+          sex: F
+        - name: Gaudvinas
+          sex: M
+      02-06:
+        - name: Alkis
+          sex: M
+        - name: Darata
+          sex: F
+        - name: Oksana
+          sex: F
+        - name: Titas
+          sex: M
+        - name: Urtė
+          sex: F
+        - name: Živilė
+          sex: F
+        - name: Žyvilė
+          sex: F
+      02-07:
+        - name: Jomantė
+          sex: F
+        - name: Ričardas
+          sex: M
+        - name: Romualdas
+          sex: M
+        - name: Vilgirdas
+          sex: M
+      02-08:
+        - name: Daugvilė
+          sex: F
+        - name: Dromantas
+          sex: M
+        - name: Honorata
+          sex: F
+        - name: Saliamonas
+          sex: M
+        - name: Salys
+          sex: M
+      02-09:
+        - name: Algė
+          sex: F
+        - name: Apolonija
+          sex: F
+        - name: Erika
+          sex: F
+        - name: Erikas
+          sex: M
+      02-10:
+        - name: Elvyra
+          sex: F
+        - name: Gabrielius
+          sex: M
+        - name: Girvydas
+          sex: M
+        - name: Skolė
+          sex: F
+        - name: Vydgailė
+          sex: F
+      02-11:
+        - name: Adolfas
+          sex: M
+        - name: Algirdas
+          sex: M
+        - name: Algirdė
+          sex: F
+        - name: Liucijus
+          sex: M
+        - name: Teodora
+          sex: F
+      02-12:
+        - name: Benediktas
+          sex: M
+        - name: Deimantas
+          sex: M
+        - name: Deimantė
+          sex: F
+        - name: Eulalija
+          sex: F
+        - name: Mantminas
+          sex: M
+      02-13:
+        - name: Algaudas
+          sex: M
+        - name: Benignas
+          sex: M
+        - name: Kotryna
+          sex: F
+        - name: Ugnė
+          sex: F
+      02-14:
+        - name: Kirilas
+          sex: M
+        - name: Lijana
+          sex: F
+        - name: Liliana
+          sex: F
+        - name: Saulė
+          sex: F
+        - name: Saulius
+          sex: M
+        - name: Valentinas
+          sex: M
+        - name: Valius
+          sex: M
+        - name: Vilmantas
+          sex: M
+      02-15:
+        - name: Girdenė
+          sex: F
+        - name: Girdenis
+          sex: M
+        - name: Jovita
+          sex: F
+        - name: Jurgina
+          sex: F
+        - name: Jurgita
+          sex: F
+        - name: Vytis
+          sex: M
+      02-16:
+        - name: Julijona
+          sex: F
+        - name: Julijonas
+          sex: M
+        - name: Tautvydė
+          sex: F
+        - name: Ulė
+          sex: F
+        - name: Ulijona
+          sex: F
+      02-17:
+        - name: Donata
+          sex: F
+        - name: Donatas
+          sex: M
+        - name: Vaišvilas
+          sex: M
+        - name: Viltė
+          sex: F
+      02-18:
+        - name: Bernadeta
+          sex: F
+        - name: Gendrė
+          sex: F
+        - name: Lengvenis
+          sex: M
+        - name: Simeonas
+          sex: M
+      02-19:
+        - name: Konradas
+          sex: M
+        - name: Nida
+          sex: F
+        - name: Šarūnas
+          sex: M
+        - name: Zuzana
+          sex: F
+      02-20:
+        - name: Aidas
+          sex: M
+        - name: Eitvydė
+          sex: F
+        - name: Leonas
+          sex: M
+        - name: Visgintas
+          sex: M
+      02-21:
+        - name: Eleonora
+          sex: F
+        - name: Feliksas
+          sex: M
+        - name: Kęstutis
+          sex: M
+        - name: Žemyna
+          sex: F
+      02-22:
+        - name: Darvydas
+          sex: M
+        - name: Elvinas
+          sex: M
+        - name: Gintautė
+          sex: F
+        - name: Margarita
+          sex: F
+      02-23:
+        - name: Butvilė
+          sex: F
+        - name: Gantautas
+          sex: M
+        - name: Roma
+          sex: F
+        - name: Romana
+          sex: F
+        - name: Severinas
+          sex: M
+      02-24:
+        - name: Gedmantas
+          sex: M
+        - name: Goda
+          sex: F
+        - name: Matas
+          sex: M
+        - name: Motiejus
+          sex: M
+      02-25:
+        - name: Margiris
+          sex: M
+        - name: Rasa
+          sex: F
+        - name: Regimantas
+          sex: M
+        - name: Viktoras
+          sex: M
+      02-26:
+        - name: Aleksandras
+          sex: M
+        - name: Aurimė
+          sex: F
+        - name: Izabelė
+          sex: F
+        - name: Jogintas
+          sex: M
+        - name: Sandra
+          sex: F
+      02-27:
+        - name: Gabrielius
+          sex: M
+        - name: Ginvilas
+          sex: M
+        - name: Livija
+          sex: F
+        - name: Mandravas
+          sex: M
+        - name: Skirmantė
+          sex: F
+      02-28:
+        - name: Romanas
+          sex: M
+        - name: Romas
+          sex: M
+        - name: Vilgardas
+          sex: M
+        - name: Žygimantė
+          sex: F
+      02-29:
+        - name: Gustis
+          sex: M
+        - name: Tolvaldas
+          sex: M
+      03-01:
+        - name: Albinas
+          sex: M
+        - name: Antanė
+          sex: F
+        - name: Antanina
+          sex: F
+        - name: Rusnė
+          sex: F
+        - name: Tulgaudas
+          sex: M
+      03-02:
+        - name: Dautara
+          sex: F
+        - name: Eitautas
+          sex: M
+        - name: Elena
+          sex: F
+        - name: Marcelinas
+          sex: M
+        - name: Simplicijus
+          sex: M
+      03-03:
+        - name: Kunigunda
+          sex: F
+        - name: Nonita
+          sex: F
+        - name: Tulė
+          sex: F
+        - name: Uosis
+          sex: M
+      03-04:
+        - name: Daina
+          sex: F
+        - name: Daugvydas
+          sex: M
+        - name: Kazimieras
+          sex: M
+        - name: Vaclava
+          sex: F
+      03-05:
+        - name: Aurora
+          sex: F
+        - name: Austra
+          sex: F
+        - name: Giedrė
+          sex: F
+        - name: Klemensas
+          sex: M
+        - name: Virgilijus
+          sex: M
+        - name: Vydotas
+          sex: M
+      03-06:
+        - name: Gerasimas
+          sex: M
+        - name: Norvilas
+          sex: M
+        - name: Raminta
+          sex: F
+        - name: Rožė
+          sex: F
+      03-07:
+        - name: Felicita
+          sex: F
+        - name: Galmantė
+          sex: F
+        - name: Rimtautas
+          sex: M
+        - name: Tomas
+          sex: M
+      03-08:
+        - name: Beata
+          sex: F
+        - name: Gaudvilė
+          sex: F
+        - name: Vydminas
+          sex: M
+      03-09:
+        - name: Dominykas
+          sex: M
+        - name: Pranciška
+          sex: F
+        - name: Pranė
+          sex: F
+        - name: Visgailė
+          sex: F
+        - name: Žygintas
+          sex: M
+      03-10:
+        - name: Butgailė
+          sex: F
+        - name: Emilis
+          sex: M
+        - name: Geraldas
+          sex: M
+        - name: Naubartas
+          sex: M
+        - name: Silvija
+          sex: F
+      03-11:
+        - name: Gedimtas
+          sex: M
+        - name: Konstantinas
+          sex: M
+        - name: Kostas
+          sex: M
+        - name: Vijolė
+          sex: F
+      03-12:
+        - name: Darmantė
+          sex: F
+        - name: Galvirdas
+          sex: M
+        - name: Teofanas
+          sex: M
+      03-13:
+        - name: Kristina
+          sex: F
+        - name: Liutauras
+          sex: M
+        - name: Vaidilė
+          sex: F
+      03-14:
+        - name: Darmantas
+          sex: M
+        - name: Karigailė
+          sex: F
+        - name: Matilda
+          sex: F
+      03-15:
+        - name: Klemensas
+          sex: M
+        - name: Lionginas
+          sex: M
+        - name: Lukrecija
+          sex: F
+        - name: Raigardas
+          sex: M
+        - name: Tautginė
+          sex: F
+      03-16:
+        - name: Henrika
+          sex: F
+        - name: Norvilė
+          sex: F
+        - name: Vaidotas
+          sex: M
+      03-17:
+        - name: Gendvilas
+          sex: M
+        - name: Gentvila
+          sex: M
+        - name: Gerda
+          sex: F
+        - name: Gertrūda
+          sex: F
+        - name: Patrikas
+          sex: M
+        - name: Varūna
+          sex: F
+        - name: Vita
+          sex: F
+      03-18:
+        - name: Anzelmas
+          sex: M
+        - name: Eimutė
+          sex: F
+        - name: Eimutis
+          sex: M
+        - name: Sibilė
+          sex: F
+      03-19:
+        - name: Juozapas
+          sex: M
+        - name: Juozas
+          sex: M
+        - name: Vilė
+          sex: F
+        - name: Vilys
+          sex: M
+      03-20:
+        - name: Filomenas
+          sex: M
+        - name: Irma
+          sex: F
+        - name: Irmantas
+          sex: M
+        - name: Irmgarda
+          sex: F
+        - name: Tautvilė
+          sex: F
+        - name: Žygimantas
+          sex: M
+      03-21:
+        - name: Benediktas
+          sex: M
+        - name: Lingailė
+          sex: F
+        - name: Nortautas
+          sex: M
+        - name: Reda
+          sex: F
+      03-22:
+        - name: Benvenutas
+          sex: M
+        - name: Gedgaudas
+          sex: M
+        - name: Gedgaudė
+          sex: F
+        - name: Kotryna
+          sex: F
+        - name: Vydūnas
+          sex: M
+      03-23:
+        - name: Akvilė
+          sex: F
+        - name: Alfonsas
+          sex: M
+        - name: Ūla
+          sex: F
+        - name: Vismantė
+          sex: F
+      03-24:
+        - name: Daumantas
+          sex: M
+        - name: Donardas
+          sex: M
+        - name: Gabrielius
+          sex: M
+        - name: Ganvilė
+          sex: F
+      03-25:
+        - name: Normantas
+          sex: M
+        - name: Normantė
+          sex: F
+      03-26:
+        - name: Arbutas
+          sex: M
+        - name: Emanuelis
+          sex: M
+        - name: Liudgaras
+          sex: M
+        - name: Teklė
+          sex: F
+        - name: Vydmantė
+          sex: F
+      03-27:
+        - name: Alkmenas
+          sex: M
+        - name: Lidija
+          sex: F
+        - name: Rupertas
+          sex: M
+        - name: Rūta
+          sex: F
+      03-28:
+        - name: Girmantė
+          sex: F
+        - name: Odeta
+          sex: F
+        - name: Rimkantas
+          sex: M
+        - name: Sikstas
+          sex: M
+      03-29:
+        - name: Almantė
+          sex: F
+        - name: Bertoldas
+          sex: M
+        - name: Manvydas
+          sex: M
+      03-30:
+        - name: Anelė
+          sex: F
+        - name: Ferdinandas
+          sex: M
+        - name: Gvidonas
+          sex: M
+        - name: Meda
+          sex: F
+        - name: Virmantas
+          sex: M
+      03-31:
+        - name: Benjaminas
+          sex: M
+        - name: Gina
+          sex: F
+        - name: Ginas
+          sex: M
+        - name: Kornelija
+          sex: F
+      04-01:
+        - name: Dainora
+          sex: F
+        - name: Hugonas
+          sex: M
+        - name: Rimgaudas
+          sex: M
+        - name: Teodoras
+          sex: M
+      04-02:
+        - name: Elona
+          sex: F
+        - name: Jostautas
+          sex: M
+        - name: Jostautė
+          sex: F
+        - name: Pranciškus
+          sex: M
+      04-03:
+        - name: Kristijonas
+          sex: M
+        - name: Ričardas
+          sex: M
+        - name: Rimtautė
+          sex: F
+        - name: Vytenis
+          sex: M
+      04-04:
+        - name: Algaudas
+          sex: M
+        - name: Ambraziejus
+          sex: M
+        - name: Eglė
+          sex: F
+        - name: Izidorius
+          sex: M
+      04-05:
+        - name: Irena
+          sex: F
+        - name: Rimvydas
+          sex: M
+        - name: Zenius
+          sex: M
+        - name: Zenonas
+          sex: M
+        - name: Žygintė
+          sex: F
+      04-06:
+        - name: Celestinas
+          sex: M
+        - name: Dagnė
+          sex: F
+        - name: Daugirutis
+          sex: M
+        - name: Žintautė
+          sex: F
+      04-07:
+        - name: Donata
+          sex: F
+        - name: Hermanas
+          sex: M
+        - name: Minvydas
+          sex: M
+      04-08:
+        - name: Alma
+          sex: F
+        - name: Girtautas
+          sex: M
+        - name: Julija
+          sex: F
+        - name: Skirgailė
+          sex: F
+        - name: Valteris
+          sex: M
+      04-09:
+        - name: Aurimas
+          sex: M
+        - name: Dalia
+          sex: F
+        - name: Gitana
+          sex: F
+        - name: Kleopas
+          sex: M
+        - name: Paladijus
+          sex: M
+      04-10:
+        - name: Agna
+          sex: F
+        - name: Apolonijus
+          sex: M
+        - name: Margarita
+          sex: F
+        - name: Mintautas
+          sex: M
+      04-11:
+        - name: Daugailė
+          sex: F
+        - name: Leonas
+          sex: M
+        - name: Vykintas
+          sex: M
+      04-12:
+        - name: Damijonas
+          sex: M
+        - name: Galmantas
+          sex: M
+        - name: Julius
+          sex: M
+        - name: Jūratė
+          sex: F
+      04-13:
+        - name: Ida
+          sex: F
+        - name: Mingaudas
+          sex: M
+      04-14:
+        - name: Justinas
+          sex: M
+        - name: Vaišvydė
+          sex: F
+        - name: Valerijonas
+          sex: M
+        - name: Visvaldas
+          sex: M
+      04-15:
+        - name: Gema
+          sex: F
+        - name: Liudvina
+          sex: F
+        - name: Modestas
+          sex: M
+        - name: Vaidotė
+          sex: F
+        - name: Vilnius
+          sex: M
+      04-16:
+        - name: Algedė
+          sex: F
+        - name: Giedrius
+          sex: M
+        - name: Kalikstas
+          sex: M
+        - name: Ūdrys
+          sex: M
+      04-17:
+        - name: Anicetas
+          sex: M
+        - name: Dravenis
+          sex: M
+        - name: Robertas
+          sex: M
+        - name: Skaidra
+          sex: F
+      04-18:
+        - name: Apolonijus
+          sex: M
+        - name: Eitvilas
+          sex: M
+        - name: Girmantė
+          sex: F
+        - name: Undinė
+          sex: F
+      04-19:
+        - name: Aistė
+          sex: F
+        - name: Eirimas
+          sex: M
+        - name: Laisvūnas
+          sex: M
+        - name: Leontina
+          sex: F
+      04-20:
+        - name: Agnė
+          sex: F
+        - name: Eisvydė
+          sex: F
+        - name: Gostautas
+          sex: M
+        - name: Marcijonas
+          sex: M
+      04-21:
+        - name: Amalija
+          sex: F
+        - name: Anzelmas
+          sex: M
+        - name: Milgedas
+          sex: M
+        - name: Skalvė
+          sex: F
+      04-22:
+        - name: Kajus
+          sex: M
+        - name: Leonas
+          sex: M
+        - name: Leonidas
+          sex: M
+        - name: Norvaidė
+          sex: F
+        - name: Visgirdas
+          sex: M
+      04-23:
+        - name: Adalbertas
+          sex: M
+        - name: Daugaudas
+          sex: M
+        - name: Jurga
+          sex: F
+        - name: Jurgis
+          sex: M
+        - name: Vygailė
+          sex: F
+      04-24:
+        - name: Ervina
+          sex: F
+        - name: Fidelis
+          sex: M
+        - name: Gražvyda
+          sex: F
+        - name: Kantrimas
+          sex: M
+        - name: Viltrūda
+          sex: F
+      04-25:
+        - name: Morkus
+          sex: M
+        - name: Tolmantas
+          sex: M
+        - name: Žadmantė
+          sex: F
+      04-26:
+        - name: Dargailė
+          sex: F
+        - name: Gailenis
+          sex: M
+        - name: Klaudijus
+          sex: M
+        - name: Vilūnė
+          sex: F
+      04-27:
+        - name: Anastazas
+          sex: M
+        - name: Aušra
+          sex: F
+        - name: Edilija
+          sex: F
+        - name: Gotautas
+          sex: M
+        - name: Zita
+          sex: F
+        - name: Žydrė
+          sex: F
+      04-28:
+        - name: Rimgailė
+          sex: F
+        - name: Valerija
+          sex: F
+        - name: Vitalius
+          sex: M
+        - name: Vygantas
+          sex: M
+      04-29:
+        - name: Augustinas
+          sex: M
+        - name: Indrė
+          sex: F
+        - name: Rita
+          sex: F
+        - name: Tarmantas
+          sex: M
+      04-30:
+        - name: Marijonas
+          sex: M
+        - name: Sofija
+          sex: F
+        - name: Venta
+          sex: F
+        - name: Virbutas
+          sex: M
+      05-01:
+        - name: Anelė
+          sex: F
+        - name: Vydmantė
+          sex: F
+        - name: Zigmantas
+          sex: M
+        - name: Zigmas
+          sex: M
+        - name: Žilvinas
+          sex: M
+      05-02:
+        - name: Atanazas
+          sex: M
+        - name: Eidmantas
+          sex: M
+        - name: Meilė
+          sex: F
+        - name: Meilutė
+          sex: F
+        - name: Sigizmundas
+          sex: M
+      05-03:
+        - name: Arvystas
+          sex: M
+        - name: Juvenalis
+          sex: M
+        - name: Kantvydė
+          sex: F
+      05-04:
+        - name: Dargailas
+          sex: M
+        - name: Florijonas
+          sex: M
+        - name: Mintautė
+          sex: F
+        - name: Monika
+          sex: F
+        - name: Vitalija
+          sex: F
+      05-05:
+        - name: Angelas
+          sex: M
+        - name: Anielius
+          sex: M
+        - name: Barvydas
+          sex: M
+        - name: Neris
+          sex: M
+        - name: Pijus
+          sex: M
+      05-06:
+        - name: Benedikta
+          sex: F
+        - name: Eidmantė
+          sex: F
+        - name: Judita
+          sex: F
+        - name: Liucijus
+          sex: M
+        - name: Minvydas
+          sex: M
+      05-07:
+        - name: Butautas
+          sex: M
+        - name: Danutė
+          sex: F
+        - name: Domicelė
+          sex: F
+        - name: Domicijonas
+          sex: M
+        - name: Rimutė
+          sex: F
+        - name: Stanislovas
+          sex: M
+      05-08:
+        - name: Džiugas
+          sex: M
+        - name: Mykolas
+          sex: M
+        - name: Stasys
+          sex: M
+      05-09:
+        - name: Austėja
+          sex: F
+        - name: Edita
+          sex: F
+        - name: Grigalius
+          sex: M
+        - name: Mingailas
+          sex: M
+      05-10:
+        - name: Putinas
+          sex: M
+        - name: Sangailė
+          sex: F
+        - name: Viktorina
+          sex: F
+      05-11:
+        - name: Mamertas
+          sex: M
+        - name: Miglė
+          sex: F
+        - name: Pilypas
+          sex: M
+        - name: Skirgaudas
+          sex: M
+      05-12:
+        - name: Achilas
+          sex: M
+        - name: Nerėjas
+          sex: M
+        - name: Nerijus
+          sex: M
+        - name: Vaidutis
+          sex: M
+        - name: Vilgailė
+          sex: F
+      05-13:
+        - name: Alvydė
+          sex: F
+        - name: Tautmilas
+          sex: M
+      05-14:
+        - name: Bonifacas
+          sex: M
+        - name: Gintaras
+          sex: M
+        - name: Gintarė
+          sex: F
+        - name: Motiejus
+          sex: M
+        - name: Vilda
+          sex: F
+      05-15:
+        - name: Algedas
+          sex: M
+        - name: Izidorius
+          sex: M
+        - name: Jaunutė
+          sex: F
+        - name: Sofija
+          sex: F
+        - name: Zofija
+          sex: F
+      05-16:
+        - name: Bitė
+          sex: F
+        - name: Ubaldas
+          sex: M
+        - name: Vaidmantas
+          sex: M
+      05-17:
+        - name: Bazilė
+          sex: F
+        - name: Gailė
+          sex: F
+        - name: Paskalis
+          sex: M
+        - name: Virkantas
+          sex: M
+      05-18:
+        - name: Erdvilas
+          sex: M
+        - name: Erikas
+          sex: M
+        - name: Julita
+          sex: F
+        - name: Rytė
+          sex: F
+        - name: Venancijus
+          sex: M
+      05-19:
+        - name: Celestinas
+          sex: M
+        - name: Gilvinas
+          sex: M
+        - name: Tauras
+          sex: M
+      05-20:
+        - name: Akvilas
+          sex: M
+        - name: Alfreda
+          sex: F
+        - name: Eidvilas
+          sex: M
+        - name: Vygintė
+          sex: F
+      05-21:
+        - name: Teobaldas
+          sex: M
+        - name: Vaidevutis
+          sex: M
+        - name: Valentas
+          sex: M
+        - name: Vydmina
+          sex: F
+      05-22:
+        - name: Aldona
+          sex: F
+        - name: Eimantas
+          sex: M
+        - name: Elena
+          sex: F
+        - name: Julė
+          sex: F
+        - name: Julija
+          sex: F
+        - name: Rita
+          sex: F
+      05-23:
+        - name: Gertautas
+          sex: M
+        - name: Ivona
+          sex: F
+        - name: Tautvydė
+          sex: F
+        - name: Žydrūnas
+          sex: M
+        - name: Žydrūnė
+          sex: F
+      05-24:
+        - name: Gerardas
+          sex: M
+        - name: Gina
+          sex: F
+        - name: Vilmantas
+          sex: M
+        - name: Žana
+          sex: F
+        - name: Žaneta
+          sex: F
+      05-25:
+        - name: Almantas
+          sex: M
+        - name: Bedas
+          sex: M
+        - name: Danutė
+          sex: F
+        - name: Urbonas
+          sex: M
+      05-26:
+        - name: Algimantas
+          sex: M
+        - name: Eduardas
+          sex: M
+        - name: Milvydė
+          sex: F
+        - name: Pilypas
+          sex: M
+        - name: Vilhelmina
+          sex: F
+      05-27:
+        - name: Brunonas
+          sex: M
+        - name: Genadijus
+          sex: M
+        - name: Leonora
+          sex: F
+        - name: Virgaudas
+          sex: M
+        - name: Žymantė
+          sex: F
+      05-28:
+        - name: Augustinas
+          sex: M
+        - name: Jogirdas
+          sex: M
+        - name: Rima
+          sex: F
+      05-29:
+        - name: Algedas
+          sex: M
+        - name: Erdvilė
+          sex: F
+        - name: Magdalena
+          sex: F
+        - name: Magdė
+          sex: F
+        - name: Teodozija
+          sex: F
+      05-30:
+        - name: Ferdinandas
+          sex: M
+        - name: Joana
+          sex: F
+        - name: Vyliaudas
+          sex: M
+        - name: Žana
+          sex: F
+      05-31:
+        - name: Angelė
+          sex: F
+        - name: Gintautas
+          sex: M
+        - name: Petronėlė
+          sex: F
+        - name: Rimvilė
+          sex: F
+      06-01:
+        - name: Galindė
+          sex: F
+        - name: Jogaila
+          sex: M
+        - name: Juvencijus
+          sex: M
+        - name: Konradas
+          sex: M
+      06-02:
+        - name: Auksė
+          sex: F
+        - name: Ąžuolas
+          sex: M
+        - name: Erazmas
+          sex: M
+        - name: Eugenijus
+          sex: M
+        - name: Marcelinas
+          sex: M
+      06-03:
+        - name: Dovilė
+          sex: F
+        - name: Klotilda
+          sex: F
+        - name: Tautkantas
+          sex: M
+      06-04:
+        - name: Dausprungas
+          sex: M
+        - name: Deimena
+          sex: F
+        - name: Kornelijus
+          sex: M
+        - name: Pranciškus
+          sex: M
+        - name: Vincenta
+          sex: F
+        - name: Vincė
+          sex: F
+      06-05:
+        - name: Kantautas
+          sex: M
+        - name: Kantvydė
+          sex: F
+        - name: Marcė
+          sex: F
+      06-06:
+        - name: Bogumilas
+          sex: M
+        - name: Mėta
+          sex: F
+        - name: Norbertas
+          sex: M
+        - name: Paulina
+          sex: F
+        - name: Tauras
+          sex: M
+      06-07:
+        - name: Lukrecija
+          sex: F
+        - name: Radvydė
+          sex: F
+        - name: Ratautas
+          sex: M
+        - name: Roberta
+          sex: F
+        - name: Robertas
+          sex: M
+      06-08:
+        - name: Eigintė
+          sex: F
+        - name: Medardas
+          sex: M
+        - name: Merūnas
+          sex: M
+      06-09:
+        - name: Felicijonas
+          sex: M
+        - name: Felicijus
+          sex: M
+        - name: Gintas
+          sex: M
+        - name: Gintė
+          sex: F
+        - name: Vitalija
+          sex: F
+      06-10:
+        - name: Galindas
+          sex: M
+        - name: Liutgarda
+          sex: F
+        - name: Margarita
+          sex: F
+        - name: Pelagija
+          sex: F
+        - name: Vingailė
+          sex: F
+      06-11:
+        - name: Aluona
+          sex: F
+        - name: Flora
+          sex: F
+        - name: Tvirmantas
+          sex: M
+      06-12:
+        - name: Anupras
+          sex: M
+        - name: Dovė
+          sex: F
+        - name: Kristė
+          sex: F
+        - name: Kristijonas
+          sex: M
+        - name: Kristis
+          sex: M
+        - name: Ramūnas
+          sex: M
+        - name: Vilma
+          sex: F
+      06-13:
+        - name: Akvilina
+          sex: F
+        - name: Antanas
+          sex: M
+        - name: Kunotas
+          sex: M
+        - name: Skalvė
+          sex: F
+      06-14:
+        - name: Almina
+          sex: F
+        - name: Digna
+          sex: F
+        - name: Labvardas
+          sex: M
+      06-15:
+        - name: Bargailė
+          sex: F
+        - name: Krescencija
+          sex: F
+        - name: Tanvilas
+          sex: M
+        - name: Vitas
+          sex: M
+      06-16:
+        - name: Benas
+          sex: M
+        - name: Julita
+          sex: F
+        - name: Jūra
+          sex: F
+        - name: Tolminas
+          sex: M
+      06-17:
+        - name: Adolfas
+          sex: M
+        - name: Daugantas
+          sex: M
+        - name: Laura
+          sex: F
+        - name: Vilmantė
+          sex: F
+      06-18:
+        - name: Arnulfas
+          sex: M
+        - name: Ginbutas
+          sex: M
+        - name: Marina
+          sex: F
+        - name: Vaiva
+          sex: F
+      06-19:
+        - name: Deodatas
+          sex: M
+        - name: Dovilas
+          sex: M
+        - name: Ramunė
+          sex: F
+      06-20:
+        - name: Florentina
+          sex: F
+        - name: Nandas
+          sex: M
+        - name: Silverijus
+          sex: M
+        - name: Žadvainas
+          sex: M
+        - name: Žintautė
+          sex: F
+      06-21:
+        - name: Alicija
+          sex: F
+        - name: Aloyzas
+          sex: M
+        - name: Galminas
+          sex: M
+        - name: Vasarė
+          sex: F
+      06-22:
+        - name: Inocentas
+          sex: M
+        - name: Kaributas
+          sex: M
+        - name: Laima
+          sex: F
+        - name: Paulinas
+          sex: M
+      06-23:
+        - name: Agripina
+          sex: F
+        - name: Arvydas
+          sex: M
+        - name: Ligita
+          sex: F
+        - name: Vaida
+          sex: F
+        - name: Vaidas
+          sex: M
+        - name: Vanda
+          sex: F
+        - name: Zenonas
+          sex: M
+      06-24:
+        - name: Eiviltas
+          sex: M
+        - name: Janina
+          sex: F
+        - name: Jonas
+          sex: M
+      06-25:
+        - name: Baniutė
+          sex: F
+        - name: Geistautas
+          sex: M
+        - name: Geistautė
+          sex: F
+        - name: Geisvydas
+          sex: M
+        - name: Vilhelmas
+          sex: M
+      06-26:
+        - name: Jaunius
+          sex: M
+        - name: Jaunutis
+          sex: M
+        - name: Viltautė
+          sex: F
+        - name: Virgilijus
+          sex: M
+      06-27:
+        - name: Ema
+          sex: F
+        - name: Gediminas
+          sex: M
+        - name: Norgailė
+          sex: F
+        - name: Vladas
+          sex: M
+        - name: Vladislovas
+          sex: M
+      06-28:
+        - name: Gaudrė
+          sex: F
+        - name: Irenėjus
+          sex: M
+        - name: Tulgedas
+          sex: M
+      06-29:
+        - name: Benita
+          sex: F
+        - name: Gedrimė
+          sex: F
+        - name: Mantigirdas
+          sex: M
+        - name: Petras
+          sex: M
+        - name: Povilas
+          sex: M
+      06-30:
+        - name: Adelė
+          sex: F
+        - name: Emilija
+          sex: F
+        - name: Liucina
+          sex: F
+        - name: Tautginas
+          sex: M
+      07-01:
+        - name: Julijus
+          sex: M
+        - name: Julius
+          sex: M
+        - name: Liepa
+          sex: F
+        - name: Tautrimas
+          sex: M
+      07-02:
+        - name: Gantautė
+          sex: F
+        - name: Jotvingas
+          sex: M
+        - name: Marijonas
+          sex: M
+        - name: Martinijonas
+          sex: M
+        - name: Martys
+          sex: M
+      07-03:
+        - name: Anatolijus
+          sex: M
+        - name: Liaudmina
+          sex: F
+        - name: Tomas
+          sex: M
+        - name: Vaidilas
+          sex: M
+      07-04:
+        - name: Berta
+          sex: F
+        - name: Gedgailė
+          sex: F
+        - name: Malvina
+          sex: F
+        - name: Skalvis
+          sex: M
+        - name: Teodoras
+          sex: M
+      07-05:
+        - name: Butginas
+          sex: M
+        - name: Filomena
+          sex: F
+        - name: Karolina
+          sex: F
+      07-06:
+        - name: Domė
+          sex: F
+        - name: Dominyka
+          sex: F
+        - name: Ginvilė
+          sex: F
+        - name: Nerilė
+          sex: F
+        - name: Nervilas
+          sex: M
+        - name: Nervydas
+          sex: M
+      07-07:
+        - name: Astijus
+          sex: M
+        - name: Estera
+          sex: F
+        - name: Sangailas
+          sex: M
+        - name: Vilgailė
+          sex: F
+      07-08:
+        - name: Arnoldas
+          sex: M
+        - name: Elzė
+          sex: F
+        - name: Elžbieta
+          sex: F
+        - name: Vaitautas
+          sex: M
+        - name: Virga
+          sex: F
+        - name: Virginija
+          sex: F
+      07-09:
+        - name: Algirdas
+          sex: M
+        - name: Algirdė
+          sex: F
+        - name: Leonardas
+          sex: M
+        - name: Marcelina
+          sex: F
+        - name: Veronika
+          sex: F
+      07-10:
+        - name: Amalija
+          sex: F
+        - name: Eirimė
+          sex: F
+        - name: Gilvainas
+          sex: M
+        - name: Prudencija
+          sex: F
+        - name: Rufina
+          sex: F
+      07-11:
+        - name: Kipras
+          sex: M
+        - name: Pijus
+          sex: M
+        - name: Vilmantas
+          sex: M
+      07-12:
+        - name: Izabelė
+          sex: F
+        - name: Margiris
+          sex: M
+        - name: Sigitas
+          sex: M
+        - name: Vyliaudė
+          sex: F
+      07-13:
+        - name: Anakletas
+          sex: M
+        - name: Arvilas
+          sex: M
+        - name: Arvilė
+          sex: F
+        - name: Eugenijus
+          sex: M
+        - name: Henrikas
+          sex: M
+        - name: Šarūnas
+          sex: M
+      07-14:
+        - name: Eigilė
+          sex: F
+        - name: Kamilas
+          sex: M
+        - name: Libertas
+          sex: M
+        - name: Vydas
+          sex: M
+      07-15:
+        - name: Bonaventūras
+          sex: M
+        - name: Gerimantė
+          sex: F
+        - name: Henrikas
+          sex: M
+        - name: Mantas
+          sex: M
+        - name: Rozalija
+          sex: F
+        - name: Rožė
+          sex: F
+      07-16:
+        - name: Danguolė
+          sex: F
+        - name: Faustas
+          sex: M
+        - name: Marija
+          sex: F
+        - name: Vaigaudas
+          sex: M
+      07-17:
+        - name: Aleksas
+          sex: M
+        - name: Darius
+          sex: M
+        - name: Girėnas
+          sex: M
+        - name: Vaiga
+          sex: F
+      07-18:
+        - name: Eimantė
+          sex: F
+        - name: Ervinas
+          sex: M
+        - name: Fridrikas
+          sex: M
+        - name: Kamilis
+          sex: M
+        - name: Tautvilas
+          sex: M
+      07-19:
+        - name: Aurėja
+          sex: F
+        - name: Galigantas
+          sex: M
+        - name: Mantigailė
+          sex: F
+        - name: Vincentas
+          sex: M
+      07-20:
+        - name: Alvyda
+          sex: F
+        - name: Alvydas
+          sex: M
+        - name: Česlovas
+          sex: M
+        - name: Elijas
+          sex: M
+        - name: Jeronimas
+          sex: M
+        - name: Vismantė
+          sex: F
+      07-21:
+        - name: Danielius
+          sex: M
+        - name: Lionginas
+          sex: M
+        - name: Rimvydas
+          sex: M
+        - name: Rimvydė
+          sex: F
+      07-22:
+        - name: Dalius
+          sex: M
+        - name: Magdalena
+          sex: F
+        - name: Mantilė
+          sex: F
+      07-23:
+        - name: Apolinaras
+          sex: M
+        - name: Brigita
+          sex: F
+        - name: Gilmina
+          sex: F
+        - name: Romula
+          sex: F
+        - name: Tarvilas
+          sex: M
+      07-24:
+        - name: Dargvilas
+          sex: M
+        - name: Dargvilė
+          sex: F
+        - name: Kristina
+          sex: F
+        - name: Kristupas
+          sex: M
+      07-25:
+        - name: Jokūbas
+          sex: M
+        - name: Kargaudas
+          sex: M
+        - name: Kristoforas
+          sex: M
+        - name: Kristupas
+          sex: M
+      07-26:
+        - name: Daugintas
+          sex: M
+        - name: Eigirdė
+          sex: F
+        - name: Joakimas
+          sex: M
+        - name: Ona
+          sex: F
+      07-27:
+        - name: Natalija
+          sex: F
+        - name: Panteleonas
+          sex: M
+        - name: Sergijus
+          sex: M
+        - name: Svalia
+          sex: F
+        - name: Žintautas
+          sex: M
+      07-28:
+        - name: Ada
+          sex: F
+        - name: Augmina
+          sex: F
+        - name: Inocentas
+          sex: M
+        - name: Nazarijus
+          sex: M
+        - name: Vytaras
+          sex: M
+      07-29:
+        - name: Beatričė
+          sex: F
+        - name: Mantvydas
+          sex: M
+        - name: Mantvydė
+          sex: F
+        - name: Morta
+          sex: F
+      07-30:
+        - name: Abdonas
+          sex: M
+        - name: Donatilė
+          sex: F
+        - name: Nortautas
+          sex: M
+        - name: Radvilė
+          sex: F
+      07-31:
+        - name: Elena
+          sex: F
+        - name: Ignacas
+          sex: M
+        - name: Ignotas
+          sex: M
+        - name: Sanginas
+          sex: M
+        - name: Vykintė
+          sex: F
+      08-01:
+        - name: Almeda
+          sex: F
+        - name: Bartautas
+          sex: M
+        - name: Bartautė
+          sex: F
+      08-02:
+        - name: Alfonsas
+          sex: M
+        - name: Euzebijus
+          sex: M
+        - name: Guoda
+          sex: F
+        - name: Gustavas
+          sex: M
+        - name: Tautvilas
+          sex: M
+      08-03:
+        - name: Augustė
+          sex: F
+        - name: Mangirdas
+          sex: M
+      08-04:
+        - name: Dominykas
+          sex: M
+        - name: Gerimantas
+          sex: M
+        - name: Milgedė
+          sex: F
+      08-05:
+        - name: Mintarė
+          sex: F
+        - name: Nona
+          sex: F
+        - name: Osvaldas
+          sex: M
+        - name: Rimtas
+          sex: M
+        - name: Vilija
+          sex: F
+      08-06:
+        - name: Bylotas
+          sex: M
+        - name: Daiva
+          sex: F
+        - name: Sikstas
+          sex: M
+      08-07:
+        - name: Drąsutis
+          sex: M
+        - name: Jogilė
+          sex: F
+        - name: Kajetonas
+          sex: M
+        - name: Klaudija
+          sex: F
+      08-08:
+        - name: Daina
+          sex: F
+        - name: Elidijus
+          sex: M
+        - name: Gustavas
+          sex: M
+        - name: Tulgirdas
+          sex: M
+      08-09:
+        - name: Mintaras
+          sex: M
+        - name: Rolanda
+          sex: F
+        - name: Rolandas
+          sex: M
+        - name: Romanas
+          sex: M
+        - name: Tarvilė
+          sex: F
+      08-10:
+        - name: Asterija
+          sex: F
+        - name: Astra
+          sex: F
+        - name: Laima
+          sex: F
+        - name: Laurynas
+          sex: M
+      08-11:
+        - name: Ligija
+          sex: F
+        - name: Visalgas
+          sex: M
+        - name: Visvilė
+          sex: F
+        - name: Zuzana
+          sex: F
+      08-12:
+        - name: Klara
+          sex: F
+        - name: Laimona
+          sex: F
+        - name: Laimonas
+          sex: M
+        - name: Radegunda
+          sex: F
+        - name: Radė
+          sex: F
+      08-13:
+        - name: Diana
+          sex: F
+        - name: Gilvilė
+          sex: F
+        - name: Ipolitas
+          sex: M
+        - name: Kasijonas
+          sex: M
+        - name: Naglis
+          sex: M
+        - name: Poncijonas
+          sex: M
+      08-14:
+        - name: Euzebijus
+          sex: M
+        - name: Grintautas
+          sex: M
+        - name: Guostė
+          sex: F
+        - name: Maksimilijonas
+          sex: M
+      08-15:
+        - name: Napalys
+          sex: M
+        - name: Napoleonas
+          sex: M
+        - name: Rugilė
+          sex: F
+        - name: Sigita
+          sex: F
+        - name: Visvilas
+          sex: M
+        - name: Vydenė
+          sex: F
+      08-16:
+        - name: Alvita
+          sex: F
+        - name: Butvydas
+          sex: M
+        - name: Jokimas
+          sex: M
+        - name: Rokas
+          sex: M
+        - name: Steponas
+          sex: M
+      08-17:
+        - name: Hiacintas
+          sex: M
+        - name: Jacintas
+          sex: M
+        - name: Jackus
+          sex: M
+        - name: Mažvilė
+          sex: F
+        - name: Saulenis
+          sex: M
+      08-18:
+        - name: Gendvilė
+          sex: F
+        - name: Ilona
+          sex: F
+        - name: Mantautas
+          sex: M
+      08-19:
+        - name: Argaudas
+          sex: M
+        - name: Balys
+          sex: M
+        - name: Boleslovas
+          sex: M
+        - name: Tolvina
+          sex: F
+      08-20:
+        - name: Bernardas
+          sex: M
+        - name: Neringa
+          sex: F
+        - name: Tolvinas
+          sex: M
+      08-21:
+        - name: Gaudvydas
+          sex: M
+        - name: Joana
+          sex: F
+        - name: Kazimiera
+          sex: F
+        - name: Linda
+          sex: F
+        - name: Medeinė
+          sex: F
+        - name: Pijus
+          sex: M
+      08-22:
+        - name: Ipolitas
+          sex: M
+        - name: Karijotas
+          sex: M
+        - name: Rimantė
+          sex: F
+        - name: Siga
+          sex: F
+        - name: Sigita
+          sex: F
+        - name: Zigfridas
+          sex: M
+      08-23:
+        - name: Girmantas
+          sex: M
+        - name: Pilypas
+          sex: M
+        - name: Tautgailė
+          sex: F
+      08-24:
+        - name: Baltramiejus
+          sex: M
+        - name: Rasuolė
+          sex: F
+        - name: Viešvilas
+          sex: M
+      08-25:
+        - name: Liucilė
+          sex: F
+        - name: Liudas
+          sex: M
+        - name: Liudvikas
+          sex: M
+        - name: Mangailas
+          sex: M
+      08-26:
+        - name: Aleksandras
+          sex: M
+        - name: Algintė
+          sex: F
+        - name: Gailutis
+          sex: M
+        - name: Zefirinas
+          sex: M
+      08-27:
+        - name: Aušrinė
+          sex: F
+        - name: Cezarijus
+          sex: M
+        - name: Tolvydas
+          sex: M
+      08-28:
+        - name: Augustina
+          sex: F
+        - name: Steigvilė
+          sex: F
+        - name: Tarvilas
+          sex: M
+      08-29:
+        - name: Barvydas
+          sex: M
+        - name: Beatričė
+          sex: F
+        - name: Gaudvydė
+          sex: F
+        - name: Sabina
+          sex: F
+      08-30:
+        - name: Adauktas
+          sex: M
+        - name: Augūna
+          sex: F
+        - name: Gaudencija
+          sex: F
+        - name: Joris
+          sex: M
+        - name: Kintenis
+          sex: M
+      08-31:
+        - name: Raimondas
+          sex: M
+        - name: Raimunda
+          sex: F
+        - name: Raimundas
+          sex: M
+        - name: Vilmantas
+          sex: M
+        - name: Vilmantė
+          sex: F
+      09-01:
+        - name: Egidijus
+          sex: M
+        - name: Gytautas
+          sex: M
+        - name: Gytis
+          sex: M
+        - name: Verena
+          sex: F
+      09-02:
+        - name: Ingrida
+          sex: F
+        - name: Protenis
+          sex: M
+        - name: Steponas
+          sex: M
+        - name: Vilgaudė
+          sex: F
+      09-03:
+        - name: Berta
+          sex: F
+        - name: Bronislava
+          sex: F
+        - name: Bronislovas
+          sex: M
+        - name: Mirga
+          sex: F
+        - name: Sirtautas
+          sex: M
+      09-04:
+        - name: Germantė
+          sex: F
+        - name: Germina
+          sex: F
+        - name: Girstautas
+          sex: M
+        - name: Rozalija
+          sex: F
+        - name: Rožė
+          sex: F
+      09-05:
+        - name: Dingailė
+          sex: F
+        - name: Erdenis
+          sex: M
+        - name: Justina
+          sex: F
+        - name: Stanislava
+          sex: F
+        - name: Stasė
+          sex: F
+      09-06:
+        - name: Beata
+          sex: F
+        - name: Faustas
+          sex: M
+        - name: Tautenė
+          sex: F
+        - name: Vaištautas
+          sex: M
+      09-07:
+        - name: Bartas
+          sex: M
+        - name: Bartė
+          sex: F
+        - name: Klodas
+          sex: M
+        - name: Klodoaldas
+          sex: M
+        - name: Palmyra
+          sex: F
+        - name: Pulcherija
+          sex: F
+        - name: Regina
+          sex: F
+      09-08:
+        - name: Adrijonas
+          sex: M
+        - name: Daumantė
+          sex: F
+        - name: Klementina
+          sex: F
+        - name: Liaugaudas
+          sex: M
+        - name: Marija
+          sex: F
+      09-09:
+        - name: Argintas
+          sex: M
+        - name: Ramutė
+          sex: F
+        - name: Serapina
+          sex: F
+        - name: Sergijus
+          sex: M
+        - name: Sonata
+          sex: F
+      09-10:
+        - name: Konstancija
+          sex: F
+        - name: Mikalojus
+          sex: M
+        - name: Tautgirdas
+          sex: M
+      09-11:
+        - name: Augantas
+          sex: M
+        - name: Gytautė
+          sex: F
+        - name: Helga
+          sex: F
+        - name: Hiacintas
+          sex: M
+        - name: Jacintas
+          sex: M
+      09-12:
+        - name: Gvidas
+          sex: M
+        - name: Marija
+          sex: F
+        - name: Tolvaldas
+          sex: M
+        - name: Vaidmantė
+          sex: F
+      09-13:
+        - name: Barmantas
+          sex: M
+        - name: Barvydė
+          sex: F
+      09-14:
+        - name: Eisvina
+          sex: F
+        - name: Eisvinas
+          sex: M
+        - name: Krescencijus
+          sex: M
+        - name: Sanija
+          sex: F
+        - name: Sanita
+          sex: F
+        - name: Santa
+          sex: F
+      09-15:
+        - name: Nikodemas
+          sex: M
+        - name: Vismantas
+          sex: M
+      09-16:
+        - name: Edita
+          sex: F
+        - name: Eufemija
+          sex: F
+        - name: Jogintė
+          sex: F
+        - name: Kamilė
+          sex: F
+        - name: Liudmila
+          sex: F
+        - name: Rimgaudas
+          sex: M
+      09-17:
+        - name: Pranas
+          sex: M
+        - name: Pranciškus
+          sex: M
+        - name: Sintautas
+          sex: M
+        - name: Sintautė
+          sex: F
+      09-18:
+        - name: Galmantė
+          sex: F
+        - name: Mingailas
+          sex: M
+        - name: Stefa
+          sex: F
+        - name: Stefanija
+          sex: F
+      09-19:
+        - name: Girvinas
+          sex: M
+        - name: Vilė
+          sex: F
+        - name: Vilhelmina
+          sex: F
+        - name: Vytė
+          sex: F
+      09-20:
+        - name: Eustachijus
+          sex: M
+        - name: Fausta
+          sex: F
+        - name: Tautgirdė
+          sex: F
+        - name: Vainora
+          sex: F
+      09-21:
+        - name: Mantvilas
+          sex: M
+        - name: Matas
+          sex: M
+        - name: Viskintė
+          sex: F
+      09-22:
+        - name: Mauricijus
+          sex: M
+        - name: Tarvinas
+          sex: M
+        - name: Tomas
+          sex: M
+        - name: Virmantė
+          sex: F
+      09-23:
+        - name: Galintas
+          sex: M
+        - name: Galintė
+          sex: F
+        - name: Lina
+          sex: F
+        - name: Linas
+          sex: M
+        - name: Teklė
+          sex: F
+      09-24:
+        - name: Gedvinas
+          sex: M
+        - name: Gedvinė
+          sex: F
+        - name: Gerardas
+          sex: M
+      09-25:
+        - name: Aurelija
+          sex: F
+        - name: Kleopas
+          sex: M
+        - name: Ramvydė
+          sex: F
+        - name: Vaigintas
+          sex: M
+        - name: Vladislovas
+          sex: M
+      09-26:
+        - name: Damijonas
+          sex: M
+        - name: Gražina
+          sex: F
+        - name: Justė
+          sex: F
+        - name: Justina
+          sex: F
+        - name: Kipras
+          sex: M
+        - name: Vydenis
+          sex: M
+      09-27:
+        - name: Adalbertas
+          sex: M
+        - name: Daugilė
+          sex: F
+        - name: Kovaldas
+          sex: M
+      09-28:
+        - name: Lana
+          sex: F
+        - name: Svetlana
+          sex: F
+        - name: Tautvydas
+          sex: M
+        - name: Vacys
+          sex: M
+        - name: Vaclovas
+          sex: M
+        - name: Vientautė
+          sex: F
+      09-29:
+        - name: Kęsgailas
+          sex: M
+        - name: Kęsgailė
+          sex: F
+        - name: Michalina
+          sex: F
+        - name: Mykolas
+          sex: M
+        - name: Rapolas
+          sex: M
+      09-30:
+        - name: Jeronimas
+          sex: M
+        - name: Sofija
+          sex: F
+        - name: Žymantas
+          sex: M
+      10-01:
+        - name: Benigna
+          sex: F
+        - name: Mantas
+          sex: M
+        - name: Mintė
+          sex: F
+        - name: Remigijus
+          sex: M
+      10-02:
+        - name: Eidvilas
+          sex: M
+        - name: Getautė
+          sex: F
+        - name: Modestas
+          sex: M
+      10-03:
+        - name: Alanta
+          sex: F
+        - name: Evaldas
+          sex: M
+        - name: Milgintas
+          sex: M
+        - name: Teresė
+          sex: F
+      10-04:
+        - name: Eivydė
+          sex: F
+        - name: Mąstautas
+          sex: M
+        - name: Pranciškus
+          sex: M
+      10-05:
+        - name: Donata
+          sex: F
+        - name: Galė
+          sex: F
+        - name: Gilda
+          sex: F
+        - name: Palemonas
+          sex: M
+      10-06:
+        - name: Brunonas
+          sex: M
+        - name: Budvydas
+          sex: M
+        - name: Vytenė
+          sex: F
+      10-07:
+        - name: Butrimas
+          sex: M
+        - name: Eivina
+          sex: F
+        - name: Justina
+          sex: F
+        - name: Morkus
+          sex: M
+        - name: Renatas
+          sex: M
+      10-08:
+        - name: Aina
+          sex: F
+        - name: Brigita
+          sex: F
+        - name: Daugas
+          sex: M
+        - name: Demetras
+          sex: M
+        - name: Gaivilė
+          sex: F
+      10-09:
+        - name: Dionyzas
+          sex: M
+        - name: Gedėtas
+          sex: M
+        - name: Virgailė
+          sex: F
+      10-10:
+        - name: Butautė
+          sex: F
+        - name: Danielius
+          sex: M
+        - name: Gilvydas
+          sex: M
+      10-11:
+        - name: Daugvydė
+          sex: F
+        - name: Germanas
+          sex: M
+        - name: Rimgaudas
+          sex: M
+        - name: Zina
+          sex: F
+        - name: Zinaida
+          sex: F
+      10-12:
+        - name: Deimintė
+          sex: F
+        - name: Gantas
+          sex: M
+        - name: Rudolfas
+          sex: M
+        - name: Salvinas
+          sex: M
+        - name: Serapinas
+          sex: M
+      10-13:
+        - name: Edgaras
+          sex: M
+        - name: Eduardas
+          sex: M
+        - name: Edvardas
+          sex: M
+        - name: Mintaras
+          sex: M
+        - name: Nortautė
+          sex: F
+      10-14:
+        - name: Fortunata
+          sex: F
+        - name: Kalikstas
+          sex: M
+        - name: Mindaugas
+          sex: M
+        - name: Rimvydė
+          sex: F
+        - name: Vincentas
+          sex: M
+      10-15:
+        - name: Domantė
+          sex: F
+        - name: Leonardas
+          sex: M
+        - name: Teresė
+          sex: F
+      10-16:
+        - name: Ambraziejus
+          sex: M
+        - name: Dovaidas
+          sex: M
+        - name: Dovaidė
+          sex: F
+        - name: Dovaldė
+          sex: F
+        - name: Greta
+          sex: F
+        - name: Gutautas
+          sex: M
+        - name: Jadvyga
+          sex: F
+      10-17:
+        - name: Gytė
+          sex: F
+        - name: Kintautas
+          sex: M
+        - name: Margarita
+          sex: F
+        - name: Marijonas
+          sex: M
+      10-18:
+        - name: Kęsmina
+          sex: F
+        - name: Liubartas
+          sex: M
+        - name: Lukas
+          sex: M
+        - name: Vaiva
+          sex: F
+      10-19:
+        - name: Frida
+          sex: F
+        - name: Geisvilas
+          sex: M
+        - name: Izaokas
+          sex: M
+        - name: Kantrimė
+          sex: F
+        - name: Laura
+          sex: F
+        - name: Povilas
+          sex: M
+      10-20:
+        - name: Adelė
+          sex: F
+        - name: Adelina
+          sex: F
+        - name: Gedas
+          sex: M
+      10-21:
+        - name: Gilanda
+          sex: F
+        - name: Hiliaras
+          sex: M
+        - name: Raitvilas
+          sex: M
+        - name: Uršulė
+          sex: F
+        - name: Vilma
+          sex: F
+      10-22:
+        - name: Aliodija
+          sex: F
+        - name: Mingedė
+          sex: F
+        - name: Severinas
+          sex: M
+        - name: Viltaras
+          sex: M
+      10-23:
+        - name: Odilija
+          sex: F
+        - name: Ramvydė
+          sex: F
+        - name: Sanginas
+          sex: M
+      10-24:
+        - name: Daugailas
+          sex: M
+        - name: Gilbertas
+          sex: M
+        - name: Rapolas
+          sex: M
+        - name: Švitrigailė
+          sex: F
+      10-25:
+        - name: Darija
+          sex: F
+        - name: Inga
+          sex: F
+        - name: Krizantas
+          sex: M
+        - name: Krizas
+          sex: M
+        - name: Švitrigaila
+          sex: M
+        - name: Vaigedė
+          sex: F
+      10-26:
+        - name: Evaristas
+          sex: M
+        - name: Liaudginas
+          sex: M
+        - name: Mingintė
+          sex: F
+        - name: Vita
+          sex: F
+      10-27:
+        - name: Ramojus
+          sex: M
+        - name: Sabina
+          sex: F
+        - name: Tautmilė
+          sex: F
+        - name: Vincentas
+          sex: M
+      10-28:
+        - name: Gaudrimas
+          sex: M
+        - name: Judas
+          sex: M
+        - name: Tadas
+          sex: M
+      10-29:
+        - name: Ermelinda
+          sex: F
+        - name: Gelgaudas
+          sex: M
+        - name: Narcizas
+          sex: M
+        - name: Tolvydė
+          sex: F
+        - name: Violeta
+          sex: F
+        - name: Žaimantas
+          sex: M
+      10-30:
+        - name: Darata
+          sex: F
+        - name: Edmundas
+          sex: M
+        - name: Skirgaila
+          sex: M
+        - name: Skirvydė
+          sex: F
+        - name: Volfas
+          sex: M
+        - name: Volfgangas
+          sex: M
+      10-31:
+        - name: Alfonsas
+          sex: M
+        - name: Liucilė
+          sex: F
+        - name: Tanvilė
+          sex: F
+        - name: Vygandas
+          sex: M
+      11-01:
+        - name: Andrius
+          sex: M
+        - name: Milvydė
+          sex: F
+        - name: Žygaudas
+          sex: M
+      11-02:
+        - name: Gedartas
+          sex: M
+        - name: Valys
+          sex: M
+      11-03:
+        - name: Hubertas
+          sex: M
+        - name: Norvainė
+          sex: F
+        - name: Silvija
+          sex: F
+        - name: Vidmantė
+          sex: F
+      11-04:
+        - name: Eibartas
+          sex: M
+        - name: Karolis
+          sex: M
+        - name: Modesta
+          sex: F
+        - name: Vaidmina
+          sex: F
+        - name: Vitalijus
+          sex: M
+      11-05:
+        - name: Audangas
+          sex: M
+        - name: Elžbieta
+          sex: F
+        - name: Florijonas
+          sex: M
+        - name: Gedvydė
+          sex: F
+      11-06:
+        - name: Ašmantas
+          sex: M
+        - name: Leonardas
+          sex: M
+        - name: Melanijus
+          sex: M
+        - name: Vygaudė
+          sex: F
+      11-07:
+        - name: Ernestas
+          sex: M
+        - name: Gotautė
+          sex: F
+        - name: Karina
+          sex: F
+        - name: Sirtautas
+          sex: M
+      11-08:
+        - name: Domantė
+          sex: F
+        - name: Gotfridas
+          sex: M
+        - name: Severijonas
+          sex: M
+        - name: Severinas
+          sex: M
+        - name: Svirbutas
+          sex: M
+        - name: Viktorinas
+          sex: M
+      11-09:
+        - name: Dargintas
+          sex: M
+        - name: Estela
+          sex: F
+        - name: Skirtautė
+          sex: F
+        - name: Teodoras
+          sex: M
+      11-10:
+        - name: Andrius
+          sex: M
+        - name: Leonas
+          sex: M
+        - name: Vaišviltas
+          sex: M
+      11-11:
+        - name: Anastazija
+          sex: F
+        - name: Martynas
+          sex: M
+        - name: Milvydė
+          sex: F
+        - name: Nastė
+          sex: F
+        - name: Vygintas
+          sex: M
+        - name: Vygirtė
+          sex: F
+      11-12:
+        - name: Juozapotas
+          sex: M
+        - name: Kristinas
+          sex: M
+        - name: Renata
+          sex: F
+      11-13:
+        - name: Arkadijus
+          sex: M
+        - name: Eirimė
+          sex: F
+        - name: Norvydas
+          sex: M
+      11-14:
+        - name: Emilis
+          sex: M
+        - name: Judita
+          sex: F
+        - name: Ramantas
+          sex: M
+        - name: Saulenė
+          sex: F
+      11-15:
+        - name: Albertas
+          sex: M
+        - name: Leopoldas
+          sex: M
+        - name: Vaidilas
+          sex: M
+        - name: Žadvydė
+          sex: F
+      11-16:
+        - name: Edmundas
+          sex: M
+        - name: Gerdvilė
+          sex: F
+        - name: Gertrūda
+          sex: F
+        - name: Vaišvydas
+          sex: M
+      11-17:
+        - name: Getautas
+          sex: M
+        - name: Gilvilė
+          sex: F
+        - name: Viktorija
+          sex: F
+      11-18:
+        - name: Ginvydas
+          sex: M
+        - name: Ginvydė
+          sex: F
+        - name: Otas
+          sex: M
+        - name: Otonas
+          sex: M
+        - name: Romanas
+          sex: M
+      11-19:
+        - name: Dainius
+          sex: M
+        - name: Matilda
+          sex: F
+        - name: Rimgaudė
+          sex: F
+      11-20:
+        - name: Feliksas
+          sex: M
+        - name: Jovydas
+          sex: M
+        - name: Vaidvilė
+          sex: F
+      11-21:
+        - name: Alberta
+          sex: F
+        - name: Eibartė
+          sex: F
+        - name: Gomantas
+          sex: M
+        - name: Honorijus
+          sex: M
+      11-22:
+        - name: Cecilija
+          sex: F
+        - name: Cilė
+          sex: F
+        - name: Dargintė
+          sex: F
+        - name: Steigintas
+          sex: M
+        - name: Suvainė
+          sex: F
+      11-23:
+        - name: Adelė
+          sex: F
+        - name: Doviltas
+          sex: M
+        - name: Klemensas
+          sex: M
+        - name: Kolumbanas
+          sex: M
+        - name: Kolumbas
+          sex: M
+        - name: Liubartė
+          sex: F
+      11-24:
+        - name: Mantvinas
+          sex: M
+        - name: Žybartas
+          sex: M
+      11-25:
+        - name: Germilė
+          sex: F
+        - name: Kotryna
+          sex: F
+        - name: Santautas
+          sex: M
+      11-26:
+        - name: Dobilas
+          sex: M
+        - name: Silvestras
+          sex: M
+        - name: Vygantė
+          sex: F
+      11-27:
+        - name: Girvydė
+          sex: F
+        - name: Maksimas
+          sex: M
+        - name: Skomantas
+          sex: M
+        - name: Virgilijus
+          sex: M
+      11-28:
+        - name: Rimgaudas
+          sex: M
+        - name: Vakarė
+          sex: F
+      11-29:
+        - name: Butvydė
+          sex: F
+        - name: Daujotas
+          sex: M
+        - name: Saturnas
+          sex: M
+        - name: Saturninas
+          sex: M
+      11-30:
+        - name: Andriejus
+          sex: M
+        - name: Andrius
+          sex: M
+        - name: Dovainė
+          sex: F
+        - name: Saugirdas
+          sex: M
+      12-01:
+        - name: Algmina
+          sex: F
+        - name: Butigeidas
+          sex: M
+        - name: Eligijus
+          sex: M
+        - name: Natalija
+          sex: F
+      12-02:
+        - name: Aurelija
+          sex: F
+        - name: Milmantė
+          sex: F
+        - name: Paulina
+          sex: F
+        - name: Svirgailas
+          sex: M
+      12-03:
+        - name: Audinga
+          sex: F
+        - name: Gailintas
+          sex: M
+        - name: Ksaveras
+          sex: M
+      12-04:
+        - name: Barbora
+          sex: F
+        - name: Liugailė
+          sex: F
+        - name: Osmundas
+          sex: M
+        - name: Vainotas
+          sex: M
+      12-05:
+        - name: Eimintas
+          sex: M
+        - name: Gratas
+          sex: M
+      12-06:
+        - name: Bilmantas
+          sex: M
+        - name: Mikalojus
+          sex: M
+        - name: Norvydė
+          sex: F
+      12-07:
+        - name: Ašmantas
+          sex: M
+        - name: Ašmantė
+          sex: F
+        - name: Leonarda
+          sex: F
+        - name: Leonardas
+          sex: M
+      12-08:
+        - name: Gedimina
+          sex: F
+        - name: Gedminas
+          sex: M
+        - name: Vaidgina
+          sex: F
+        - name: Zenonas
+          sex: M
+      12-09:
+        - name: Gedenė
+          sex: F
+        - name: Leokadija
+          sex: F
+        - name: Vakaris
+          sex: M
+        - name: Valerija
+          sex: F
+      12-10:
+        - name: Eidimtas
+          sex: M
+        - name: Ilma
+          sex: F
+        - name: Loreta
+          sex: F
+      12-11:
+        - name: Aistis
+          sex: M
+        - name: Dovydas
+          sex: M
+      12-12:
+        - name: Dagmara
+          sex: F
+        - name: Gaiva
+          sex: F
+        - name: Gilmina
+          sex: F
+        - name: Gilminas
+          sex: M
+        - name: Vaingeda
+          sex: F
+      12-13:
+        - name: Eiviltė
+          sex: F
+        - name: Kastautas
+          sex: M
+        - name: Kastytis
+          sex: M
+        - name: Liucija
+          sex: F
+        - name: Otilija
+          sex: F
+      12-14:
+        - name: Alfredas
+          sex: M
+        - name: Kintvilė
+          sex: F
+        - name: Tarvainas
+          sex: M
+      12-15:
+        - name: Gaudenė
+          sex: F
+        - name: Gaudenis
+          sex: M
+        - name: Justas
+          sex: M
+        - name: Kristijona
+          sex: F
+        - name: Kristijonas
+          sex: M
+      12-16:
+        - name: Albina
+          sex: F
+        - name: Algina
+          sex: F
+        - name: Alina
+          sex: F
+        - name: Audronė
+          sex: F
+        - name: Vygaudas
+          sex: M
+      12-17:
+        - name: Drovydė
+          sex: F
+        - name: Jolanta
+          sex: F
+        - name: Mantgailas
+          sex: M
+        - name: Olimpija
+          sex: F
+      12-18:
+        - name: Eivilė
+          sex: F
+        - name: Gracijonas
+          sex: M
+      12-19:
+        - name: Darijus
+          sex: M
+        - name: Gerdvilas
+          sex: M
+        - name: Rimantė
+          sex: F
+      12-20:
+        - name: Daugardas
+          sex: M
+        - name: Gražvilė
+          sex: F
+        - name: Teofilis
+          sex: M
+      12-21:
+        - name: Girenė
+          sex: F
+        - name: Tomas
+          sex: M
+      12-22:
+        - name: Gedvydas
+          sex: M
+        - name: Ksavera
+          sex: F
+        - name: Zenonas
+          sex: M
+      12-23:
+        - name: Mina
+          sex: F
+        - name: Veliuona
+          sex: F
+        - name: Viktorija
+          sex: F
+        - name: Vilbutas
+          sex: M
+      12-24:
+        - name: Adomas
+          sex: M
+        - name: Ieva
+          sex: F
+      12-25:
+        - name: Eugenija
+          sex: F
+        - name: Genė
+          sex: F
+        - name: Gražvydas
+          sex: M
+        - name: Sanrimė
+          sex: F
+      12-26:
+        - name: Gaudilė
+          sex: F
+        - name: Gindvilė
+          sex: F
+        - name: Steponas
+          sex: M
+      12-27:
+        - name: Dautartas
+          sex: M
+        - name: Fabijolė
+          sex: F
+        - name: Gedvinė
+          sex: F
+      12-28:
+        - name: Ema
+          sex: F
+        - name: Ingeborga
+          sex: F
+        - name: Irvita
+          sex: F
+        - name: Kamilė
+          sex: F
+        - name: Kantvilas
+          sex: M
+        - name: Vaidilutė
+          sex: F
+      12-29:
+        - name: Gaja
+          sex: F
+        - name: Gentvainas
+          sex: M
+        - name: Teofilė
+          sex: F
+        - name: Tomas
+          sex: M
+      12-30:
+        - name: Dovydas
+          sex: M
+        - name: Gražvilas
+          sex: M
+        - name: Sabinas
+          sex: M
+      12-31:
+        - name: Melanija
+          sex: F
+        - name: Mingailė
+          sex: F
+        - name: Silvestras
+          sex: M
