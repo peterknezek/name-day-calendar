@@ -42,7 +42,7 @@ If you are missing name days from your country please consider [CONTRIBUTING](ht
 
 - **GR**: Ελλάδα (388 names)
 
-- **HR**: Hrvatska (not yet)
+- **HR**: Hrvatska (592 names)
 
 - **HU**: Magyarország (487 names)
 
