@@ -1,0 +1,20 @@
+// Loads the built package with Node, as its users do, through both entry points
+import assert from 'node:assert/strict';
+import { createRequire } from 'node:module';
+
+const require = createRequire(import.meta.url);
+const cjs = require('../dist/index.cjs');
+const esm = await import('../dist/index.mjs');
+
+// Some names in data/countries are stored decomposed (e.g. 'a' + U+0301), so compare them normalized
+const names = async (result) => (await result)?.map((name) => name.normalize('NFC'));
+
+for (const [format, lib] of Object.entries({ cjs, esm })) {
+  assert.deepEqual(await names(lib.getNameOnDate('6-24', { lang: 'SK' })), ['Ján'], `${format}: getNameOnDate`);
+  assert.deepEqual(
+    await names(lib.getNameOnDate(new Date(2026, 5, 24), { lang: 'CZ' })),
+    ['Jan'],
+    `${format}: Date input`,
+  );
+  console.log(`${format}: OK`);
+}

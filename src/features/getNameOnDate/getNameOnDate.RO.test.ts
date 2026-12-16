@@ -1,4 +1,4 @@
-import { describe, expect, test } from 'vitest';
+import { describe, expect, test } from 'bun:test';
 
 import namedays_ro_f from '../../data/11/f/RO.json';
 import namedays_ro_m from '../../data/11/m/RO.json';

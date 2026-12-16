@@ -2,9 +2,44 @@
 
 _Date: 2026-12-16 · Bun 1.4.4 vs Node 22 (`.nvmrc` pins v22.12.0)_
 
+## Decision (update)
+
+**Migrated to Bun + TypeScript 7, following the setup already used in
+[mocks-to-playwright](https://github.com/peterknezek/mocks-to-playwright).** Keeping both repos on one toolchain
+outweighs the small-gains argument below. Switching ESLint to oxlint also removes the typescript-eslint / TS 7 blocker,
+so the side-by-side TS 6 setup described further down is not needed.
+
+| Before                                              | After                                                                                                                       |
+| --------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| npm, `package-lock.json`, `.nvmrc`                  | Bun 1.4.4, `bun.lock`, `.bun-version`                                                                                       |
+| TypeScript 5.9, `tsc` compile step for `scripts/`   | TypeScript 7; `bun check` type-checks, `tsc` 7 only emits `.d.ts` (`tsconfig.build.json`); Bun runs `scripts/*.ts` directly |
+| ESLint + typescript-eslint + simple-import-sort     | `oxlint --type-aware --deny-warnings` (`oxlint-tsgolint`)                                                                   |
+| Prettier (`.prettierrc`)                            | `bun fmt` (same options in `bunfig.toml` `[fmt]`)                                                                           |
+| Vitest + `@vitest/coverage-v8`                      | `bun test --coverage` (`import … from 'bun:test'`)                                                                          |
+| esbuild                                             | `Bun.build` in `scripts/build.mts` (still dual `index.cjs` + `index.mjs`)                                                   |
+| `setup-node`, `npm ci`, semantic-release npm plugin | `setup-bun` + Node 24, `bun publish` via `@semantic-release/exec`                                                           |
+
+What still runs on Node: CI loads `dist/` with Node through both entry points (`bun run test:node`), because the
+package's users run it on Node.
+
+Changes visible to consumers:
+
+- The CJS bundle is no longer down-levelled to ES2016. Like the ESM bundle, it now contains modern syntax (`async`, `?.`, `??`),
+  so very old runtimes such as Node < 14 or legacy browsers are no longer supported.
+- `.d.ts` files for tests are no longer published. Type declarations only differ in quote style.
+
+Things we gave up:
+
+- The `simple-import-sort` rule and the ESLint `strict`/`stylistic` presets. oxlint runs its default rules plus the type-aware ones.
+- Coverage numbers aren't comparable with the old Vitest/v8 figures.
+
+---
+
+The original evaluation follows, for reference.
+
 ## TL;DR
 
-**Recommendation: use Bun as an optional local dev tool, keep Node in CI and for releases.**
+**Original recommendation: use Bun as an optional local dev tool, keep Node in CI and for releases.**
 A full switch is possible and mostly painless, but the gains for this repo are small
 (installs and CI already take seconds), and the package is consumed by Node users, so Node
 has to stay in the loop anyway. The cheapest big win (no `tsc` step for the data script) can
@@ -15,28 +50,28 @@ also be had on Node with a one-line change.
 Everything runs at dev/build time; the published package (`dist/index.cjs`, `dist/index.mjs`)
 has no runtime dependency on Node or Bun.
 
-| Area | Current tool |
-| --- | --- |
-| Package manager | npm + `package-lock.json` |
+| Area            | Current tool                                                                                                         |
+| --------------- | -------------------------------------------------------------------------------------------------------------------- |
+| Package manager | npm + `package-lock.json`                                                                                            |
 | Data generation | `tsc` compiles `scripts/` to JS, then `node scripts/calendarToJson/calendarToJson.js` turns YAML into JSON + loaders |
-| Tests | Vitest 4 + `@vitest/coverage-v8` (25 files, 145 tests) |
-| Lint / format | ESLint 9, Prettier |
-| Bundling | esbuild (ESM es2020 + CJS es2016), `tsc` for `.d.ts` |
-| CI / release | GitHub Actions with `setup-node`, `npm ci`, `npx semantic-release` (npm provenance via OIDC) |
+| Tests           | Vitest 4 + `@vitest/coverage-v8` (25 files, 145 tests)                                                               |
+| Lint / format   | ESLint 9, Prettier                                                                                                   |
+| Bundling        | esbuild (ESM es2020 + CJS es2016), `tsc` for `.d.ts`                                                                 |
+| CI / release    | GitHub Actions with `setup-node`, `npm ci`, `npx semantic-release` (npm provenance via OIDC)                         |
 
 ## Measured in this repo
 
 Run on a clean checkout in a Linux cloud container. Times are wall-clock and indicative only.
 
-| Task | Node / npm | Bun | Notes |
-| --- | --- | --- | --- |
-| Install, cold cache | 2.9 s (`npm ci`) | 3.3 s | Both dominated by network on first run |
-| Install, warm cache | 1.8 s | **0.02 s** | Bun's global cache + hardlinks |
-| Data generation | 1.2 s (`tsc` + `node`) | **0.17 s** (`bun scripts/…/calendarToJson.ts`) | Bun runs the TS directly. Output is byte-identical |
-| Tests, Vitest | 3.1 s | 3.1 s (`bun --bun vitest`) | No gain: Vitest itself is the bottleneck |
-| Tests, native `bun test` | n/a | **0.13 s** | All 145 tests pass **with no changes**; Bun maps `import … from 'vitest'` |
-| Lint | works | works (`bun run lint`) | Same tools underneath |
-| Build (`esbuild` + `tsc`) | works | works (`bun run build`) | Same tools underneath |
+| Task                      | Node / npm             | Bun                                            | Notes                                                                     |
+| ------------------------- | ---------------------- | ---------------------------------------------- | ------------------------------------------------------------------------- |
+| Install, cold cache       | 2.9 s (`npm ci`)       | 3.3 s                                          | Both dominated by network on first run                                    |
+| Install, warm cache       | 1.8 s                  | **0.02 s**                                     | Bun's global cache + hardlinks                                            |
+| Data generation           | 1.2 s (`tsc` + `node`) | **0.17 s** (`bun scripts/…/calendarToJson.ts`) | Bun runs the TS directly. Output is byte-identical                        |
+| Tests, Vitest             | 3.1 s                  | 3.1 s (`bun --bun vitest`)                     | No gain: Vitest itself is the bottleneck                                  |
+| Tests, native `bun test`  | n/a                    | **0.13 s**                                     | All 145 tests pass **with no changes**; Bun maps `import … from 'vitest'` |
+| Lint                      | works                  | works (`bun run lint`)                         | Same tools underneath                                                     |
+| Build (`esbuild` + `tsc`) | works                  | works (`bun run build`)                        | Same tools underneath                                                     |
 
 **Compatibility:** nothing broke. The tests only use `describe`/`it`/`test`/`expect` (no `vi.mock`,
 fake timers, etc.), so they are the easy case for `bun test`.
@@ -103,6 +138,7 @@ type-checks and emits `.d.ts`. I tested the upgrade in a scratch copy and it wor
 
    `npx tsc` still resolves to TS 6 because of a bin-name clash, so the scripts call TS 7 by path. Once
    typescript-eslint supports TS 7 (tracked in typescript-eslint#10940), go back to a plain `"typescript": "^7"`.
+
 2. **Removed compiler options broke `scripts/tsconfig.json`.** `moduleResolution: "node"` (node10) and `baseUrl` are gone.
    I replaced them with `"module": "nodenext"` (still emits CommonJS here, so `__dirname` keeps working), `"target": "es2022"`
    and `"types": ["node"]`.
@@ -118,12 +154,12 @@ This upgrade is separate from the runtime switch and can land first.
 
 ## Suggested options
 
-| Option | Effort | Gain | Risk |
-| --- | --- | --- | --- |
-| **A. Stay on Node; enable native TS for scripts** (fix the constructor, Node 24) | Very low | Removes `tsc` step for scripts | Very low |
-| **B. Bun for local dev only** (`bun install`, `bun test --watch`); CI/release unchanged on Node+npm | Low | Fast local feedback | Two lockfiles unless you ignore `bun.lock`; runner drift |
-| **C. Bun in CI for install/test, Node job kept for compatibility + release** | Medium | Slightly faster CI | Two toolchains in CI, coverage redefinition |
-| **D. Full switch** (bun.lock, `bun test`, drop Vitest) | Medium | Simplest dev stack | Node compatibility no longer tested; release still needs npm |
+| Option                                                                                              | Effort   | Gain                           | Risk                                                         |
+| --------------------------------------------------------------------------------------------------- | -------- | ------------------------------ | ------------------------------------------------------------ |
+| **A. Stay on Node; enable native TS for scripts** (fix the constructor, Node 24)                    | Very low | Removes `tsc` step for scripts | Very low                                                     |
+| **B. Bun for local dev only** (`bun install`, `bun test --watch`); CI/release unchanged on Node+npm | Low      | Fast local feedback            | Two lockfiles unless you ignore `bun.lock`; runner drift     |
+| **C. Bun in CI for install/test, Node job kept for compatibility + release**                        | Medium   | Slightly faster CI             | Two toolchains in CI, coverage redefinition                  |
+| **D. Full switch** (bun.lock, `bun test`, drop Vitest)                                              | Medium   | Simplest dev stack             | Node compatibility no longer tested; release still needs npm |
 
 **Upgrade to TS 7 first (see above), then pick A. Add B if you want faster local tests.** C/D only pay off if the test suite or the
 build grows a lot heavier than today.

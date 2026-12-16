@@ -1,13 +1,19 @@
 {
   "compilerOptions": {
-    "strict": true,
-    "lib": ["ES2022", "DOM"],
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
     "esModuleInterop": true,
-    "outDir": "dist",
-    "declaration": true,
-    "emitDeclarationOnly": true,
-    "resolveJsonModule": true,
+    "strict": true,
     "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "dist",
+    "rootDir": ".",
+    "resolveJsonModule": true,
+    "declaration": true,
+    "lib": ["ES2022", "DOM"],
+    "types": ["node", "bun"]
   },
-  "include": ["src/**/*"],
+  "include": ["src/**/*", "scripts/**/*"],
+  "exclude": ["node_modules"]
 }

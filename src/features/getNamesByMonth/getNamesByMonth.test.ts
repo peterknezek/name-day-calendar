@@ -1,7 +1,7 @@
 import fs from 'fs';
 import mergeWith from 'lodash.mergewith';
 import path from 'path';
-import { describe, expect, test } from 'vitest';
+import { describe, expect, test } from 'bun:test';
 
 import { ECountryCode, type TFileContent } from '../../types';
 import { customizerMergeOfCalendars } from '../../utils';
@@ -20,7 +20,10 @@ const load = (code: ECountryCode, sex: 'f' | 'm'): TFileContent =>
  * Merge calendars without mutating the inputs.
  */
 const merge = (...calendars: TFileContent[]) =>
-  calendars.reduce((acc, curr) => mergeWith(acc, structuredClone(curr), customizerMergeOfCalendars), {});
+  calendars.reduce(
+    (acc, curr) => mergeWith(acc, structuredClone(curr), customizerMergeOfCalendars),
+    {} as TFileContent,
+  );
 
 describe('Feature getNamesByMonth()', () => {
   describe('Should return names', () => {

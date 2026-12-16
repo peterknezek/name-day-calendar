@@ -19,9 +19,10 @@ If you like to add a new country that is not involved. Please check before wiki 
 If you like to add or change data for an existing country please take a look at [Specification for data](https://github.com/peterknezek/name-day-calendar/wiki/Specification-for-data).
 
 1. Create a branch for your changes with the name `fix: ...`
-2. Build the project:
+2. Install [Bun](https://bun.sh) (the version in `.bun-version`) and build the project:
    ```
-   npm run build
+   bun install
+   bun run build
    ```
    It will generate types and JSON files that are used in the package.
 3. Test your code or data

@@ -9,25 +9,15 @@
     "/dist"
   ],
   "scripts": {
-    "prebuild": "rm -rf dist",
-    "build": "npm run build:data && npm run build:declarations && npm run build:esm && npm run build:cjs",
-    "build:declarations": "tsc",
-    "build:esm": "esbuild src/index.ts --outfile=dist/index.mjs --format=esm --bundle --target=es2020 --sourcemap --minify",
-    "build:cjs": "esbuild src/index.ts --outfile=dist/index.cjs --format=cjs --bundle --target=es2016 --sourcemap --analyze",
-    "prebuild:data": "npm run scripts:build",
-    "build:data": "node scripts/calendarToJson/calendarToJson.js",
-    "postbuild:data": "prettier --check --write \"src/loaders.generated.ts\"",
-    "pretest": "npm run build:data",
-    "test": "vitest run --coverage",
-    "test:ci": "vitest run --coverage",
-    "prelint": "npm run build:data && npm run build:declarations",
-    "lint": "eslint \"src/**/*.{js,ts,tsx}\"",
-    "lint:fix": "eslint \"src/**/*.{js,ts,tsx}\" --fix",
-    "format": "prettier --write \"(src|scripts)/**/*.ts\"",
-    "dev": "vitest --watch",
-    "scripts:dev": "tsc --project scripts/tsconfig.json --watch",
-    "scripts:build": "tsc --build scripts/tsconfig.json",
-    "scripts:start": "node scripts/calendarToJson/calendarToJson.js"
+    "build": "bun run build:data && bun scripts/build.mts",
+    "build:data": "bun scripts/calendarToJson/calendarToJson.ts",
+    "test": "bun run build:data && bun test --coverage",
+    "test:ci": "bun run build:data && bun test --coverage",
+    "lint": "bun run build:data && bun check && oxlint --type-aware --deny-warnings src scripts",
+    "format": "bun fmt",
+    "format:check": "bun fmt --check",
+    "dev": "bun test --watch",
+    "test:node": "node scripts/testBuildOnNode.mjs"
   },
   "repository": {
     "type": "git",
@@ -46,27 +36,32 @@
     "typescript"
   ],
   "devDependencies": {
-    "@eslint/js": "^9.39.5",
+    "@types/bun": "^1.4.4",
     "@types/js-yaml": "^4.0.9",
     "@types/lodash.mergewith": "^4.6.9",
-    "@types/node": "^24.19.4",
-    "@vitest/coverage-v8": "^4.1.12",
-    "esbuild": "^0.28.2",
-    "eslint": "^9.39.5",
-    "eslint-config-prettier": "^10.2.0",
-    "eslint-plugin-prettier": "^5.5.7",
-    "eslint-plugin-simple-import-sort": "^12.1.1",
     "js-yaml": "^4.3.3",
     "lodash.mergewith": "^4.6.2",
-    "prettier": "^3.10.2",
-    "typescript": "^5.9.3",
-    "typescript-eslint": "^8.75.0",
-    "vitest": "^4.1.12"
+    "oxlint": "^1.89.0",
+    "oxlint-tsgolint": "^7.0.2005",
+    "typescript": "^7.0.2"
   },
   "release": {
     "branches": [
       "main",
       "next"
+    ],
+    "plugins": [
+      "@semantic-release/commit-analyzer",
+      "@semantic-release/release-notes-generator",
+      [
+        "@semantic-release/exec",
+        {
+          "verifyConditionsCmd": "bun pm whoami",
+          "prepareCmd": "bun pm pkg set version=${nextRelease.version}",
+          "publishCmd": "bun publish"
+        }
+      ],
+      "@semantic-release/github"
     ]
   }
 }

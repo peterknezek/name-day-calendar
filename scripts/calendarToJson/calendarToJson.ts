@@ -60,7 +60,7 @@ class CalendarToJson {
         return obj;
       }
       return undefined;
-    } catch (error) {
+    } catch {
       console.error('Error: Some error while parsing .yaml file');
     }
   }

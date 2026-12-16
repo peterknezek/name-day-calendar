@@ -15,7 +15,7 @@ export const customizerMergeOfCalendars = (objValue: string[], srcValue: string[
 export const getDataFromDataResources = async (params: ISearchParams[]): Promise<TFileContent | undefined> => {
   return Promise.all(
     params.map(({ lang, sex, month }) => {
-      return dataLoader({ lang, sex, month });
+      return dataLoader({ lang, sex, month }) ?? Promise.resolve(undefined);
     }),
   ).then((calendars) => {
     return calendars.reduce<TFileContent>((acc, curr) => {
