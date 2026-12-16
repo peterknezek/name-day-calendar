@@ -1,4 +1,4 @@
-import { Day, Month, TStringDate } from '../../../../types';
+import { Day, Month, TStringDate } from '../../../../types/index.js';
 
 export const extractDate = (date: TStringDate | Date): [Month, Day] => {
   if (date instanceof Date) {

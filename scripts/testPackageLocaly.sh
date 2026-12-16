@@ -6,10 +6,10 @@ const_packageName="name-day-calendar"
 const_version="0.0.0"
 
 # Build the package
-npm run build
+bun run build
 
 # Create peckage in the root directory
-npm pack --pack-destination ~
+bun pm pack --destination ~
 
 # Install the package in the test project
 cd $const_testingProjectPath

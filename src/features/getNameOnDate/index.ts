@@ -1,1 +1,1 @@
-export { getNameOnDate } from './getNameOnDate';
+export { getNameOnDate } from './getNameOnDate.js';

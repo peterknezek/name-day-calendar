@@ -12,6 +12,8 @@ Module for providing lists of the official names in a calendar by specific count
 npm install name-day-calendar
 ```
 
+_"name-day-calendar"_ is published as an ES module only and needs Node.js 20.19+ or 22.12+. On those versions CommonJS code can still load it with `require("name-day-calendar")`.
+
 ## Supported Countries
 
 If you are missing name days from your country please consider [CONTRIBUTING](https://github.com/peterknezek/name-day-calendar/blob/main/CONTRIBUTING.md).
@@ -76,7 +78,6 @@ If you are missing name days from your country please consider [CONTRIBUTING](ht
 
 To avoid big bundle size. Data are splited by a country, month, and sex to support the tree shaking.
 
-
 # API
 
 ## `getNameOnDate`
@@ -86,14 +87,15 @@ To avoid big bundle size. Data are splited by a country, month, and sex to suppo
 Function's parameters:
 
 ```ts
-async function getNameOnDate (
+async function getNameOnDate(
   date: `${Month}-${Day}` | Date,
   options?: {
     lang?: CountryCode; // e.g. 'SK', 'CZ', 'PL' (see Supported Countries)
     sex?: 'male' | 'female';
-  }
-)
+  },
+);
 ```
+
 Examples:
 
 ```ts
@@ -137,21 +139,20 @@ Response:
 Function parameters:
 
 ```ts
-async function getNameOnDate (
-  options: {
-    month: number; // 1-12 
-    lang?: CountryCode; // e.g. 'SK', 'CZ', 'PL' (see Supported Countries)
-    sex?: 'male' | 'female';
-  }
-)
+async function getNamesByMonth(options: {
+  month: number; // 1-12
+  lang?: CountryCode; // e.g. 'SK', 'CZ', 'PL' (see Supported Countries)
+  sex?: 'male' | 'female';
+});
 ```
+
 Examples:
 
 ```ts
 import { getNamesByMonth } from 'name-day-calendar';
 
 // get all names for a specific month
-const names = await getNamesByMonth({month: 6});
+const names = await getNamesByMonth({ month: 6 });
 
 // get all names for a specific month, but just for Slovakia
 const names = await getNamesByMonth({ month: 6, lang: 'SK' });

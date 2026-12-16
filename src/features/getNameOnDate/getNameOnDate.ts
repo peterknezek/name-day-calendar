@@ -1,6 +1,6 @@
-import type { ISearchParams, Optional, TStringDate } from '../../types';
-import { defineDataLoaderParams, getDataFromDataResources } from '../../utils';
-import { extractDate } from './utils';
+import type { ISearchParams, Optional, TStringDate } from '../../types/index.js';
+import { defineDataLoaderParams, getDataFromDataResources } from '../../utils/index.js';
+import { extractDate } from './utils/index.js';
 
 function processChain() {
   return {

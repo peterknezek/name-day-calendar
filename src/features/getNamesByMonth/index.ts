@@ -1,1 +1,1 @@
-export * from './getNamesByMonth';
+export * from './getNamesByMonth.js';

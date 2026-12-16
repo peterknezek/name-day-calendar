@@ -1,8 +1,8 @@
-import { describe, expect, test } from 'vitest';
+import { describe, expect, test } from 'bun:test';
 
-import namedays_be_f from '../../data/7/f/BE.json';
-import namedays_be_m from '../../data/11/m/BE.json';
-import { getNameOnDate } from './getNameOnDate';
+import namedays_be_f from '../../data/7/f/BE.json' with { type: 'json' };
+import namedays_be_m from '../../data/11/m/BE.json' with { type: 'json' };
+import { getNameOnDate } from './getNameOnDate.js';
 
 describe('Should return names for Belgium', () => {
   test('with language only', async () => {

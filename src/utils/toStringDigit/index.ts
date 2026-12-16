@@ -1,1 +1,1 @@
-export * from './toStringDigit';
+export * from './toStringDigit.js';

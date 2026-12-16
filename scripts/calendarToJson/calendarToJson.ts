@@ -2,20 +2,20 @@ import fs from 'fs';
 import jsyaml from 'js-yaml';
 import path from 'path';
 
-import type { DataArray, NamedayObject } from './types';
+import type { DataArray, NamedayObject } from './types.js';
 
 const upToRoot = '../..';
 const config = {
-  dirname: path.resolve(__dirname, upToRoot, 'data'),
-  countries: path.resolve(__dirname, upToRoot, 'data', 'countries'),
+  dirname: path.resolve(import.meta.dirname, upToRoot, 'data'),
+  countries: path.resolve(import.meta.dirname, upToRoot, 'data', 'countries'),
   types: {
-    countryCodes: path.resolve(__dirname, upToRoot, 'src', 'types', 'generated'),
+    countryCodes: path.resolve(import.meta.dirname, upToRoot, 'src', 'types', 'generated'),
   },
   data: {
-    export: path.resolve(__dirname, upToRoot, 'src', 'data'),
+    export: path.resolve(import.meta.dirname, upToRoot, 'src', 'data'),
   },
   loaders: {
-    exportPath: path.resolve(__dirname, upToRoot, 'src'),
+    exportPath: path.resolve(import.meta.dirname, upToRoot, 'src'),
   },
 };
 
@@ -60,7 +60,7 @@ class CalendarToJson {
         return obj;
       }
       return undefined;
-    } catch (error) {
+    } catch {
       console.error('Error: Some error while parsing .yaml file');
     }
   }
@@ -129,7 +129,7 @@ class CalendarToJson {
         `export enum ECountryCode {\n${this.countryCodes.map((code) => `  ${code} = '${code}',`).join('\n')}\n}\n`,
       'utf8',
     );
-    fs.writeFileSync(path.resolve(config.types.countryCodes, 'index.ts'), `export * from './countryCode';\n`);
+    fs.writeFileSync(path.resolve(config.types.countryCodes, 'index.ts'), `export * from './countryCode.js';\n`);
   }
 
   /**
@@ -146,7 +146,7 @@ class CalendarToJson {
   private generateLoaders() {
     fs.writeFileSync(
       path.resolve(config.loaders.exportPath, 'loaders.generated.ts'),
-      `import type { ISearchParams, TFileContent } from './types';
+      `import type { ISearchParams, TFileContent } from './types/index.js';
 
       export const dataLoader = (options: ISearchParams) => {
         ${this.countryCodes
@@ -157,7 +157,7 @@ class CalendarToJson {
                 return `if (options.sex === ${sex === 'f' ? `'female'` : `'male'`}) {
                 ${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
                   .map((month) => {
-                    return `if (options.month === ${month}) return import('./data/${month}/${sex}/${code}.json').then(data => data.default) as Promise<TFileContent>;`;
+                    return `if (options.month === ${month}) return import('./data/${month}/${sex}/${code}.json', { with: { type: 'json' } }).then(data => data.default) as Promise<TFileContent>;`;
                   })
                   .join('\n')}
                 }

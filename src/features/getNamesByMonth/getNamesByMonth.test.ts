@@ -1,11 +1,11 @@
 import fs from 'fs';
 import mergeWith from 'lodash.mergewith';
 import path from 'path';
-import { describe, expect, test } from 'vitest';
+import { describe, expect, test } from 'bun:test';
 
-import { ECountryCode, type TFileContent } from '../../types';
-import { customizerMergeOfCalendars } from '../../utils';
-import { getNamesByMonth } from './getNamesByMonth';
+import { ECountryCode, type TFileContent } from '../../types/index.js';
+import { customizerMergeOfCalendars } from '../../utils/index.js';
+import { getNamesByMonth } from './getNamesByMonth.js';
 
 const MONTH = 6;
 const countries = Object.values(ECountryCode);
@@ -14,13 +14,16 @@ const countries = Object.values(ECountryCode);
  * Read a generated data file directly, independently of the data loader.
  */
 const load = (code: ECountryCode, sex: 'f' | 'm'): TFileContent =>
-  JSON.parse(fs.readFileSync(path.resolve(__dirname, '../../data', `${MONTH}`, sex, `${code}.json`), 'utf8'));
+  JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../../data', `${MONTH}`, sex, `${code}.json`), 'utf8'));
 
 /**
  * Merge calendars without mutating the inputs.
  */
 const merge = (...calendars: TFileContent[]) =>
-  calendars.reduce((acc, curr) => mergeWith(acc, structuredClone(curr), customizerMergeOfCalendars), {});
+  calendars.reduce(
+    (acc, curr) => mergeWith(acc, structuredClone(curr), customizerMergeOfCalendars),
+    {} as TFileContent,
+  );
 
 describe('Feature getNamesByMonth()', () => {
   describe('Should return names', () => {
