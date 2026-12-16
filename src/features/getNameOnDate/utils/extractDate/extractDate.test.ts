@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'bun:test';
 
-import { extractDate } from './extractDate';
+import { extractDate } from './extractDate.js';
 
 describe('Util extractDate()', () => {
   it('Should extract date form date format', () => {

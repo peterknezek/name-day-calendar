@@ -1,1 +1,1 @@
-export * from './extractDate';
+export * from './extractDate.js';

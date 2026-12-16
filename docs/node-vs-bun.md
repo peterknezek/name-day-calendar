@@ -16,16 +16,22 @@ so the side-by-side TS 6 setup described further down is not needed.
 | ESLint + typescript-eslint + simple-import-sort     | `oxlint --type-aware --deny-warnings` (`oxlint-tsgolint`)                                                                   |
 | Prettier (`.prettierrc`)                            | `bun fmt` (same options in `bunfig.toml` `[fmt]`)                                                                           |
 | Vitest + `@vitest/coverage-v8`                      | `bun test --coverage` (`import … from 'bun:test'`)                                                                          |
-| esbuild                                             | `Bun.build` in `scripts/build.mts` (still dual `index.cjs` + `index.mjs`)                                                   |
+| esbuild, dual `index.cjs` + `index.mjs`             | `Bun.build` in `scripts/build.ts`, **ESM only** (`dist/index.js`, `"type": "module"`, `exports` map)                        |
 | `setup-node`, `npm ci`, semantic-release npm plugin | `setup-bun` + Node 24, `bun publish` via `@semantic-release/exec`                                                           |
 
-What still runs on Node: CI loads `dist/` with Node through both entry points (`bun run test:node`), because the
-package's users run it on Node.
+What still runs on Node: CI loads `dist/` with Node (`bun run test:node`), both with `import` and with `require()`,
+because the package's users run it on Node.
 
 Changes visible to consumers:
 
-- The CJS bundle is no longer down-levelled to ES2016. Like the ESM bundle, it now contains modern syntax (`async`, `?.`, `??`),
-  so very old runtimes such as Node < 14 or legacy browsers are no longer supported.
+- **CommonJS build dropped: the package is ESM only** and needs Node.js 20.19+ or 22.12+ (`engines`), the same as
+  mocks-to-playwright. On those versions CommonJS code can still `require('name-day-calendar')` (require(esm)).
+  Older Node versions and bundler setups that only read `main`/`module` as CJS are no longer supported. This is a
+  **breaking change** and should be released as a major version.
+- Relative imports in `src/` now carry explicit `.js` extensions and JSON imports carry `with { type: 'json' }`, so
+  the published `.d.ts` files resolve for consumers using `moduleResolution: NodeNext` as well as `Bundler`.
+  This was checked by installing the packed tarball into consumer projects for both ESM and CJS.
+- The bundle uses modern syntax (`async`, `?.`, `??`) and is no longer down-levelled to ES2016.
 - `.d.ts` files for tests are no longer published. Type declarations only differ in quote style.
 
 Things we gave up:

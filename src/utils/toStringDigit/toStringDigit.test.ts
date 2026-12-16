@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'bun:test';
 
-import { toStringDigit } from './toStringDigit';
+import { toStringDigit } from './toStringDigit.js';
 
 describe('Util toStringDigit()', () => {
   it('Should make 01 form 1', () => {

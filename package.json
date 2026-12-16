@@ -2,14 +2,23 @@
   "name": "name-day-calendar",
   "version": "0.0.0",
   "description": "Module for providing lists of the official names in a calendar by specific country. Name by day with additional options (e.g.by sex). Contain names database, handlers, and types for TypeScript.",
-  "main": "dist/index.cjs",
-  "module": "dist/index.mjs",
-  "types": "dist/index.d.ts",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
   "files": [
     "/dist"
   ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
   "scripts": {
-    "build": "bun run build:data && bun scripts/build.mts",
+    "build": "bun run build:data && bun scripts/build.ts",
     "build:data": "bun scripts/calendarToJson/calendarToJson.ts",
     "test": "bun run build:data && bun test --coverage",
     "test:ci": "bun run build:data && bun test --coverage",

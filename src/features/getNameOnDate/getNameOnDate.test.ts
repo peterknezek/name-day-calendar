@@ -1,19 +1,19 @@
 import { describe, expect, test } from 'bun:test';
 
-import namedays_hu_f_3 from '../../data/3/f/HU.json';
-import namedays_hu_m_3 from '../../data/3/m/HU.json';
-import namedays_cz_f from '../../data/6/f/CZ.json';
-import namedays_pl_f from '../../data/6/f/PL.json';
-import namedays_f from '../../data/6/f/SK.json';
-import namedays_cz_m from '../../data/6/m/CZ.json';
-import namedays_pl_m from '../../data/6/m/PL.json';
-import namedays_m from '../../data/6/m/SK.json';
-import namedays_es_f_10 from '../../data/10/f/ES.json';
-import namedays_es_m_10 from '../../data/10/m/ES.json';
-import namedays_at_f_11 from '../../data/11/f/AT.json';
-import namedays_at_m_11 from '../../data/11/m/AT.json';
-import { ECountryCode, type TStringDate } from '../../types';
-import { getNameOnDate } from './getNameOnDate';
+import namedays_hu_f_3 from '../../data/3/f/HU.json' with { type: 'json' };
+import namedays_hu_m_3 from '../../data/3/m/HU.json' with { type: 'json' };
+import namedays_cz_f from '../../data/6/f/CZ.json' with { type: 'json' };
+import namedays_pl_f from '../../data/6/f/PL.json' with { type: 'json' };
+import namedays_f from '../../data/6/f/SK.json' with { type: 'json' };
+import namedays_cz_m from '../../data/6/m/CZ.json' with { type: 'json' };
+import namedays_pl_m from '../../data/6/m/PL.json' with { type: 'json' };
+import namedays_m from '../../data/6/m/SK.json' with { type: 'json' };
+import namedays_es_f_10 from '../../data/10/f/ES.json' with { type: 'json' };
+import namedays_es_m_10 from '../../data/10/m/ES.json' with { type: 'json' };
+import namedays_at_f_11 from '../../data/11/f/AT.json' with { type: 'json' };
+import namedays_at_m_11 from '../../data/11/m/AT.json' with { type: 'json' };
+import { ECountryCode, type TStringDate } from '../../types/index.js';
+import { getNameOnDate } from './getNameOnDate.js';
 
 /**
  * Names of every supported country for a date, in the order the data loader merges them

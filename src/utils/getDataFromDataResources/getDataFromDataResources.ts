@@ -1,7 +1,7 @@
 import mergeWith from 'lodash.mergewith';
 
-import { dataLoader } from '../../loaders.generated';
-import type { ISearchParams, TFileContent } from '../../types';
+import { dataLoader } from '../../loaders.generated.js';
+import type { ISearchParams, TFileContent } from '../../types/index.js';
 
 export const customizerMergeOfCalendars = (objValue: string[], srcValue: string[]) => {
   if (Array.isArray(objValue)) {

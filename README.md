@@ -12,6 +12,8 @@ Module for providing lists of the official names in a calendar by specific count
 npm install name-day-calendar
 ```
 
+_"name-day-calendar"_ is published as an ES module only and needs Node.js 20.19+ or 22.12+. On those versions CommonJS code can still load it with `require("name-day-calendar")`.
+
 ## Supported Countries
 
 If you are missing name days from your country please consider [CONTRIBUTING](https://github.com/peterknezek/name-day-calendar/blob/main/CONTRIBUTING.md).

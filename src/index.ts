@@ -1,2 +1,2 @@
-export { getNameOnDate } from './features';
-export { dataLoader } from './loaders.generated';
+export { getNameOnDate } from './features/index.js';
+export { dataLoader } from './loaders.generated.js';

@@ -1,8 +1,8 @@
 import { describe, expect, test } from 'bun:test';
 
-import namedays_dk_f from '../../data/6/f/DK.json';
-import namedays_dk_m from '../../data/6/m/DK.json';
-import { getNameOnDate } from './getNameOnDate';
+import namedays_dk_f from '../../data/6/f/DK.json' with { type: 'json' };
+import namedays_dk_m from '../../data/6/m/DK.json' with { type: 'json' };
+import { getNameOnDate } from './getNameOnDate.js';
 
 describe('Should return names for Denmark', () => {
   test('with language only', async () => {

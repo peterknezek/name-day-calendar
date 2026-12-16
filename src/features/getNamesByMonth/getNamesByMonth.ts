@@ -1,5 +1,5 @@
-import { ISearchParams, Optional } from '../../types';
-import { defineDataLoaderParams, getDataFromDataResources } from '../../utils';
+import { ISearchParams, Optional } from '../../types/index.js';
+import { defineDataLoaderParams, getDataFromDataResources } from '../../utils/index.js';
 
 function processChain() {
   return {

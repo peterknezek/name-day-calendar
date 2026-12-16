@@ -1,4 +1,4 @@
-import { TStringDate } from './calendar';
+import { TStringDate } from './calendar.js';
 
 export interface DefaultExport<Content> {
   default: Content;

@@ -1,4 +1,4 @@
-import { ECountryCode, ISearchParams, Optional } from '../../types';
+import { ECountryCode, ISearchParams, Optional } from '../../types/index.js';
 
 /**
  * Process object with params to the array of parames where optional values are replaced by all possible values

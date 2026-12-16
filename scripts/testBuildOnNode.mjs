@@ -1,10 +1,10 @@
-// Loads the built package with Node, as its users do, through both entry points
+// Loads the built package with Node, as its users do: imported as ESM, and through require(esm) from CommonJS
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
-const cjs = require('../dist/index.cjs');
-const esm = await import('../dist/index.mjs');
+const esm = await import('../dist/index.js');
+const cjs = require('../dist/index.js');
 
 // Some names in data/countries are stored decomposed (e.g. 'a' + U+0301), so compare them normalized
 const names = async (result) => (await result)?.map((name) => name.normalize('NFC'));

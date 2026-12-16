@@ -1,1 +1,1 @@
-export * from './getDataFromDataResources';
+export * from './getDataFromDataResources.js';

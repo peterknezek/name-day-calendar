@@ -1,5 +1,5 @@
-import type { Month } from './calendar';
-import type { CountryCode } from './generated';
+import type { Month } from './calendar.js';
+import type { CountryCode } from './generated/index.js';
 
 /**
  * Type util for optional properties
