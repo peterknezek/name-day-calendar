@@ -139,7 +139,7 @@ Response:
 Function parameters:
 
 ```ts
-async function getNameOnDate(options: {
+async function getNamesByMonth(options: {
   month: number; // 1-12
   lang?: CountryCode; // e.g. 'SK', 'CZ', 'PL' (see Supported Countries)
   sex?: 'male' | 'female';

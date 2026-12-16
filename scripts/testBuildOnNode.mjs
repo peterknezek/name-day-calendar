@@ -16,5 +16,7 @@ for (const [format, lib] of Object.entries({ cjs, esm })) {
     ['Jan'],
     `${format}: Date input`,
   );
+  const june = await lib.getNamesByMonth({ month: 6, lang: 'SK' });
+  assert.deepEqual((await names(Promise.resolve(june['6-24'])))?.sort(), ['Ján'], `${format}: getNamesByMonth`);
   console.log(`${format}: OK`);
 }
