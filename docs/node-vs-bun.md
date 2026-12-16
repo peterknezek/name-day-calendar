@@ -1,0 +1,106 @@
+# Node → Bun: evaluation for `name-day-calendar`
+
+_Date: 2026-12-16 · Bun 1.4.4 vs Node 22 (`.nvmrc` pins v22.12.0)_
+
+## TL;DR
+
+**Recommendation: use Bun as an optional local dev tool, keep Node in CI and for releases.**
+A full switch is possible and mostly painless, but the gains for this repo are small
+(installs and CI already take seconds), and the package is consumed by Node users, so Node
+has to stay in the loop anyway. The cheapest big win (no `tsc` step for the data script) can
+also be had on Node with a one-line change.
+
+## What this project uses Node for
+
+Everything runs at dev/build time; the published package (`dist/index.cjs`, `dist/index.mjs`)
+has no runtime dependency on Node or Bun.
+
+| Area | Current tool |
+| --- | --- |
+| Package manager | npm + `package-lock.json` |
+| Data generation | `tsc` compiles `scripts/` to JS, then `node scripts/calendarToJson/calendarToJson.js` turns YAML into JSON + loaders |
+| Tests | Vitest 4 + `@vitest/coverage-v8` (25 files, 145 tests) |
+| Lint / format | ESLint 9, Prettier |
+| Bundling | esbuild (ESM es2020 + CJS es2016), `tsc` for `.d.ts` |
+| CI / release | GitHub Actions with `setup-node`, `npm ci`, `npx semantic-release` (npm provenance via OIDC) |
+
+## Measured in this repo
+
+Run on a clean checkout in a Linux cloud container. Times are wall-clock and indicative only.
+
+| Task | Node / npm | Bun | Notes |
+| --- | --- | --- | --- |
+| Install, cold cache | 2.9 s (`npm ci`) | 3.3 s | Both dominated by network on first run |
+| Install, warm cache | 1.8 s | **0.02 s** | Bun's global cache + hardlinks |
+| Data generation | 1.2 s (`tsc` + `node`) | **0.17 s** (`bun scripts/…/calendarToJson.ts`) | Bun runs the TS directly. Output is byte-identical |
+| Tests, Vitest | 3.1 s | 3.1 s (`bun --bun vitest`) | No gain: Vitest itself is the bottleneck |
+| Tests, native `bun test` | n/a | **0.13 s** | All 145 tests pass **with no changes**; Bun maps `import … from 'vitest'` |
+| Lint | works | works (`bun run lint`) | Same tools underneath |
+| Build (`esbuild` + `tsc`) | works | works (`bun run build`) | Same tools underneath |
+
+**Compatibility:** nothing broke. The tests only use `describe`/`it`/`test`/`expect` (no `vi.mock`,
+fake timers, etc.), so they are the easy case for `bun test`.
+
+## Pros of switching
+
+1. **Much faster inner loop.** `bun test` takes ~0.1 s against ~3 s for Vitest, and data generation is ~7× faster.
+   Watch mode (`bun test --watch`) feels instant.
+2. **TypeScript runs directly.** Could drop `scripts/tsconfig.json`, the `scripts:build`/`scripts:dev`
+   steps and the compiled `.js` artifacts in `scripts/`.
+3. **Fewer devDependencies, if you go native.** `bun test` could replace `vitest` + `@vitest/coverage-v8` +
+   `vite.config.ts`. `bun build` could in principle replace esbuild.
+4. **Fast installs** on warm caches (local and CI with caching).
+5. **One binary** for runtime, package manager, test runner and bundler.
+6. **Low migration risk here.** It is a small library with no native addons, no server code and plain tests.
+
+## Cons / risks
+
+1. **Your users run Node.** The package is published to npm and loaded by Node (and bundlers). Tests that only run
+   on Bun no longer prove the package works on Node, so CI should keep a Node job.
+2. **Coverage numbers change.** `bun test --coverage` reported **91.6 %** lines against Vitest/v8's **52.1 %** on the same
+   tests, because the two tools count files differently (Bun only counts files the tests load). That is not
+   a real improvement. Any thresholds or badges would need to be redefined.
+3. **Release pipeline stays on npm.** `semantic-release` + `@semantic-release/npm` call the `npm` CLI, and npm
+   provenance/OIDC publishing is built around it. Release would keep `setup-node` and keep `package-lock.json` or
+   `npm install` there, so you would maintain two lockfiles or two toolchains.
+4. **Lockfile churn.** `bun.lock` replaces `package-lock.json`. Renovate/Dependabot support exists but differs from npm.
+   Contributors need Bun installed (`CONTRIBUTING.md`, `.nvmrc` → `.bun-version`/`packageManager`).
+5. **Two test runners if you only half-switch.** Keeping Vitest for CI and `bun test` locally can drift. Future use of
+   `vi.mock`, snapshot formats or Vite-specific config may behave differently under `bun test`.
+6. **`bun build` ≠ esbuild.** It has no direct equivalent of `--target=es2016` down-levelling for the CJS
+   build, and no `--analyze`. Keep esbuild for the published bundles.
+7. **Small absolute gains.** CI is already only seconds per step. Most of the time goes to checkout, setup and lint
+   (ESLint is no faster under Bun), so the saved minutes are negligible.
+
+## The alternative: stay on Node and take the cheap win
+
+Most of the developer-experience win is running TS without a compile step, and Node can now do that too:
+
+- Node 22.6+ (`--experimental-strip-types`) and Node 23.6+/24 (on by default) run `.ts` files directly.
+- Tried it on `scripts/calendarToJson/calendarToJson.ts`: it **fails on one line**,
+  `constructor(public opts = {}) {}` (parameter properties are not "strip-only" syntax).
+  Rewriting it as a normal field assignment would let you delete the `tsc` step for scripts and keep the rest on Node.
+- Bumping `.nvmrc` to Node 24 LTS makes this need no flag.
+
+## Suggested options
+
+| Option | Effort | Gain | Risk |
+| --- | --- | --- | --- |
+| **A. Stay on Node; enable native TS for scripts** (fix the constructor, Node 24) | Very low | Removes `tsc` step for scripts | Very low |
+| **B. Bun for local dev only** (`bun install`, `bun test --watch`); CI/release unchanged on Node+npm | Low | Fast local feedback | Two lockfiles unless you ignore `bun.lock`; runner drift |
+| **C. Bun in CI for install/test, Node job kept for compatibility + release** | Medium | Slightly faster CI | Two toolchains in CI, coverage redefinition |
+| **D. Full switch** (bun.lock, `bun test`, drop Vitest) | Medium | Simplest dev stack | Node compatibility no longer tested; release still needs npm |
+
+**Pick A now. Add B if you want faster local tests.** C/D only pay off if the test suite or the
+build grows a lot heavier than today.
+
+## If you do switch (checklist)
+
+- [ ] Add `"packageManager": "bun@1.4.x"` and replace `.nvmrc` with `.bun-version` (or keep both).
+- [ ] `bun install` → commit `bun.lock`, delete `package-lock.json` (or keep it for release only).
+- [ ] Scripts: `"build:data": "bun scripts/calendarToJson/calendarToJson.ts"`, drop `scripts:build`/`scripts:dev` and `prebuild:data`.
+- [ ] Tests: `"test": "bun test --coverage"`; set `coverageThreshold` in `bunfig.toml`; remove `vitest`, `@vitest/coverage-v8`, `vite.config.ts`.
+- [ ] Replace `__dirname` in tests/scripts with `import.meta.dir` only if you go ESM (it works as-is today).
+- [ ] CI (`integrate.yml`): `oven-sh/setup-bun@v2` + `bun install --frozen-lockfile`; **keep** a Node job that builds and smoke-tests `dist/` with `node`.
+- [ ] Release (`release.yml`): keep `setup-node` for `semantic-release` / npm publish with provenance.
+- [ ] Update `CONTRIBUTING.md` and `README.md` dev instructions.
