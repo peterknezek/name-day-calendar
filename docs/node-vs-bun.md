@@ -82,6 +82,40 @@ Most of the developer-experience win is running TS without a compile step, and N
   Rewriting it as a normal field assignment would let you delete the `tsc` step for scripts and keep the rest on Node.
 - Bumping `.nvmrc` to Node 24 LTS makes this need no flag.
 
+## TypeScript 7 (latest) — applies whichever runtime you pick
+
+Requirement: use the latest TypeScript, which is **7.0.2**, the native (Go) compiler. The repo is on 5.9.3 today.
+The runtime choice doesn't change this. Bun and Node's type stripping only remove types, so `tsc` is still what
+type-checks and emits `.d.ts`. I tested the upgrade in a scratch copy and it works on both Node and Bun, with these points:
+
+1. **typescript-eslint does not support TS 7 yet.** Its latest version, 8.76.0, declares `typescript >=4.8.4 <6.1.0` and throws
+   `typescript-eslint does not support TS 7.0` on load. TS 7 has no JS API for it to use. The workaround is to run them side by side:
+   `require("typescript")` resolves to the TS 6 API for ESLint, and the build calls the TS 7 compiler explicitly:
+
+   ```jsonc
+   // package.json (devDependencies)
+   "typescript": "npm:@typescript/typescript6@^6.0.2",   // TS 6 API for typescript-eslint (+ `tsc6` bin)
+   "typescript7": "npm:typescript@^7.0.2",               // TS 7 compiler
+   // scripts
+   "build:declarations": "node node_modules/typescript7/bin/tsc",
+   "scripts:build": "node node_modules/typescript7/bin/tsc --build scripts/tsconfig.json",
+   ```
+
+   `npx tsc` still resolves to TS 6 because of a bin-name clash, so the scripts call TS 7 by path. Once
+   typescript-eslint supports TS 7 (tracked in typescript-eslint#10940), go back to a plain `"typescript": "^7"`.
+2. **Removed compiler options broke `scripts/tsconfig.json`.** `moduleResolution: "node"` (node10) and `baseUrl` are gone.
+   I replaced them with `"module": "nodenext"` (still emits CommonJS here, so `__dirname` keeps working), `"target": "es2022"`
+   and `"types": ["node"]`.
+3. **`@types/*` are no longer included automatically.** Both tsconfigs need `"types": ["node"]`, because the scripts and
+   `getNamesByMonth.test.ts` use `fs`, `path` and `__dirname`.
+4. **Root `tsconfig.json` needs `"rootDir": "src"` set explicitly.** Otherwise the build fails with TS5011.
+5. **Output:** the `.d.ts` files are identical apart from quote style (`'lang' | 'sex'` instead of `"lang" | "sex"`). That is cosmetic.
+6. **Speed:** type-checking and declaration emit take about **0.6 s on TS 7 against 2.4 s on TS 6**.
+7. **Result:** `build`, `lint` and `test` pass (145/145) on Node with npm and on Bun with `bun install`/`bun test`.
+   Coverage is unchanged.
+
+This upgrade is separate from the runtime switch and can land first.
+
 ## Suggested options
 
 | Option | Effort | Gain | Risk |
@@ -91,7 +125,7 @@ Most of the developer-experience win is running TS without a compile step, and N
 | **C. Bun in CI for install/test, Node job kept for compatibility + release** | Medium | Slightly faster CI | Two toolchains in CI, coverage redefinition |
 | **D. Full switch** (bun.lock, `bun test`, drop Vitest) | Medium | Simplest dev stack | Node compatibility no longer tested; release still needs npm |
 
-**Pick A now. Add B if you want faster local tests.** C/D only pay off if the test suite or the
+**Upgrade to TS 7 first (see above), then pick A. Add B if you want faster local tests.** C/D only pay off if the test suite or the
 build grows a lot heavier than today.
 
 ## If you do switch (checklist)
