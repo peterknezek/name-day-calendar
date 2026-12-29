@@ -60,7 +60,7 @@ If you are missing name days from your country please consider [CONTRIBUTING](ht
 
 - **NL**: Nederland (399 names)
 
-- **PL**: Polska (1059 names)
+- **PL**: Polska (1072 names)
 
 - **PT**: Portugal (500 names)
 
